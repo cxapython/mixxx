@@ -18,7 +18,7 @@ Rectangle {
         anchors.horizontalCenter: parent.horizontalCenter
         anchors.top: parent.top
         color: Theme.deckBeatjumpLabelColor
-        text: "Beatjump"
+        text: qsTranslate("SkinLabels", "Beatjump")
     }
     Mixxx.ControlProxy {
         id: trackLoadedControl

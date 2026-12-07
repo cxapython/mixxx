@@ -146,7 +146,7 @@ Category {
         manager.commit();
     }
 
-    label: "Sound hardware"
+    label: qsTranslate("SkinLabels", "Sound hardware")
     tabs: ["engine", "delays", "stats"]
 
     Component.onCompleted: {
@@ -216,7 +216,7 @@ Category {
                 Mixxx.SettingGroup {
                     anchors.left: parent.left
                     anchors.right: parent.right
-                    label: "Engine"
+                    label: qsTranslate("SkinLabels", "Engine")
                     visible: root.selectedIndex == 0
 
                     onActivated: {
@@ -239,10 +239,10 @@ Category {
                                     Layout.fillWidth: true
                                     color: Theme.white
                                     font.pixelSize: 14
-                                    text: "Main Mix"
+                                    text: qsTranslate("SkinLabels", "Main Mix")
 
                                     Mixxx.SettingParameter {
-                                        label: "Main Mix"
+                                        label: qsTranslate("SkinLabels", "Main Mix")
                                     }
                                 }
                                 RatioChoice {
@@ -261,10 +261,10 @@ Category {
                                     Layout.fillWidth: true
                                     color: Theme.white
                                     font.pixelSize: 14
-                                    text: "Main Output Mode"
+                                    text: qsTranslate("SkinLabels", "Main Output Mode")
 
                                     Mixxx.SettingParameter {
-                                        label: "Main Output Mode"
+                                        label: qsTranslate("SkinLabels", "Main Output Mode")
                                     }
                                 }
                                 RatioChoice {
@@ -284,10 +284,10 @@ Category {
                                     Layout.fillWidth: true
                                     color: Theme.white
                                     font.pixelSize: 14
-                                    text: "Sound Clock"
+                                    text: qsTranslate("SkinLabels", "Sound Clock")
 
                                     Mixxx.SettingParameter {
-                                        label: "Sound Clock"
+                                        label: qsTranslate("SkinLabels", "Sound Clock")
                                     }
                                 }
                                 RatioChoice {
@@ -306,7 +306,7 @@ Category {
                                     Layout.fillWidth: true
                                     color: Theme.white
                                     font.pixelSize: 14
-                                    text: "Keylock engine"
+                                    text: qsTranslate("SkinLabels", "Keylock engine")
                                 }
                                 RatioChoice {
                                     id: keylock
@@ -344,7 +344,7 @@ Category {
                                     }
 
                                     Mixxx.SettingParameter {
-                                        label: "Keylock engine"
+                                        label: qsTranslate("SkinLabels", "Keylock engine")
                                     }
                                 }
                             }
@@ -357,7 +357,7 @@ Category {
                                     Layout.fillWidth: true
                                     color: Theme.white
                                     font.pixelSize: 14
-                                    text: "Sound API"
+                                    text: qsTranslate("SkinLabels", "Sound API")
                                 }
                                 RatioChoice {
                                     id: soundApi
@@ -372,7 +372,7 @@ Category {
                                     }
 
                                     Mixxx.SettingParameter {
-                                        label: "Sound API"
+                                        label: qsTranslate("SkinLabels", "Sound API")
                                     }
                                 }
                             }
@@ -381,10 +381,10 @@ Category {
                                     Layout.fillWidth: true
                                     color: Theme.white
                                     font.pixelSize: 14
-                                    text: "Sample Rate"
+                                    text: qsTranslate("SkinLabels", "Sample Rate")
 
                                     Mixxx.SettingParameter {
-                                        label: "Sample Rate"
+                                        label: qsTranslate("SkinLabels", "Sample Rate")
                                     }
                                 }
                                 RatioChoice {
@@ -420,10 +420,10 @@ Category {
                                     Layout.fillWidth: true
                                     color: Theme.white
                                     font.pixelSize: 14
-                                    text: "Audio Buffer"
+                                    text: qsTranslate("SkinLabels", "Audio Buffer")
 
                                     Mixxx.SettingParameter {
-                                        label: "Audio Buffer"
+                                        label: qsTranslate("SkinLabels", "Audio Buffer")
                                     }
                                 }
                                 Skin.ComboBox {
@@ -459,10 +459,10 @@ Category {
                                     color: Theme.white
                                     font.pixelSize: 14
                                     opacity: Mixxx.SoundManager.hasMicInputs() ? 1.0 : 0.5
-                                    text: "Microphone Monitor Mode"
+                                    text: qsTranslate("SkinLabels", "Microphone Monitor Mode")
 
                                     Mixxx.SettingParameter {
-                                        label: "Microphone Monitor Mode"
+                                        label: qsTranslate("SkinLabels", "Microphone Monitor Mode")
                                     }
                                 }
                                 Skin.ComboBox {
@@ -470,7 +470,7 @@ Category {
 
                                     clip: true
                                     font.pixelSize: 12
-                                    model: ["Main output only", "Main and booth outputs", "Direct monitor (recording and broadcasting only)"]
+                                    model: [qsTranslate("SkinLabels", "Main output only"), qsTranslate("SkinLabels", "Main and booth outputs"), qsTranslate("SkinLabels", "Direct monitor (recording and broadcasting only)")]
                                     opacity: enabled ? 1.0 : 0.5
                                     spacing: 2
 
@@ -485,7 +485,7 @@ Category {
                 Mixxx.SettingGroup {
                     anchors.left: parent.left
                     anchors.right: parent.right
-                    label: "Delays"
+                    label: qsTranslate("SkinLabels", "Delays")
                     visible: root.selectedIndex == 1
 
                     onActivated: {
@@ -507,10 +507,10 @@ Category {
                             color: Theme.white
                             font.pixelSize: 14
                             opacity: enabled ? 1 : 0.5
-                            text: "Main Output"
+                            text: qsTranslate("SkinLabels", "Main Output")
 
                             Mixxx.SettingParameter {
-                                label: "Main Output"
+                                label: qsTranslate("SkinLabels", "Main Output")
                             }
                         }
                         Skin.Slider {
@@ -533,10 +533,10 @@ Category {
                             enabled: boothEnabled.value
                             font.pixelSize: 14
                             opacity: enabled ? 1 : 0.5
-                            text: "Booth Output"
+                            text: qsTranslate("SkinLabels", "Booth Output")
 
                             Mixxx.SettingParameter {
-                                label: "Booth Output"
+                                label: qsTranslate("SkinLabels", "Booth Output")
                             }
                         }
                         Skin.Slider {
@@ -561,10 +561,10 @@ Category {
                             enabled: headEnabled.value
                             font.pixelSize: 14
                             opacity: enabled ? 1 : 0.5
-                            text: "Headphone Output"
+                            text: qsTranslate("SkinLabels", "Headphone Output")
 
                             Mixxx.SettingParameter {
-                                label: "Headphone Output"
+                                label: qsTranslate("SkinLabels", "Headphone Output")
                             }
                         }
                         Skin.Slider {
@@ -584,7 +584,7 @@ Category {
                     }
                 }
                 Mixxx.SettingGroup {
-                    label: "Stats"
+                    label: qsTranslate("SkinLabels", "Stats")
                     visible: root.selectedIndex == 2
 
                     onActivated: {
@@ -592,7 +592,7 @@ Category {
                     }
 
                     Mixxx.SettingParameter {
-                        label: "A white square"
+                        label: qsTranslate("SkinLabels", "A white square")
 
                         Rectangle {
                             color: 'white'
@@ -607,7 +607,7 @@ Category {
                 Layout.fillWidth: true
                 Layout.minimumHeight: Math.max(router.mode == AudioRouter.Mode.Advanced ? 450 : 250, scrollView.height - tabSection.height - buttons.height - 15)
                 Layout.minimumWidth: Math.max(600, scrollView.width)
-                label: "Router"
+                label: qsTranslate("SkinLabels", "Router")
 
                 AudioRouter {
                     id: router
@@ -640,7 +640,7 @@ Category {
                     backgroundColor: "#7D3B3B"
                     enabled: !root.committing
                     opacity: enabled ? 1.0 : 0.5
-                    text: "Cancel"
+                    text: qsTranslate("SkinLabels", "Cancel")
                     visible: root.hasChanges
 
                     onPressed: {
@@ -663,7 +663,7 @@ Category {
                     backgroundColor: root.hasChanges ? "#3a60be" : Theme.darkGray3
                     enabled: root.hasChanges && !root.committing
                     opacity: enabled ? 1.0 : 0.5
-                    text: "Save"
+                    text: qsTranslate("SkinLabels", "Save")
 
                     onPressed: {
                         errorMessage.text = "";

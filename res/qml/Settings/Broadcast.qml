@@ -2,10 +2,10 @@ import QtQuick
 import Mixxx 1.0 as Mixxx
 
 Category {
-    label: "Broadcast"
+    label: qsTranslate("SkinLabels", "Broadcast")
 
     Mixxx.SettingParameter {
-        label: "A yellow square"
+        label: qsTranslate("SkinLabels", "A yellow square")
 
         Rectangle {
             color: 'yellow'

@@ -84,7 +84,7 @@ Row {
                         activeColor: Theme.deckActiveColor
                         group: root.group
                         key: "talkover"
-                        text: "Talk"
+                        text: qsTranslate("SkinLabels", "Talk")
                         toggleable: true
                     }
                     RowLayout {
@@ -126,13 +126,13 @@ Row {
             Skin.SectionText {
                 color: Theme.darkGray3
                 height: 21
-                text: "mic " + root.unitNumber
+                text: qsTranslate("SkinLabels", "mic %1").arg(root.unitNumber)
                 width: 80
             }
             Skin.ControlButton {
                 group: root.group
                 key: "talkover"
-                text: "Configure"
+                text: qsTranslate("SkinLabels", "Configure")
                 width: 80
             }
         }

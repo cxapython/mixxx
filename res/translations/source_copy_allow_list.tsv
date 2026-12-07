@@ -487,3 +487,5 @@ cs,zh,zh_CN,zh_HK,zh_TW	1 GB
 cs,zh,zh_CN,zh_HK,zh_TW	2 GB
 cs,zh,zh_CN,zh_HK,zh_TW	4 GB
 cs,zh,zh_CN,zh_HK,zh_TW	HDMI
+zh_CN	%1\n%2
+zh_CN	%1 %2

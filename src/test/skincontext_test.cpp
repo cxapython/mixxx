@@ -1,4 +1,5 @@
 #include <QDomDocument>
+#include <QTranslator>
 
 #include "test/mixxxtest.h"
 #include "skin/legacy/skincontext.h"
@@ -102,4 +103,16 @@ TEST_F(SkinContextTest, VariableWithFormat) {
     test.appendChild(variableNode);
     m_context.setVariable("name", "Mixxx");
     EXPECT_QSTRING_EQ("Hello -Mixxx-", m_context.nodeToString(test));
+}
+
+TEST_F(SkinContextTest, TranslateLabelFromCatalog) {
+    QTranslator translator;
+    const QString path = config()->getResourcePath() + QStringLiteral("translations");
+    ASSERT_TRUE(translator.load(QStringLiteral("mixxx_zh_CN"), path));
+    ASSERT_TRUE(application()->installTranslator(&translator));
+
+    EXPECT_QSTRING_EQ(QStringLiteral("  曲库  "), SkinContext::translateLabel("  Library  "));
+    EXPECT_QSTRING_EQ(QStringLiteral("  unknown skin label  "),
+            SkinContext::translateLabel("  unknown skin label  "));
+    EXPECT_QSTRING_EQ(QStringLiteral(" %1 "), SkinContext::translateLabel(" %1 "));
 }

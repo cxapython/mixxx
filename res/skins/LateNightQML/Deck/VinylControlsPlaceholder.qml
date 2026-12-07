@@ -57,7 +57,7 @@ Item {
                 activeState: vinylStatusProxy.value > 0
                 inactiveColor: LateNightTheme.deckEmbeddedButtonInactiveColor
                 activeColor: LateNightTheme.vinylStatusColor(vinylStatusProxy.value)
-                label: "VINYL"
+                label: qsTranslate("SkinLabels", "VINYL")
                 labelPixelSize: 11
                 labelColor: activeState ? LateNightTheme.deckActiveButtonTextColor : LateNightTheme.vinylControlInactiveLabelColor
                 contentOpacity: activeState ? 0.95 : 0.72
@@ -153,7 +153,7 @@ Item {
                 activeState: passthroughControl.value > 0
                 inactiveColor: LateNightTheme.deckEmbeddedButtonInactiveColor
                 activeColor: LateNightTheme.passthroughActiveColor
-                label: "PASS"
+                label: qsTranslate("SkinLabels", "PASS")
                 labelPixelSize: 11
                 labelColor: activeState ? LateNightTheme.deckActiveButtonTextColor : LateNightTheme.textColorMuted
                 contentOpacity: activeState ? 0.95 : 0.72

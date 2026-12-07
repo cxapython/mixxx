@@ -63,6 +63,8 @@ class SkinContext {
         QDir::setSearchPaths("skin", skinPaths);
     }
 
+    static QString translateLabel(const QString& text);
+
     // Variable lookup and modification methods.
     QString variable(const QString& name) const;
     const QHash<QString, QString>& variables() const {

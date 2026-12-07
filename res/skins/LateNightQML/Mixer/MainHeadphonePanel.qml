@@ -36,7 +36,7 @@ Item {
             group: "[Master]"
             indicatorColor: "orange"
             key: "gain"
-            label: "MAIN"
+            label: qsTranslate("SkinLabels", "MAIN")
             x: 7
             y: root.show4decks ? 10 : 20
         }
@@ -95,7 +95,7 @@ Item {
             group: "[Master]"
             indicatorColor: "orange"
             key: "headGain"
-            label: "HEAD"
+            label: qsTranslate("SkinLabels", "HEAD")
             x: 7
             y: root.show4decks ? 58 : 9
         }
@@ -103,7 +103,7 @@ Item {
             group: "[Master]"
             indicatorColor: "red"
             key: "headMix"
-            label: "MIX"
+            label: qsTranslate("SkinLabels", "MIX")
             x: 49
             y: root.show4decks ? 58 : 9
         }
@@ -128,7 +128,7 @@ Item {
                 color: LateNightTheme.mixerControlTextColor
                 font.bold: true
                 font.pixelSize: 12
-                text: "SPLIT"
+                text: qsTranslate("SkinLabels", "SPLIT")
             }
             TapHandler {
                 onTapped: splitControl.value = splitControl.value > 0 ? 0 : 1

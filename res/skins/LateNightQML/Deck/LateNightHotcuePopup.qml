@@ -210,7 +210,7 @@ Popup {
             y: 22
             width: 80
             height: 17
-            text: "Hotcue #" + root.hotcueNumber
+            text: qsTranslate("SkinLabels", "Hotcue #%1").arg(root.hotcueNumber)
             font.family: "Open Sans"
             font.pixelSize: 14
             color: LateNightTheme.primaryDeckTextColor
@@ -239,7 +239,7 @@ Popup {
             height: 25
             focus: true
             text: root.hotcueLabel
-            placeholderText: "Label..."
+            placeholderText: qsTranslate("SkinLabels", "Label...")
             placeholderTextColor: "#77716c"
             selectByMouse: true
             color: LateNightTheme.primaryDeckTextColor

@@ -131,7 +131,7 @@ Category {
         loadInterface();
     }
 
-    label: "Interface"
+    label: qsTranslate("SkinLabels", "Interface")
     selectedIndex: 0
     tabs: ["theme & color", "decks"]
 
@@ -182,7 +182,7 @@ Category {
             property bool dirty: false
 
             anchors.fill: parent
-            label: "Theme & Color"
+            label: qsTranslate("SkinLabels", "Theme & Color")
             visible: root.selectedIndex == 0
 
             onActivated: {
@@ -209,7 +209,7 @@ Category {
                         RowLayout {
                             Mixxx.SettingParameter {
                                 Layout.fillWidth: true
-                                label: "Skin"
+                                label: qsTranslate("SkinLabels", "Skin")
 
                                 Text {
                                     color: Theme.white
@@ -220,7 +220,7 @@ Category {
                             Skin.ComboBox {
                                 id: skinInput
 
-                                model: ["Unnamed"]
+                                model: [qsTranslate("SkinLabels", "Unnamed")]
 
                                 onCurrentIndexChanged: themeColorTab.dirty = true
                             }
@@ -228,7 +228,7 @@ Category {
                         RowLayout {
                             Mixxx.SettingParameter {
                                 Layout.fillWidth: true
-                                label: "Color"
+                                label: qsTranslate("SkinLabels", "Color")
 
                                 Text {
                                     color: Theme.white
@@ -239,7 +239,7 @@ Category {
                             Skin.ComboBox {
                                 id: colorInput
 
-                                model: ["Dark", "Light"]
+                                model: [qsTranslate("SkinLabels", "Dark"), qsTranslate("SkinLabels", "Light")]
 
                                 onCurrentIndexChanged: themeColorTab.dirty = true
                             }
@@ -247,7 +247,7 @@ Category {
                         RowLayout {
                             Mixxx.SettingParameter {
                                 Layout.fillWidth: true
-                                label: "Layout"
+                                label: qsTranslate("SkinLabels", "Layout")
 
                                 Text {
                                     color: Theme.white
@@ -258,7 +258,7 @@ Category {
                             Skin.ComboBox {
                                 id: layoutInput
 
-                                model: ["Performance", "Broadcast"]
+                                model: [qsTranslate("SkinLabels", "Performance"), qsTranslate("SkinLabels", "Broadcast")]
 
                                 onCurrentIndexChanged: themeColorTab.dirty = true
                             }
@@ -266,7 +266,7 @@ Category {
                         RowLayout {
                             Mixxx.SettingParameter {
                                 Layout.fillWidth: true
-                                label: "Tool tips"
+                                label: qsTranslate("SkinLabels", "Tool tips")
 
                                 Text {
                                     color: Theme.white
@@ -285,7 +285,7 @@ Category {
                         RowLayout {
                             Mixxx.SettingParameter {
                                 Layout.fillWidth: true
-                                label: "Disable screen saver"
+                                label: qsTranslate("SkinLabels", "Disable screen saver")
 
                                 Text {
                                     color: Theme.white
@@ -304,7 +304,7 @@ Category {
                         RowLayout {
                             Mixxx.SettingParameter {
                                 Layout.fillWidth: true
-                                label: "Start in full-screen mode"
+                                label: qsTranslate("SkinLabels", "Start in full-screen mode")
 
                                 Text {
                                     color: Theme.white
@@ -331,7 +331,7 @@ Category {
                                 Mixxx.SettingParameter {
                                     Layout.fillWidth: true
                                     height: 14
-                                    label: "Auto-hide the menu bar"
+                                    label: qsTranslate("SkinLabels", "Auto-hide the menu bar")
 
                                     Text {
                                         color: Theme.white
@@ -344,7 +344,7 @@ Category {
                                     font.italic: true
                                     font.pixelSize: 12
                                     font.weight: Font.Thin
-                                    text: "Toggle it with a single Alt key press"
+                                    text: qsTranslate("SkinLabels", "Toggle it with a single Alt key press")
                                 }
                             }
                             RatioChoice {
@@ -373,7 +373,7 @@ Category {
                                 anchors.bottom: parent.bottom
                                 anchors.bottomMargin: 20
                                 anchors.horizontalCenter: parent.horizontalCenter
-                                text: "Customize"
+                                text: qsTranslate("SkinLabels", "Customize")
                                 width: 80
                             }
                         }
@@ -384,7 +384,7 @@ Category {
                     Layout.fillWidth: true
                     Layout.topMargin: 40
                     implicitHeight: libraryColumn.height
-                    label: "Library"
+                    label: qsTranslate("SkinLabels", "Library")
 
                     Column {
                         id: libraryColumn
@@ -396,7 +396,7 @@ Category {
                             color: Theme.white
                             font.pixelSize: 14
                             font.weight: Font.DemiBold
-                            text: "Library"
+                            text: qsTranslate("SkinLabels", "Library")
                         }
                         Item {
                             anchors.left: parent.left
@@ -427,7 +427,7 @@ Category {
                                     Mixxx.SettingParameter {
                                         Layout.fillWidth: true
                                         implicitWidth: searchCompletionText.implicitWidth
-                                        label: "Search completion"
+                                        label: qsTranslate("SkinLabels", "Search completion")
 
                                         Text {
                                             id: searchCompletionText
@@ -458,7 +458,7 @@ Category {
                                     Mixxx.SettingParameter {
                                         Layout.fillWidth: true
                                         implicitWidth: searchHistoryText.implicitWidth
-                                        label: "Search history keyboard shortcuts"
+                                        label: qsTranslate("SkinLabels", "Search history keyboard shortcuts")
 
                                         Text {
                                             id: searchHistoryText
@@ -489,7 +489,7 @@ Category {
                                     Mixxx.SettingParameter {
                                         Layout.fillWidth: true
                                         implicitWidth: bpmDisplayText.implicitWidth
-                                        label: "BPM display precision"
+                                        label: qsTranslate("SkinLabels", "BPM display precision")
 
                                         Text {
                                             id: bpmDisplayText
@@ -566,7 +566,7 @@ Category {
 
                                     Mixxx.SettingParameter {
                                         Layout.fillWidth: true
-                                        label: "Library Row Height"
+                                        label: qsTranslate("SkinLabels", "Library Row Height")
 
                                         Text {
                                             anchors.fill: parent
@@ -600,7 +600,7 @@ Category {
                     Layout.fillWidth: true
                     Layout.topMargin: 40
                     implicitHeight: colorColumn.height
-                    label: "Colors"
+                    label: qsTranslate("SkinLabels", "Colors")
 
                     Column {
                         id: colorColumn
@@ -612,7 +612,7 @@ Category {
                             color: Theme.white
                             font.pixelSize: 14
                             font.weight: Font.DemiBold
-                            text: "Colors"
+                            text: qsTranslate("SkinLabels", "Colors")
                         }
                         Item {
                             anchors.left: parent.left
@@ -655,7 +655,7 @@ Category {
 
                                     Mixxx.SettingParameter {
                                         Layout.fillWidth: true
-                                        label: "Track palette"
+                                        label: qsTranslate("SkinLabels", "Track palette")
 
                                         Text {
                                             anchors.fill: parent
@@ -687,7 +687,7 @@ Category {
                                             Layout.fillWidth: true
                                             implicitHeight: hotcueDefaultColorText.implicitHeight
                                             implicitWidth: hotcueDefaultColorText.implicitWidth
-                                            label: "Hotcue default color"
+                                            label: qsTranslate("SkinLabels", "Hotcue default color")
 
                                             Text {
                                                 id: hotcueDefaultColorText
@@ -721,7 +721,7 @@ Category {
                                     Mixxx.SettingParameter {
                                         Layout.fillWidth: true
                                         implicitWidth: keyColorText.implicitWidth
-                                        label: "Key color"
+                                        label: qsTranslate("SkinLabels", "Key color")
 
                                         Text {
                                             id: keyColorText
@@ -768,7 +768,7 @@ Category {
                                             Layout.fillWidth: true
                                             implicitHeight: loopDefaultColorText.implicitHeight
                                             implicitWidth: loopDefaultColorText.implicitWidth
-                                            label: "Loop default color"
+                                            label: qsTranslate("SkinLabels", "Loop default color")
 
                                             Text {
                                                 id: loopDefaultColorText
@@ -801,7 +801,7 @@ Category {
 
                                     Mixxx.SettingParameter {
                                         Layout.fillWidth: true
-                                        label: "Hotcue palette"
+                                        label: qsTranslate("SkinLabels", "Hotcue palette")
 
                                         Text {
                                             anchors.fill: parent
@@ -833,7 +833,7 @@ Category {
                                             Layout.fillWidth: true
                                             implicitHeight: jumpDefaultColorText.implicitHeight
                                             implicitWidth: jumpDefaultColorText.implicitWidth
-                                            label: "Jump default color"
+                                            label: qsTranslate("SkinLabels", "Jump default color")
 
                                             Text {
                                                 id: jumpDefaultColorText
@@ -875,7 +875,7 @@ Category {
             property bool dirty: false
 
             anchors.fill: parent
-            label: "Decks"
+            label: qsTranslate("SkinLabels", "Decks")
             visible: root.selectedIndex == 1
 
             onActivated: {
@@ -905,7 +905,7 @@ Category {
 
                         Mixxx.SettingParameter {
                             Layout.fillWidth: true
-                            label: "Cue mode"
+                            label: qsTranslate("SkinLabels", "Cue mode")
 
                             Text {
                                 anchors.fill: parent
@@ -921,7 +921,7 @@ Category {
                             id: cueModeInput
 
                             implicitWidth: 200
-                            model: ["Mixxx", "Mixxx (no blinking)", "Pioneer", "Denon", "Numark", "CUP",]
+                            model: ["Mixxx", qsTranslate("SkinLabels", "Mixxx (no blinking)"), "Pioneer", "Denon", "Numark", "CUP",]
 
                             onCurrentIndexChanged: decksTab.dirty = true
                         }
@@ -932,7 +932,7 @@ Category {
 
                         Mixxx.SettingParameter {
                             Layout.fillWidth: true
-                            label: "Time format"
+                            label: qsTranslate("SkinLabels", "Time format")
 
                             Text {
                                 anchors.fill: parent
@@ -991,7 +991,7 @@ Category {
 
                         Mixxx.SettingParameter {
                             Layout.fillWidth: true
-                            label: "Set intro start to main cue when analyzing tracks"
+                            label: qsTranslate("SkinLabels", "Set intro start to main cue when analyzing tracks")
 
                             Text {
                                 anchors.fill: parent
@@ -1019,7 +1019,7 @@ Category {
 
                         Mixxx.SettingParameter {
                             Layout.fillWidth: true
-                            label: "Track time display"
+                            label: qsTranslate("SkinLabels", "Track time display")
 
                             Text {
                                 anchors.fill: parent
@@ -1048,7 +1048,7 @@ Category {
 
                         Mixxx.SettingParameter {
                             Layout.fillWidth: true
-                            label: "Double-press Load button to clone playing track"
+                            label: qsTranslate("SkinLabels", "Double-press Load button to clone playing track")
 
                             Text {
                                 anchors.fill: parent
@@ -1074,7 +1074,7 @@ Category {
 
                         Mixxx.SettingParameter {
                             Layout.fillWidth: true
-                            label: "Track load point"
+                            label: qsTranslate("SkinLabels", "Track load point")
 
                             Text {
                                 anchors.fill: parent
@@ -1089,7 +1089,7 @@ Category {
                         Skin.ComboBox {
                             id: trackLoadPointInput
 
-                            model: ["Main cue", "Beginning of track", "First sound", "Intro start", "First hotcue",]
+                            model: [qsTranslate("SkinLabels", "Main cue"), qsTranslate("SkinLabels", "Beginning of track"), qsTranslate("SkinLabels", "First sound"), qsTranslate("SkinLabels", "Intro start"), qsTranslate("SkinLabels", "First hotcue"),]
 
                             onCurrentIndexChanged: decksTab.dirty = true
                         }
@@ -1101,7 +1101,7 @@ Category {
 
                         Mixxx.SettingParameter {
                             Layout.fillWidth: true
-                            label: "Loading a track when playing"
+                            label: qsTranslate("SkinLabels", "Loading a track when playing")
 
                             Text {
                                 anchors.fill: parent
@@ -1129,7 +1129,7 @@ Category {
                     Layout.fillWidth: true
                     Layout.topMargin: 40
                     implicitHeight: speedKeyColumn.height
-                    label: "Speed & Key"
+                    label: qsTranslate("SkinLabels", "Speed & Key")
 
                     Column {
                         id: speedKeyColumn
@@ -1143,7 +1143,7 @@ Category {
                             color: Theme.white
                             font.pixelSize: 14
                             font.weight: Font.DemiBold
-                            text: "Speed & Key"
+                            text: qsTranslate("SkinLabels", "Speed & Key")
                         }
                         Text {
                             anchors.left: parent.left
@@ -1151,7 +1151,7 @@ Category {
                             color: Theme.white
                             font.pixelSize: 11
                             font.weight: Font.Thin
-                            text: "or tempo & pitch"
+                            text: qsTranslate("SkinLabels", "or tempo & pitch")
                         }
                         Item {
                             anchors.left: parent.left
@@ -1181,7 +1181,7 @@ Category {
 
                                     Mixxx.SettingParameter {
                                         Layout.fillWidth: true
-                                        label: "Reset on track load"
+                                        label: qsTranslate("SkinLabels", "Reset on track load")
 
                                         Text {
                                             anchors.fill: parent
@@ -1206,7 +1206,7 @@ Category {
 
                                     Mixxx.SettingParameter {
                                         Layout.fillWidth: true
-                                        label: "Slider range"
+                                        label: qsTranslate("SkinLabels", "Slider range")
 
                                         Text {
                                             anchors.fill: parent
@@ -1223,7 +1223,7 @@ Category {
 
                                         readonly property list<int> values: [4, 6, 8, 10, 16, 24, 50, 90]
 
-                                        model: ["4%", "6% (semitone)", "8% (Technics SL-1210)", "10%", "16%", "24%", "50%", "90%"]
+                                        model: ["4%", qsTranslate("SkinLabels", "6% (semitone)"), qsTranslate("SkinLabels", "8% (Technics SL-1210)"), "10%", "16%", "24%", "50%", "90%"]
 
                                         onCurrentIndexChanged: decksTab.dirty = true
                                     }
@@ -1233,7 +1233,7 @@ Category {
 
                                     Mixxx.SettingParameter {
                                         Layout.fillWidth: true
-                                        label: "Sync mode"
+                                        label: qsTranslate("SkinLabels", "Sync mode")
 
                                         Text {
                                             anchors.fill: parent
@@ -1261,7 +1261,7 @@ Category {
                                     Mixxx.SettingParameter {
                                         Layout.fillWidth: true
                                         height: 32
-                                        label: "Slider orientation"
+                                        label: qsTranslate("SkinLabels", "Slider orientation")
 
                                         Column {
                                             anchors.fill: parent
@@ -1270,14 +1270,14 @@ Category {
                                                 color: Theme.white
                                                 font.pixelSize: 14
                                                 font.weight: Font.Medium
-                                                text: "Slider orientation"
+                                                text: qsTranslate("SkinLabels", "Slider orientation")
                                             }
                                             Text {
                                                 color: Theme.white
                                                 font.italic: true
                                                 font.pixelSize: 11
                                                 font.weight: Font.Thin
-                                                text: "Define which end of the slider will increase the pitch"
+                                                text: qsTranslate("SkinLabels", "Define which end of the slider will increase the pitch")
                                             }
                                         }
                                     }
@@ -1294,7 +1294,7 @@ Category {
 
                                     Mixxx.SettingParameter {
                                         Layout.fillWidth: true
-                                        label: "Keylock mode"
+                                        label: qsTranslate("SkinLabels", "Keylock mode")
 
                                         Text {
                                             anchors.fill: parent
@@ -1321,7 +1321,7 @@ Category {
 
                                     Mixxx.SettingParameter {
                                         Layout.fillWidth: true
-                                        label: "Keyunlock mode"
+                                        label: qsTranslate("SkinLabels", "Keyunlock mode")
 
                                         Text {
                                             anchors.fill: parent
@@ -1347,7 +1347,7 @@ Category {
 
                                     Mixxx.SettingParameter {
                                         Layout.fillWidth: true
-                                        label: "Pitch bend behaviour"
+                                        label: qsTranslate("SkinLabels", "Pitch bend behaviour")
 
                                         Text {
                                             anchors.fill: parent
@@ -1372,7 +1372,7 @@ Category {
                                     Layout.rowSpan: 3
 
                                     Mixxx.SettingParameter {
-                                        label: "Pitch bend behaviour"
+                                        label: qsTranslate("SkinLabels", "Pitch bend behaviour")
                                     }
                                     GridLayout {
                                         Layout.fillWidth: true
@@ -1385,7 +1385,7 @@ Category {
                                             color: Theme.white
                                             font.pixelSize: 14
                                             font.weight: Font.DemiBold
-                                            text: "Adjustment buttons"
+                                            text: qsTranslate("SkinLabels", "Adjustment buttons")
                                         }
                                         Text {
                                             // Layout.fillWidth: true
@@ -1393,7 +1393,7 @@ Category {
                                             color: Theme.white
                                             font.pixelSize: 14
                                             font.weight: Font.Medium
-                                            text: "Fine"
+                                            text: qsTranslate("SkinLabels", "Fine")
                                         }
                                         Text {
                                             // Layout.fillWidth: true
@@ -1401,14 +1401,14 @@ Category {
                                             color: Theme.white
                                             font.pixelSize: 14
                                             font.weight: Font.Medium
-                                            text: "Coarse"
+                                            text: qsTranslate("SkinLabels", "Coarse")
                                         }
                                         Text {
                                             Layout.leftMargin: 20
                                             color: Theme.white
                                             font.pixelSize: 14
                                             font.weight: Font.Medium
-                                            text: "Temporary"
+                                            text: qsTranslate("SkinLabels", "Temporary")
                                         }
                                         SettingComponents.SpinBox {
                                             id: adjustmentButtonsTemporaryFineInput
@@ -1445,7 +1445,7 @@ Category {
                                             color: Theme.white
                                             font.pixelSize: 14
                                             font.weight: Font.Medium
-                                            text: "Permanent"
+                                            text: qsTranslate("SkinLabels", "Permanent")
                                         }
                                         SettingComponents.SpinBox {
                                             id: adjustmentButtonsPermanentFineInput
@@ -1484,7 +1484,7 @@ Category {
 
                                     Mixxx.SettingParameter {
                                         Layout.fillWidth: true
-                                        label: "Ramping sensitivity"
+                                        label: qsTranslate("SkinLabels", "Ramping sensitivity")
 
                                         Text {
                                             anchors.fill: parent
@@ -1534,7 +1534,7 @@ Category {
             anchors.left: parent.left
             backgroundColor: "#7D3B3B"
             opacity: enabled ? 1.0 : 0.5
-            text: "Reset"
+            text: qsTranslate("SkinLabels", "Reset")
 
             onPressed: {
                 switch (root.selectedIndex) {
@@ -1564,7 +1564,7 @@ Category {
                 backgroundColor: "#3F3F3F"
                 enabled: root.selectedIndex == 0 && themeColorTab.dirty || root.selectedIndex == 1 && decksTab.dirty
                 opacity: enabled ? 1.0 : 0.5
-                text: "Cancel"
+                text: qsTranslate("SkinLabels", "Cancel")
 
                 onPressed: {
                     switch (root.selectedIndex) {
@@ -1582,7 +1582,7 @@ Category {
                 backgroundColor: (root.selectedIndex == 0 && themeColorTab.dirty || root.selectedIndex == 1 && decksTab.dirty) ? "#3a60be" : "#3F3F3F"
                 enabled: root.selectedIndex == 0 && themeColorTab.dirty || root.selectedIndex == 1 && decksTab.dirty
                 opacity: enabled ? 1.0 : 0.5
-                text: "Save"
+                text: qsTranslate("SkinLabels", "Save")
 
                 onPressed: {
                     errorMessage.text = "";

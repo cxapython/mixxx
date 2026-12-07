@@ -116,7 +116,8 @@ void WPushButton::setup(const QDomNode& node, const SkinContext& context) {
                               pressedMode, context.getScaleFactor());
                 }
 
-                m_text.replace(iState, stateContext->selectString(state, "Text"));
+                m_text.replace(iState,
+                        SkinContext::translateLabel(stateContext->selectString(state, "Text")));
                 QString alignment = stateContext->selectString(state, "Alignment").toLower();
                 if (alignment == "left") {
                     m_align.replace(iState, Qt::AlignLeft);

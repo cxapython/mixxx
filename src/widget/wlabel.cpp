@@ -51,6 +51,7 @@ void WLabel::setup(const QDomNode& node, const SkinContext& context) {
 
     // Text
     if (context.hasNodeSelectString(node, "Text", &m_skinText)) {
+        m_skinText = SkinContext::translateLabel(m_skinText);
         setText(m_skinText);
     }
 

@@ -11,6 +11,25 @@
     </message>
 </context>
 <context>
+    <name>AboutDialog</name>
+    <message>
+        <location filename="../../res/qml/AboutDialog.qml" line="6"/>
+        <source>%1
+%2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/AboutDialog.qml" line="7"/>
+        <source>%1 %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/AboutDialog.qml" line="8"/>
+        <source>About %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>AllTrackLibraryFeature</name>
     <message>
         <location filename="../../src/qml/qmllibrarysource.h" line="32"/>
@@ -23,6 +42,25 @@
     <message>
         <location filename="../../src/library/analysis/analysisfeature.cpp" line="52"/>
         <source>Analyze</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>ApplicationMenuCommands</name>
+    <message>
+        <location filename="../../res/qml/ApplicationMenuCommands.qml" line="20"/>
+        <source>Deck %1 is currently playing a track.
+Are you sure you want to load a new track?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/ApplicationMenuCommands.qml" line="68"/>
+        <source>Keywheel</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/ApplicationMenuCommands.qml" line="27"/>
+        <source>Load track to Deck %1</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -907,6 +945,11 @@ trace    - Above + Profiling messages</source>
     <message>
         <location filename="../../src/util/cmdlineargs.cpp" line="401"/>
         <source>Preview rendered controller screens in the Setting windows.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/util/cmdlineargs.cpp" line="287"/>
+        <source>Enables collection of performance statistics.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -3660,6 +3703,19 @@ trace    - Above + Profiling messages</source>
     </message>
 </context>
 <context>
+    <name>ControllerCard</name>
+    <message>
+        <location filename="../../res/qml/Settings/ControllerCard.qml" line="405"/>
+        <source>Select an image</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/ControllerCard.qml" line="457"/>
+        <source>Show all mappings...</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>ControllerHidReportTabsManager</name>
     <message>
         <location filename="../../src/controllers/controllerhidreporttabsmanager.cpp" line="98"/>
@@ -3912,6 +3968,19 @@ trace    - Above + Profiling messages</source>
     </message>
 </context>
 <context>
+    <name>ControllerScreens</name>
+    <message>
+        <location filename="../../res/qml/Settings/ControllerScreens.qml" line="80"/>
+        <source>FPS: %0/%1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/ControllerScreens.qml" line="34"/>
+        <source>Off</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>ControllerScriptEngineBase</name>
     <message>
         <location filename="../../src/controllers/scripting/controllerscriptenginebase.cpp" line="242"/>
@@ -3969,6 +4038,14 @@ trace    - Above + Profiling messages</source>
     <message>
         <location filename="../../src/controllers/scripting/legacy/controllerscriptenginelegacy.cpp" line="721"/>
         <source>Error:</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>ControllerSettings</name>
+    <message>
+        <location filename="../../res/qml/Settings/ControllerSettings.qml" line="278"/>
+        <source>Select a file</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -4226,6 +4303,11 @@ trace    - Above + Profiling messages</source>
     <message>
         <location filename="../../src/dialog/dlgabout.cpp" line="515"/>
         <source>Donate</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/dialog/dlgabout.cpp" line="35"/>
+        <source>Mixxx is a registered trademark of Mixxx e.V.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -6618,6 +6700,11 @@ You can always drag-and-drop tracks on screen to clone a deck.</source>
         <source>Mixxx must be restarted with the --developer command line option to use the experimental LateNight QML skin.</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefinterface.cpp" line="124"/>
+        <source>System</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>DlgPrefKeyDlg</name>
@@ -7293,6 +7380,11 @@ and allows you to pitch adjust them for harmonic mixing.</source>
     <message>
         <location filename="../../src/preferences/dialog/dlgpreflibrarydlg.ui" line="602"/>
         <source>All external libraries shown are write protected.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgpreflibrarydlg.ui" line="296"/>
+        <source>Use track color as track row background</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -8144,6 +8236,35 @@ The loudness target is approximate and assumes track pregain and main output lev
         <source>Configuration error</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefsound.cpp" line="311"/>
+        <location filename="../../src/preferences/dialog/dlgprefsound.cpp" line="337"/>
+        <location filename="../../src/preferences/dialog/dlgprefsound.cpp" line="346"/>
+        <location filename="../../src/preferences/dialog/dlgprefsound.cpp" line="974"/>
+        <source>%1 frames/period</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefsound.cpp" line="274"/>
+        <source>Force PipeWire Buffer Size</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefsound.cpp" line="275"/>
+        <source>Force PipeWire Samplerate</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefsound.cpp" line="368"/>
+        <location filename="../../src/preferences/dialog/dlgprefsound.cpp" line="379"/>
+        <source>Server is providing different buffer size (%1) or samplerate (%2) than forced.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefsound.cpp" line="253"/>
+        <source>Sync with external patchbay</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>DlgPrefSoundDlg</name>
@@ -8477,6 +8598,31 @@ The loudness target is approximate and assumes track pregain and main output lev
         <source>Cached waveforms occupy %1 on disk.</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefwaveform.cpp" line="71"/>
+        <source>Measuring…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefwaveform.cpp" line="374"/>
+        <source>OpenGL disabled in safe mode</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefwaveform.cpp" line="379"/>
+        <source>OpenGL version not supported: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefwaveform.cpp" line="357"/>
+        <source>Qt Quick renderer: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefwaveform.cpp" line="873"/>
+        <source>dropped frames unavailable</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>DlgPrefWaveformDlg</name>
@@ -8793,6 +8939,16 @@ Select from different types of displays for the waveform, which differ primarily
     <message>
         <location filename="../../src/preferences/dialog/dlgprefwaveformdlg.ui" line="840"/>
         <source>Clear Cached Waveforms</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefwaveformdlg.ui" line="863"/>
+        <source>Displays the graphics API used by the current renderer.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefwaveformdlg.ui" line="851"/>
+        <source>Graphics API Status</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -9954,6 +10110,24 @@ Often results in higher quality beatgrids, but will not do well on tracks that h
     </message>
 </context>
 <context>
+    <name>EffectChainPresetPopup</name>
+    <message>
+        <location filename="../../res/qml/Effects/EffectChainPresetPopup.qml" line="107"/>
+        <source>Rename Preset</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Effects/EffectChainPresetPopup.qml" line="121"/>
+        <source>Save As New Preset...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Effects/EffectChainPresetPopup.qml" line="92"/>
+        <source>Update Preset</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>EffectManifestTableModel</name>
     <message>
         <location filename="../../src/preferences/effectmanifesttablemodel.cpp" line="49"/>
@@ -9971,6 +10145,14 @@ Often results in higher quality beatgrids, but will not do well on tracks that h
     <message>
         <location filename="../../src/effects/effectparameterslotbase.cpp" line="40"/>
         <source>No effect loaded.</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>EffectSlotPresetMenu</name>
+    <message>
+        <location filename="../../res/qml/Effects/EffectSlotPresetMenu.qml" line="87"/>
+        <source>Save snapshot</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -10210,6 +10392,22 @@ Often results in higher quality beatgrids, but will not do well on tracks that h
     </message>
 </context>
 <context>
+    <name>LateNightTrackPropertyText</name>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Deck/LateNightTrackPropertyText.qml" line="97"/>
+        <source>title</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>LateNightWaveformDisplay</name>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Waveforms/LateNightWaveformDisplay.qml" line="300"/>
+        <source>Passthrough</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>LegacyControllerColorSetting</name>
     <message>
         <location filename="../../src/controllers/legacycontrollersettings.cpp" line="428"/>
@@ -10397,6 +10595,183 @@ Aborting the operation to avoid library inconsistencies</source>
 %3</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="742"/>
+        <location filename="../../res/qml/Settings/Library.qml" line="774"/>
+        <source> track</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="742"/>
+        <location filename="../../res/qml/Settings/Library.qml" line="774"/>
+        <source> tracks</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="240"/>
+        <source>Add</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="464"/>
+        <location filename="../../res/qml/Settings/Library.qml" line="986"/>
+        <source>Cancel</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="223"/>
+        <source>Choose a music directory</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="752"/>
+        <source>Delete history playlist with less than</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="445"/>
+        <source>File scanning...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="678"/>
+        <location filename="../../res/qml/Settings/Library.qml" line="690"/>
+        <source>History</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="299"/>
+        <source>Icon</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="148"/>
+        <source>Library</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="544"/>
+        <location filename="../../res/qml/Settings/Library.qml" line="556"/>
+        <source>Metadata</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="217"/>
+        <source>Music Directory</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="920"/>
+        <source>Pitch slider for fuzz BPM search</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="644"/>
+        <source>Prefer relative path on playlist export</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="330"/>
+        <source>Relink</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="314"/>
+        <source>Relink music directory to new location</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="359"/>
+        <source>Remove</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="964"/>
+        <source>Reset</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="998"/>
+        <source>Save</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="422"/>
+        <source>Save to import new folder</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="330"/>
+        <source>Save to proceed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="789"/>
+        <location filename="../../res/qml/Settings/Library.qml" line="801"/>
+        <source>Search</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="831"/>
+        <source>Search completion</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="860"/>
+        <source>Search history keyboard shortcuts</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="889"/>
+        <source>Search-as-you-type timeout</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="174"/>
+        <location filename="../../res/qml/Settings/Library.qml" line="182"/>
+        <source>Sources</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="615"/>
+        <source>Synchronise metadata with Serato library</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="586"/>
+        <source>Synchronise metadata with file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="97"/>
+        <source>This directory can not be found.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="720"/>
+        <source>Track duplicate distance</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="415"/>
+        <source>hide imported tracks</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="414"/>
+        <source>keep already imported tracks</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="416"/>
+        <source>purge imported tracks</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="909"/>
+        <source>sec</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>LibraryFeature</name>
@@ -10499,6 +10874,19 @@ Do you really want to overwrite it?</source>
     <message>
         <location filename="../../src/controllers/delegates/midioptionsdelegate.cpp" line="65"/>
         <source>Unset all</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>MiniDeck</name>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Deck/MiniDeck.qml" line="190"/>
+        <source>Unknown Artist</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Deck/MiniDeck.qml" line="158"/>
+        <source>Unknown Title</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -10848,6 +11236,14 @@ Do you want to select an input device?</source>
     <message>
         <location filename="../../src/test/mock_networkaccessmanager.cpp" line="112"/>
         <source>Operation canceled</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>OverviewRow</name>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Deck/OverviewRow.qml" line="422"/>
+        <source>Passthrough</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -13060,6 +13456,24 @@ may introduce a &apos;pumping&apos; effect and/or distortion.</source>
         <source>path %1 for end icon cannot be found</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <location filename="../../src/effects/backends/builtin/tremoloeffect.cpp" line="22"/>
+        <source>Cycles the volume up and down. Use sine wave for tremolo and square wave for trans effect.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/effects/backends/builtin/tremoloeffect.cpp" line="64"/>
+        <source>Shape of the volume modulation wave
+Fully left: Square wave (Trans)
+Fully right: Sine wave (Tremolo)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/effects/backends/builtin/tremoloeffect.cpp" line="17"/>
+        <location filename="../../src/effects/backends/builtin/tremoloeffect.cpp" line="18"/>
+        <source>Tremolo/Trans</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>RecordingFeature</name>
@@ -13509,10 +13923,1667 @@ may introduce a &apos;pumping&apos; effect and/or distortion.</source>
     </message>
 </context>
 <context>
+    <name>SkinLabels</name>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="11"/>
+        <source>(automatic)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="783"/>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="921"/>
+        <source>4 DECKS</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/MainWindow.qml" line="123"/>
+        <source>4 Decks</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="12"/>
+        <source>4 Effect Units</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1226"/>
+        <source>6% (semitone)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="13"/>
+        <source>8 Hotcues</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1226"/>
+        <source>8% (Technics SL-1210)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AutoDJ.qml" line="8"/>
+        <source>A black square</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/MixerEffect.qml" line="8"/>
+        <source>A green square</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Analyzer.qml" line="8"/>
+        <location filename="../../res/qml/Settings/StatsPerformance.qml" line="8"/>
+        <source>A grey square</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Recording.qml" line="8"/>
+        <source>A red square</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="595"/>
+        <source>A white square</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Broadcast.qml" line="8"/>
+        <source>A yellow square</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="14"/>
+        <source>ABS</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="15"/>
+        <source>AUTO</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1388"/>
+        <source>Adjustment buttons</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="16"/>
+        <source>Always Show Level Meters</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Analyzer.qml" line="5"/>
+        <source>Analyzer</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="17"/>
+        <source>Artist &amp; Track Title</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="423"/>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="426"/>
+        <source>Audio Buffer</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/ControllerCard.qml" line="518"/>
+        <source>Author</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="334"/>
+        <source>Auto-hide the menu bar</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AutoDJ.qml" line="5"/>
+        <source>AutoDJ</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/MainWindow.qml" line="160"/>
+        <source>Aux</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/AuxiliaryUnit.qml" line="142"/>
+        <source>Aux %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="731"/>
+        <source>BIG LIBRARY</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="492"/>
+        <source>BPM display precision</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="18"/>
+        <source>BPM/Sync &amp; Pitch Fader</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="327"/>
+        <source>Beat-grid opacity</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Deck/Toolbar.qml" line="61"/>
+        <source>Beatgrid</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Deck/BeatJump.qml" line="21"/>
+        <location filename="../../res/qml/Deck.qml" line="255"/>
+        <source>Beatjump</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1505"/>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1547"/>
+        <source>Beatjump Controls</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1092"/>
+        <source>Beginning of track</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1586"/>
+        <source>Big Spinny/Cover Art</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="749"/>
+        <source>Booth</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="536"/>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="539"/>
+        <source>Booth Output</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="469"/>
+        <source>Bottom</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="764"/>
+        <location filename="../../res/qml/Settings/Broadcast.qml" line="5"/>
+        <location filename="../../res/qml/Settings/Interface.qml" line="261"/>
+        <source>Broadcast</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="2176"/>
+        <source>Buffer %</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="19"/>
+        <source>CONST</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="579"/>
+        <source>Cached waveforms occupy %1 on disk.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="543"/>
+        <source>Caching</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Controller.qml" line="238"/>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1567"/>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="643"/>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="653"/>
+        <source>Cancel</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="469"/>
+        <source>Center</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/ControllerSettings.qml" line="107"/>
+        <source>Change color</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="20"/>
+        <source>Channel Mixer</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/HotcuePopup.qml" line="85"/>
+        <source>Clear</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="582"/>
+        <source>Clear cached waveforms</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1404"/>
+        <source>Coarse</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="231"/>
+        <source>Color</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="603"/>
+        <location filename="../../res/qml/Settings/Interface.qml" line="615"/>
+        <source>Colors</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1437"/>
+        <source>Compact</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/AuxiliaryUnit.qml" line="148"/>
+        <location filename="../../res/qml/MicrophoneUnit.qml" line="135"/>
+        <source>Configure</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Controller.qml" line="36"/>
+        <source>Controllers</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1579"/>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1941"/>
+        <source>Cover Art</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="21"/>
+        <source>Cover Art in Library</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Controller.qml" line="167"/>
+        <source>Create device</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1617"/>
+        <source>Crossfader</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Deck.qml" line="351"/>
+        <source>Cue
+Button</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="908"/>
+        <source>Cue mode</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="376"/>
+        <source>Customize</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="896"/>
+        <source>DECKS</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/main.qml" line="114"/>
+        <source>DJ your way</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="22"/>
+        <source>DUCK</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="23"/>
+        <source>DUCKING</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="242"/>
+        <source>Dark</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1383"/>
+        <source>Deck Size:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="755"/>
+        <location filename="../../res/qml/Settings/Interface.qml" line="878"/>
+        <source>Decks</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="305"/>
+        <source>Default zoom</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1280"/>
+        <source>Define which end of the slider will increase the pitch</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="488"/>
+        <source>Delays</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/ControllerCard.qml" line="557"/>
+        <source>Description</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/MainWindow.qml" line="185"/>
+        <source>Develop</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/DeveloperToolsWindow.qml" line="14"/>
+        <source>Developer Tools</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="473"/>
+        <source>Direct monitor (recording and broadcasting only)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="288"/>
+        <source>Disable screen saver</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1051"/>
+        <source>Double-press Load button to clone playing track</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="829"/>
+        <source>EFFECTS</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="24"/>
+        <source>EQ &amp; QuickEffect Knobs</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1612"/>
+        <source>EQ Kill Buttons</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1606"/>
+        <source>EQ Knobs</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1996"/>
+        <source>ERROR</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/MainWindow.qml" line="177"/>
+        <source>Edit</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="25"/>
+        <source>Effect Units</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/MainWindow.qml" line="153"/>
+        <source>Effects</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Sampler.qml" line="206"/>
+        <source>Eject</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="549"/>
+        <source>Enable waveform caching</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="265"/>
+        <source>Enabled</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="316"/>
+        <source>End-of-track warning</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1639"/>
+        <source>Enforce equal heights</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="219"/>
+        <source>Engine</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="26"/>
+        <source>Equalizers</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="27"/>
+        <source>FULL</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Deck/FXAssign.qml" line="46"/>
+        <location filename="../../res/qml/Deck.qml" line="296"/>
+        <source>FX Assign</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="28"/>
+        <source>Faders</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="181"/>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="250"/>
+        <source>Filtered</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1396"/>
+        <source>Fine</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1092"/>
+        <source>First hotcue</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1092"/>
+        <source>First sound</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/ControllerCard.qml" line="533"/>
+        <source>Forum Link</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="279"/>
+        <source>Frame rate</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1428"/>
+        <source>Full</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1819"/>
+        <source>Fx controls</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="218"/>
+        <source>Gain scaling</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="563"/>
+        <source>Generate while analyzing</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="597"/>
+        <source>Graphics API Status</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Mixer/MainHeadphonePanel.qml" line="98"/>
+        <source>HEAD</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="29"/>
+        <source>HOT</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="30"/>
+        <source>Head</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="564"/>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="567"/>
+        <source>Headphone Output</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="414"/>
+        <source>High detail (legacy)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="428"/>
+        <source>High detail is retained for compatibility but is unavailable in the QML scene-graph renderer.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Deck/LateNightHotcuePopup.qml" line="213"/>
+        <source>Hotcue #%1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Deck.qml" line="425"/>
+        <source>Hotcue &amp; Stem</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1634"/>
+        <source>Hotcue Shift Buttons</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="31"/>
+        <source>Hotcue buttons</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="690"/>
+        <source>Hotcue default color</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="804"/>
+        <source>Hotcue palette</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="32"/>
+        <source>Hotcue shift buttons</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1463"/>
+        <source>Hotcues</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="33"/>
+        <source>IN</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Deck/Loop.qml" line="95"/>
+        <source>In</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="758"/>
+        <source>Input</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="381"/>
+        <source>Inputs</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="134"/>
+        <source>Interface</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1537"/>
+        <source>Intro &amp; Outro Cues</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1092"/>
+        <source>Intro start</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="836"/>
+        <source>Jump default color</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Sampler.qml" line="179"/>
+        <source>Key</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1522"/>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1564"/>
+        <source>Key Controls</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="724"/>
+        <source>Key color</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="34"/>
+        <source>Key/Key Match</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="309"/>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="347"/>
+        <source>Keylock engine</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1297"/>
+        <source>Keylock mode</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1324"/>
+        <source>Keyunlock mode</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="35"/>
+        <source>Kill Switches</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Effects/EffectSlot.qml" line="199"/>
+        <source>LINK %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Deck/LateNightHotcuePopup.qml" line="242"/>
+        <source>Label...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="36"/>
+        <source>Large VU meter</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="250"/>
+        <source>Layout</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/MainWindow.qml" line="131"/>
+        <location filename="../../res/qml/Settings/Interface.qml" line="387"/>
+        <location filename="../../res/qml/Settings/Interface.qml" line="399"/>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1933"/>
+        <source>Library</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="569"/>
+        <source>Library Row Height</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="242"/>
+        <source>Light</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1850"/>
+        <source>Load</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="37"/>
+        <source>Load /</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="38"/>
+        <source>Load Bank</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1104"/>
+        <source>Loading a track when playing</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Deck/Loop.qml" line="21"/>
+        <location filename="../../res/qml/Deck.qml" line="238"/>
+        <location filename="../../res/qml/Sampler.qml" line="186"/>
+        <source>Loop</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="39"/>
+        <source>Loop / Beatjump Buttons</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1500"/>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1542"/>
+        <source>Loop Controls</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="771"/>
+        <source>Loop default color</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Mixer/MainHeadphonePanel.qml" line="39"/>
+        <source>MAIN</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="40"/>
+        <source>MAN</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="875"/>
+        <source>MIC/AUX</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="41"/>
+        <source>MICS &amp; AUX</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Mixer/MainHeadphonePanel.qml" line="106"/>
+        <source>MIX</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="806"/>
+        <source>MIXER</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/AuxiliaryUnit.qml" line="99"/>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="746"/>
+        <source>Main</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1601"/>
+        <source>Main / Headphone Mixer</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="242"/>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="245"/>
+        <source>Main Mix</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="510"/>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="513"/>
+        <source>Main Output</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="264"/>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="267"/>
+        <source>Main Output Mode</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="473"/>
+        <source>Main and booth outputs</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1092"/>
+        <source>Main cue</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="473"/>
+        <source>Main output only</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="42"/>
+        <source>Main/Headphone Mixer</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="463"/>
+        <source>Marker alignment</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="478"/>
+        <source>Marker text size</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="43"/>
+        <source>Match</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="462"/>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="465"/>
+        <source>Microphone Monitor Mode</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1446"/>
+        <source>Mini</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="204"/>
+        <source>Minute markers</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="44"/>
+        <source>Mix</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="752"/>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1595"/>
+        <source>Mixer</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/MixerEffect.qml" line="5"/>
+        <source>Mixer &amp; Effects</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="924"/>
+        <source>Mixxx (no blinking)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="506"/>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="512"/>
+        <source>Multi-Soundcard Synchronization</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="45"/>
+        <source>OFF</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Effects/EffectSlot.qml" line="51"/>
+        <location filename="../../res/qml/Effects/EffectSlot.qml" line="169"/>
+        <source>ON</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1996"/>
+        <source>ON AIR</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="46"/>
+        <source>OUT</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/ControllerCard.qml" line="660"/>
+        <source>Off</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/ControllerCard.qml" line="660"/>
+        <source>On</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Controller.qml" line="195"/>
+        <source>Other detected devices</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Deck/Loop.qml" line="107"/>
+        <source>Out</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="761"/>
+        <source>Output</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="536"/>
+        <source>Outputs</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="169"/>
+        <source>Overview Waveforms</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Deck/VinylControlsPlaceholder.qml" line="156"/>
+        <source>PASS</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="47"/>
+        <source>Parallel Waveforms &amp; Stems</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/WaveformOverview.qml" line="142"/>
+        <source>Passthrough Enabled</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="261"/>
+        <source>Performance</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1448"/>
+        <source>Permanent</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="48"/>
+        <source>Permanent Deck Controls:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1350"/>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1375"/>
+        <source>Pitch bend behaviour</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Deck/PlayButton.qml" line="65"/>
+        <location filename="../../res/qml/Sampler.qml" line="96"/>
+        <source>Play</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Deck.qml" line="331"/>
+        <source>Play
+Button</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="338"/>
+        <source>Play-marker position</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/ControllerSettings.qml" line="127"/>
+        <source>Please choose a color</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="49"/>
+        <source>Preview</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1937"/>
+        <source>Preview Deck</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/PreviewDeck.qml" line="40"/>
+        <source>PreviewDeck placeholder</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/ControllerCard.qml" line="209"/>
+        <source>Product</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="602"/>
+        <source>Qt Quick renderer: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="50"/>
+        <source>REL</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1487"/>
+        <source>Ramping sensitivity</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/RangeButton.qml" line="26"/>
+        <source>Range</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1559"/>
+        <source>Rate Adjust Buttons</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1510"/>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1552"/>
+        <source>Rate Controls</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="51"/>
+        <source>Rate/Key Adjustment Buttons</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Deck/Loop.qml" line="119"/>
+        <source>Recall</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Recording.qml" line="5"/>
+        <source>Recording</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="509"/>
+        <source>Reorder stems when volume changes</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Controller.qml" line="215"/>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1537"/>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="631"/>
+        <source>Reset</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1184"/>
+        <source>Reset on track load</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="610"/>
+        <source>Router</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="614"/>
+        <source>Runtime API reported by Qt Quick</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="852"/>
+        <source>SAMPLERS</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="52"/>
+        <source>SETTINGS</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Mixer/MainHeadphonePanel.qml" line="131"/>
+        <source>SPLIT</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="53"/>
+        <source>STEMS</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="384"/>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="387"/>
+        <source>Sample Rate</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/MainWindow.qml" line="167"/>
+        <source>Sampler</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1918"/>
+        <source>Sampler Bank</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="54"/>
+        <source>Samplers</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Controller.qml" line="249"/>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1585"/>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="666"/>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="665"/>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1896"/>
+        <source>Save</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="55"/>
+        <source>Save Bank</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="238"/>
+        <source>Scrolling Waveforms</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/DeveloperToolsWindow.qml" line="25"/>
+        <source>Search Term...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="430"/>
+        <source>Search completion</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="461"/>
+        <source>Search history keyboard shortcuts</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings.qml" line="70"/>
+        <source>Search...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/ControllerSettings.qml" line="268"/>
+        <source>Select file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/ControllerCard.qml" line="222"/>
+        <source>Serial number</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="994"/>
+        <source>Set intro start to main cue when analyzing tracks</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings.qml" line="207"/>
+        <source>Settings</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="435"/>
+        <source>Show beats until marker</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="449"/>
+        <source>Show time until marker</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="250"/>
+        <source>Simple</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="258"/>
+        <source>Simple, Filtered, HSV, RGB and Stacked are supported by the QML renderer.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="56"/>
+        <source>Size:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="212"/>
+        <source>Skin</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="57"/>
+        <source>Skin Settings</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1264"/>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1273"/>
+        <source>Slider orientation</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1209"/>
+        <source>Slider range</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="360"/>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="375"/>
+        <source>Sound API</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="287"/>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="290"/>
+        <source>Sound Clock</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="149"/>
+        <source>Sound hardware</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1132"/>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1146"/>
+        <source>Speed &amp; Key</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="58"/>
+        <source>Spinnies</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Deck.qml" line="370"/>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1574"/>
+        <source>Spinny</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="393"/>
+        <source>Split stereo signal</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="407"/>
+        <source>Split stereo signal is used by the RGB renderer.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="250"/>
+        <source>Stacked</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="59"/>
+        <source>Star Rating</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="307"/>
+        <source>Start in full-screen mode</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="587"/>
+        <source>Stats</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/StatsPerformance.qml" line="5"/>
+        <source>Stats &amp; Performance</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="489"/>
+        <source>Stem channel opacity</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="523"/>
+        <source>Stem display mode</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="499"/>
+        <source>Stem outline opacity</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="190"/>
+        <source>Stereo channels</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="60"/>
+        <source>Strength</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1699"/>
+        <source>Super Knobs</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="61"/>
+        <source>Superknob</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="62"/>
+        <source>Symmetric Overviews</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="63"/>
+        <source>Symmetric Time/Duration</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Sampler.qml" line="172"/>
+        <source>Sync</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1517"/>
+        <source>Sync Button</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="291"/>
+        <source>Sync deck zoom</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1236"/>
+        <source>Sync mode</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="64"/>
+        <source>TAP</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/MicrophoneUnit.qml" line="87"/>
+        <source>Talk</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Deck.qml" line="313"/>
+        <source>Tempo</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1411"/>
+        <source>Temporary</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="185"/>
+        <source>Theme &amp; Color</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="935"/>
+        <source>Time format</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="347"/>
+        <source>Toggle it with a single Alt key press</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="269"/>
+        <source>Tool tips</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Deck.qml" line="407"/>
+        <source>Toolbar</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="469"/>
+        <source>Top</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="65"/>
+        <source>Track Comment</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="66"/>
+        <source>Track has no STEMs</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1077"/>
+        <source>Track load point</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="658"/>
+        <source>Track palette</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1022"/>
+        <source>Track time display</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/ControllerCard.qml" line="235"/>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="175"/>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="244"/>
+        <source>Type</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="223"/>
+        <source>Unnamed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Deck/VinylControlsPlaceholder.qml" line="60"/>
+        <source>VINYL</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1532"/>
+        <source>VU meters</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/ControllerCard.qml" line="196"/>
+        <source>Vendor</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="67"/>
+        <source>Vinyl</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1527"/>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1569"/>
+        <source>Vinyl Control</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="68"/>
+        <source>Vinyl Control Options</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="349"/>
+        <source>Visual gain (all)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="382"/>
+        <source>Visual gain (high)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="360"/>
+        <source>Visual gain (low)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="371"/>
+        <source>Visual gain (mid)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="759"/>
+        <source>WAVEFORMS</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Deck.qml" line="274"/>
+        <source>Waveform overview</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="14"/>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1628"/>
+        <source>Waveforms</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/ControllerCard.qml" line="545"/>
+        <source>Wiki Link</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1370"/>
+        <source>decks</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Deck/Loop.qml" line="119"/>
+        <source>exit</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1406"/>
+        <source>hide mixer to select</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/MicrophoneUnit.qml" line="129"/>
+        <source>mic %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="69"/>
+        <source>mini</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1154"/>
+        <source>or tempo &amp; pitch</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1812"/>
+        <source>sample decks</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1692"/>
+        <source>units</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="579"/>
+        <source>unknown</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>SoftwareWaveformWidget</name>
     <message>
         <location filename="../../src/waveform/widgets/softwarewaveformwidget.h" line="17"/>
         <source>Filtered</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>SoundHardware</name>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="20"/>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="396"/>
+        <source>%1 Hz</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="439"/>
+        <source>%1 ms</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="325"/>
+        <source>Better</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="321"/>
+        <source>Faster</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="329"/>
+        <source>Near-hi-fi quality</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="324"/>
+        <source>Rubberband</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="328"/>
+        <source>Rubberband R3</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="320"/>
+        <source>Soundtouch</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -13537,6 +15608,54 @@ may introduce a &apos;pumping&apos; effect and/or distortion.</source>
     <message>
         <location filename="../../src/soundio/soundmanager.cpp" line="509"/>
         <source>Error opening &quot;%1&quot;</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>SourceTree</name>
+    <message>
+        <location filename="../../res/qml/Library/SourceTree.qml" line="111"/>
+        <source>Album</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Library/SourceTree.qml" line="163"/>
+        <source>All...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Library/SourceTree.qml" line="102"/>
+        <source>Artist</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Library/SourceTree.qml" line="153"/>
+        <source>Bitrate</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Library/SourceTree.qml" line="127"/>
+        <source>Bpm</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Library/SourceTree.qml" line="144"/>
+        <source>File Type</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Library/SourceTree.qml" line="135"/>
+        <source>Key</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Library/SourceTree.qml" line="94"/>
+        <source>Title</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Library/SourceTree.qml" line="119"/>
+        <source>Year</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -13594,6 +15713,14 @@ may introduce a &apos;pumping&apos; effect and/or distortion.</source>
     </message>
 </context>
 <context>
+    <name>StemControls</name>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Waveforms/StemControls.qml" line="71"/>
+        <source>Track has no STEMs</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>TagFetcher</name>
     <message>
         <location filename="../../src/musicbrainz/tagfetcher.cpp" line="39"/>
@@ -13623,6 +15750,19 @@ may introduce a &apos;pumping&apos; effect and/or distortion.</source>
     <message>
         <location filename="../../src/musicbrainz/tagfetcher.cpp" line="174"/>
         <source>Retrieving metadata from MusicBrainz</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>TitleTimeRowsCompact</name>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Deck/TitleTimeRowsCompact.qml" line="81"/>
+        <source>Unknown Artist</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Deck/TitleTimeRowsCompact.qml" line="48"/>
+        <source>Unknown Title</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -16231,6 +18371,80 @@ Use this to change only the effected (wet) signal with EQ and filter effects.</s
         <source>Displays the artist and title of the loaded track.</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <location filename="../../src/skin/legacy/tooltips.cpp" line="1014"/>
+        <source>Flashing frame:</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>Track</name>
+    <message>
+        <location filename="../../res/qml/Library/Track.qml" line="90"/>
+        <source>Add to playlists</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Library/Track.qml" line="120"/>
+        <location filename="../../res/qml/Library/Track.qml" line="123"/>
+        <source>Analyze</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Library/Track.qml" line="105"/>
+        <source>Crates</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Library/Track.qml" line="111"/>
+        <source>Create New Crate</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Library/Track.qml" line="96"/>
+        <source>Create New Playlist</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Library/Track.qml" line="52"/>
+        <source>Deck</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Library/Track.qml" line="58"/>
+        <source>Deck %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Library/Track.qml" line="40"/>
+        <source>File</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Library/Track.qml" line="46"/>
+        <source>Load to</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Library/Track.qml" line="131"/>
+        <source>Reanalyze</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Library/Track.qml" line="135"/>
+        <source>Reanalyze (constant BPM)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Library/Track.qml" line="139"/>
+        <source>Reanalyze (variable BPM)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Library/Track.qml" line="69"/>
+        <source>Sampler</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>TrackCollection</name>
@@ -16410,6 +18624,29 @@ Use this to change only the effected (wet) signal with EQ and filter effects.</s
     <message>
         <location filename="../../src/widget/wcolorpicker.cpp" line="197"/>
         <source>Custom color</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>WCoverArtLabel</name>
+    <message>
+        <location filename="../../src/widget/wcoverartlabel.cpp" line="62"/>
+        <source>Displays options for editing cover artwork.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/widget/wcoverartlabel.cpp" line="56"/>
+        <source>Left-click</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/widget/wcoverartlabel.cpp" line="57"/>
+        <source>Opens separate artwork viewer.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/widget/wcoverartlabel.cpp" line="61"/>
+        <source>Right-click</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -18002,6 +20239,11 @@ If this is already a jump cue, swap the jump position and the cue/target positio
             <numerusform></numerusform>
         </translation>
     </message>
+    <message numerus="yes">
+        <location filename="../../src/widget/wtrackmenu.cpp" line="2576"/>
+        <source>Moving %n track file(s) to trash...</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>WTrackProperty</name>
@@ -18097,6 +20339,24 @@ If this is already a jump cue, swap the jump position and the cue/target positio
     <message>
         <location filename="../../src/widget/wtracktableviewheader.cpp" line="265"/>
         <source>Shuffle Tracks</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>WaveformOverview</name>
+    <message>
+        <location filename="../../res/qml/Mixxx/Controls/WaveformOverview.qml" line="31"/>
+        <source>Finalizing...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Mixxx/Controls/WaveformOverview.qml" line="22"/>
+        <source>Loading track...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Mixxx/Controls/WaveformOverview.qml" line="28"/>
+        <source>Ready to play, analyzing...</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -18385,6 +20645,23 @@ Please select an input device in the sound hardware preferences first.</source>
         <source>&amp;Preferences</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <location filename="../../src/qml/qmlapplication.cpp" line="309"/>
+        <source>There is no input device selected for this auxiliary.
+Do you want to select an input device?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/qml/qmlapplication.cpp" line="301"/>
+        <source>There is no input device selected for this microphone.
+Do you want to select an input device?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/qml/qmlapplication.cpp" line="350"/>
+        <source>skin</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>mixxx::qml::QmlControllerDeviceProxy</name>
@@ -18393,6 +20670,67 @@ Please select an input device in the sound hardware preferences first.</source>
         <location filename="../../src/qml/qmlpreferencesproxy.cpp" line="410"/>
         <location filename="../../src/qml/qmlpreferencesproxy.cpp" line="422"/>
         <source>N/A</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>mixxx::qml::QmlLibraryProxy</name>
+    <message numerus="yes">
+        <location filename="../../src/qml/qmllibraryproxy.cpp" line="278"/>
+        <source>%n moved track(s) detected</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../../src/qml/qmllibraryproxy.cpp" line="274"/>
+        <source>%n new track(s) found</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../../src/qml/qmllibraryproxy.cpp" line="292"/>
+        <source>%n track(s) in total</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../../src/qml/qmllibraryproxy.cpp" line="281"/>
+        <source>%n track(s) missing (%1 total)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../../src/qml/qmllibraryproxy.cpp" line="287"/>
+        <source>%n track(s) rediscovered</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/qml/qmllibraryproxy.cpp" line="261"/>
+        <source>Add directories in the library preferences.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/qml/qmllibraryproxy.cpp" line="257"/>
+        <source>Library scan finished</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/qml/qmllibraryproxy.cpp" line="271"/>
+        <source>No changes detected.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/qml/qmllibraryproxy.cpp" line="260"/>
+        <source>No music directories configured for scanning.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/qml/qmllibraryproxy.cpp" line="265"/>
+        <source>Scan took %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>mixxx::qml::QmlPlayerManagerProxy</name>
+    <message>
+        <location filename="../../src/qml/qmlplayermanagerproxy.cpp" line="129"/>
+        <source>Audio (%1)</source>
         <translation type="unfinished"></translation>
     </message>
 </context>

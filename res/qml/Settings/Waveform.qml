@@ -11,7 +11,7 @@ Category {
     id: root
 
     property bool dirty: false
-    label: "Waveforms"
+    label: qsTranslate("SkinLabels", "Waveforms")
     readonly property string graphicsApiName: {
         switch (GraphicsInfo.api) {
         case GraphicsInfo.OpenGL:
@@ -166,19 +166,19 @@ Category {
                 color: Theme.white
                 font.pixelSize: 14
                 font.weight: Font.DemiBold
-                text: "Overview Waveforms"
+                text: qsTranslate("SkinLabels", "Overview Waveforms")
             }
             RowLayout {
                 Layout.fillWidth: true
 
                 WaveformSettingParameter {
-                    label: "Type"
+                    label: qsTranslate("SkinLabels", "Type")
                 }
                 Skin.ComboBox {
                     id: overviewTypeInput
 
                     Layout.preferredWidth: 180
-                    model: ["Filtered", "HSV", "RGB"]
+                    model: [qsTranslate("SkinLabels", "Filtered"), "HSV", "RGB"]
 
                     onCurrentIndexChanged: root.markDirty()
                 }
@@ -187,7 +187,7 @@ Category {
                 Layout.fillWidth: true
 
                 WaveformSettingParameter {
-                    label: "Stereo channels"
+                    label: qsTranslate("SkinLabels", "Stereo channels")
                 }
                 RatioChoice {
                     id: overviewStereoInput
@@ -201,7 +201,7 @@ Category {
                 Layout.fillWidth: true
 
                 WaveformSettingParameter {
-                    label: "Minute markers"
+                    label: qsTranslate("SkinLabels", "Minute markers")
                 }
                 RatioChoice {
                     id: overviewMinuteMarkersInput
@@ -215,7 +215,7 @@ Category {
                 Layout.fillWidth: true
 
                 WaveformSettingParameter {
-                    label: "Gain scaling"
+                    label: qsTranslate("SkinLabels", "Gain scaling")
                 }
                 RatioChoice {
                     id: overviewScalingInput
@@ -235,19 +235,19 @@ Category {
                 color: Theme.white
                 font.pixelSize: 14
                 font.weight: Font.DemiBold
-                text: "Scrolling Waveforms"
+                text: qsTranslate("SkinLabels", "Scrolling Waveforms")
             }
             RowLayout {
                 Layout.fillWidth: true
 
                 WaveformSettingParameter {
-                    label: "Type"
+                    label: qsTranslate("SkinLabels", "Type")
                 }
                 Skin.ComboBox {
                     id: waveformTypeInput
 
                     Layout.preferredWidth: 180
-                    model: ["Simple", "Filtered", "HSV", "RGB", "Stacked"]
+                    model: [qsTranslate("SkinLabels", "Simple"), qsTranslate("SkinLabels", "Filtered"), "HSV", "RGB", qsTranslate("SkinLabels", "Stacked")]
 
                     onCurrentIndexChanged: root.markDirty()
                 }
@@ -255,14 +255,14 @@ Category {
             Text {
                 Layout.fillWidth: true
                 color: Theme.midGray
-                text: "Simple, Filtered, HSV, RGB and Stacked are supported by the QML renderer."
+                text: qsTranslate("SkinLabels", "Simple, Filtered, HSV, RGB and Stacked are supported by the QML renderer.")
                 wrapMode: Text.WordWrap
             }
             RowLayout {
                 Layout.fillWidth: true
 
                 WaveformSettingParameter {
-                    label: "Enabled"
+                    label: qsTranslate("SkinLabels", "Enabled")
                 }
                 RatioChoice {
                     id: waveformEnabledInput
@@ -276,7 +276,7 @@ Category {
                 id: frameRateInput
 
                 decimals: 0
-                label: "Frame rate"
+                label: qsTranslate("SkinLabels", "Frame rate")
                 max: 240
                 min: 10
                 suffix: " fps"
@@ -288,7 +288,7 @@ Category {
                 Layout.fillWidth: true
 
                 WaveformSettingParameter {
-                    label: "Sync deck zoom"
+                    label: qsTranslate("SkinLabels", "Sync deck zoom")
                 }
                 RatioChoice {
                     id: zoomSynchronizationInput
@@ -302,7 +302,7 @@ Category {
                 id: defaultZoomInput
 
                 decimals: 0
-                label: "Default zoom"
+                label: qsTranslate("SkinLabels", "Default zoom")
                 max: 10
                 min: 1
                 suffix: "x"
@@ -313,7 +313,7 @@ Category {
                 id: endOfTrackWarningInput
 
                 decimals: 0
-                label: "End-of-track warning"
+                label: qsTranslate("SkinLabels", "End-of-track warning")
                 max: 120
                 min: 0
                 suffix: "s"
@@ -324,7 +324,7 @@ Category {
                 id: beatGridAlphaInput
 
                 decimals: 0
-                label: "Beat-grid opacity"
+                label: qsTranslate("SkinLabels", "Beat-grid opacity")
                 max: 100
                 min: 0
                 suffix: "%"
@@ -335,7 +335,7 @@ Category {
                 id: playMarkerPositionInput
 
                 decimals: 0
-                label: "Play-marker position"
+                label: qsTranslate("SkinLabels", "Play-marker position")
                 max: 100
                 min: 0
                 suffix: "%"
@@ -346,7 +346,7 @@ Category {
                 id: visualGainAllInput
 
                 decimals: 2
-                label: "Visual gain (all)"
+                label: qsTranslate("SkinLabels", "Visual gain (all)")
                 max: 3
                 min: 0
                 suffix: "x"
@@ -357,7 +357,7 @@ Category {
                 id: visualGainLowInput
 
                 decimals: 2
-                label: "Visual gain (low)"
+                label: qsTranslate("SkinLabels", "Visual gain (low)")
                 max: 3
                 min: 0
                 suffix: "x"
@@ -368,7 +368,7 @@ Category {
                 id: visualGainMidInput
 
                 decimals: 2
-                label: "Visual gain (mid)"
+                label: qsTranslate("SkinLabels", "Visual gain (mid)")
                 max: 3
                 min: 0
                 suffix: "x"
@@ -379,7 +379,7 @@ Category {
                 id: visualGainHighInput
 
                 decimals: 2
-                label: "Visual gain (high)"
+                label: qsTranslate("SkinLabels", "Visual gain (high)")
                 max: 3
                 min: 0
                 suffix: "x"
@@ -390,7 +390,7 @@ Category {
                 Layout.fillWidth: true
 
                 WaveformSettingParameter {
-                    label: "Split stereo signal"
+                    label: qsTranslate("SkinLabels", "Split stereo signal")
                 }
                 RatioChoice {
                     id: splitStereoSignalInput
@@ -404,14 +404,14 @@ Category {
             Text {
                 Layout.fillWidth: true
                 color: Theme.midGray
-                text: "Split stereo signal is used by the RGB renderer."
+                text: qsTranslate("SkinLabels", "Split stereo signal is used by the RGB renderer.")
                 wrapMode: Text.WordWrap
             }
             RowLayout {
                 Layout.fillWidth: true
 
                 WaveformSettingParameter {
-                    label: "High detail (legacy)"
+                    label: qsTranslate("SkinLabels", "High detail (legacy)")
                 }
                 RatioChoice {
                     id: highDetailInput
@@ -425,14 +425,14 @@ Category {
             Text {
                 Layout.fillWidth: true
                 color: Theme.midGray
-                text: "High detail is retained for compatibility but is unavailable in the QML scene-graph renderer."
+                text: qsTranslate("SkinLabels", "High detail is retained for compatibility but is unavailable in the QML scene-graph renderer.")
                 wrapMode: Text.WordWrap
             }
             RowLayout {
                 Layout.fillWidth: true
 
                 WaveformSettingParameter {
-                    label: "Show beats until marker"
+                    label: qsTranslate("SkinLabels", "Show beats until marker")
                 }
                 RatioChoice {
                     id: untilMarkShowBeatsInput
@@ -446,7 +446,7 @@ Category {
                 Layout.fillWidth: true
 
                 WaveformSettingParameter {
-                    label: "Show time until marker"
+                    label: qsTranslate("SkinLabels", "Show time until marker")
                 }
                 RatioChoice {
                     id: untilMarkShowTimeInput
@@ -460,13 +460,13 @@ Category {
                 Layout.fillWidth: true
 
                 WaveformSettingParameter {
-                    label: "Marker alignment"
+                    label: qsTranslate("SkinLabels", "Marker alignment")
                 }
                 Skin.ComboBox {
                     id: untilMarkAlignInput
 
                     Layout.preferredWidth: 180
-                    model: ["Top", "Center", "Bottom"]
+                    model: [qsTranslate("SkinLabels", "Top"), qsTranslate("SkinLabels", "Center"), qsTranslate("SkinLabels", "Bottom")]
 
                     onCurrentIndexChanged: root.markDirty()
                 }
@@ -475,7 +475,7 @@ Category {
                 id: untilMarkTextSizeInput
 
                 decimals: 0
-                label: "Marker text size"
+                label: qsTranslate("SkinLabels", "Marker text size")
                 max: 48
                 min: 6
                 suffix: "px"
@@ -486,7 +486,7 @@ Category {
                 id: stemOpacityInput
 
                 decimals: 2
-                label: "Stem channel opacity"
+                label: qsTranslate("SkinLabels", "Stem channel opacity")
                 max: 1
                 min: 0
 
@@ -496,7 +496,7 @@ Category {
                 id: stemOutlineOpacityInput
 
                 decimals: 2
-                label: "Stem outline opacity"
+                label: qsTranslate("SkinLabels", "Stem outline opacity")
                 max: 1
                 min: 0
 
@@ -506,7 +506,7 @@ Category {
                 Layout.fillWidth: true
 
                 WaveformSettingParameter {
-                    label: "Reorder stems when volume changes"
+                    label: qsTranslate("SkinLabels", "Reorder stems when volume changes")
                 }
                 RatioChoice {
                     id: stemReorderInput
@@ -520,7 +520,7 @@ Category {
                 Layout.fillWidth: true
 
                 WaveformSettingParameter {
-                    label: "Stem display mode"
+                    label: qsTranslate("SkinLabels", "Stem display mode")
                 }
                 RatioChoice {
                     id: stemDisplayModeInput
@@ -540,13 +540,13 @@ Category {
                 color: Theme.white
                 font.pixelSize: 14
                 font.weight: Font.DemiBold
-                text: "Caching"
+                text: qsTranslate("SkinLabels", "Caching")
             }
             RowLayout {
                 Layout.fillWidth: true
 
                 WaveformSettingParameter {
-                    label: "Enable waveform caching"
+                    label: qsTranslate("SkinLabels", "Enable waveform caching")
                 }
                 RatioChoice {
                     id: cachingInput
@@ -560,7 +560,7 @@ Category {
                 Layout.fillWidth: true
 
                 WaveformSettingParameter {
-                    label: "Generate while analyzing"
+                    label: qsTranslate("SkinLabels", "Generate while analyzing")
                 }
                 RatioChoice {
                     id: generateWithAnalysisInput
@@ -576,10 +576,10 @@ Category {
                 Text {
                     Layout.fillWidth: true
                     color: Theme.white
-                    text: "Cached waveforms occupy " + (Mixxx.Library.waveformCacheDiskUsage || "unknown") + " on disk."
+                    text: qsTranslate("SkinLabels", "Cached waveforms occupy %1 on disk.").arg(Mixxx.Library.waveformCacheDiskUsage || qsTranslate("SkinLabels", "unknown"))
                 }
                 Skin.Button {
-                    text: "Clear cached waveforms"
+                    text: qsTranslate("SkinLabels", "Clear cached waveforms")
 
                     onPressed: Mixxx.Library.clearCachedWaveforms()
                 }
@@ -594,12 +594,12 @@ Category {
                 color: Theme.white
                 font.pixelSize: 14
                 font.weight: Font.DemiBold
-                text: "Graphics API Status"
+                text: qsTranslate("SkinLabels", "Graphics API Status")
             }
             Text {
                 Layout.fillWidth: true
                 color: Theme.white
-                text: "Qt Quick renderer: " + root.graphicsApiName
+                text: qsTranslate("SkinLabels", "Qt Quick renderer: %1").arg(root.graphicsApiName)
             }
             Text {
                 Layout.fillWidth: true
@@ -611,7 +611,7 @@ Category {
             Text {
                 Layout.fillWidth: true
                 color: Theme.midGray
-                text: GraphicsInfo.api === GraphicsInfo.OpenGL ? "OpenGL " + GraphicsInfo.majorVersion + "." + GraphicsInfo.minorVersion : "Runtime API reported by Qt Quick"
+                text: GraphicsInfo.api === GraphicsInfo.OpenGL ? "OpenGL " + GraphicsInfo.majorVersion + "." + GraphicsInfo.minorVersion : qsTranslate("SkinLabels", "Runtime API reported by Qt Quick")
             }
         }
     }
@@ -628,7 +628,7 @@ Category {
             anchors.left: parent.left
             backgroundColor: "#7D3B3B"
             opacity: enabled ? 1.0 : 0.5
-            text: "Reset"
+            text: qsTranslate("SkinLabels", "Reset")
 
             onPressed: {
                 root.reset();
@@ -650,7 +650,7 @@ Category {
                 activeColor: "#999999"
                 backgroundColor: "#3F3F3F"
                 opacity: enabled ? 1.0 : 0.5
-                text: "Cancel"
+                text: qsTranslate("SkinLabels", "Cancel")
                 visible: root.dirty
 
                 onPressed: {
@@ -662,7 +662,7 @@ Category {
                 backgroundColor: root.dirty ? "#3a60be" : "#3F3F3F"
                 enabled: root.dirty
                 opacity: enabled ? 1.0 : 0.5
-                text: "Save"
+                text: qsTranslate("SkinLabels", "Save")
 
                 onPressed: {
                     errorMessage.text = "";

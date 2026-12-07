@@ -18,7 +18,7 @@ Rectangle {
         anchors.horizontalCenter: parent.horizontalCenter
         anchors.top: parent.top
         color: Theme.deckLoopLabelColor
-        text: "Loop"
+        text: qsTranslate("SkinLabels", "Loop")
     }
     Mixxx.ControlProxy {
         id: trackLoadedControl
@@ -92,7 +92,7 @@ Rectangle {
             implicitHeight: 26
             key: "loop_in"
             normalColor: root.buttonColor
-            text: "In"
+            text: qsTranslate("SkinLabels", "In")
         }
         Skin.ControlButton {
             id: loopOutButton
@@ -104,7 +104,7 @@ Rectangle {
             implicitHeight: 26
             key: "loop_out"
             normalColor: root.buttonColor
-            text: "Out"
+            text: qsTranslate("SkinLabels", "Out")
         }
         Skin.ControlButton {
             id: loopRecallButton
@@ -116,7 +116,7 @@ Rectangle {
             implicitHeight: 26
             key: loopEnabled.value ? "loop_enabled" : "reloop_toggle"
             normalColor: root.buttonColor
-            text: loopEnabled.value ? "exit" : "Recall"
+            text: loopEnabled.value ? qsTranslate("SkinLabels", "exit") : qsTranslate("SkinLabels", "Recall")
             toggleable: loopEnabled.value
         }
     }

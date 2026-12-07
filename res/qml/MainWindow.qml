@@ -120,7 +120,7 @@ Item {
 
                     activeColor: Theme.white
                     checkable: true
-                    text: "4 Decks"
+                    text: qsTranslate("SkinLabels", "4 Decks")
                     visible: root.height > 515
                 }
                 Skin.Button {
@@ -128,7 +128,7 @@ Item {
 
                     activeColor: Theme.white
                     checkable: true
-                    text: "Library"
+                    text: qsTranslate("SkinLabels", "Library")
 
                     onCheckedChanged: () => {
                         showMaximizedLibrary.value = this.checked;
@@ -150,21 +150,21 @@ Item {
 
                     activeColor: Theme.white
                     checkable: true
-                    text: "Effects"
+                    text: qsTranslate("SkinLabels", "Effects")
                 }
                 Skin.Button {
                     id: showAuxButton
 
                     activeColor: Theme.white
                     checkable: true
-                    text: "Aux"
+                    text: qsTranslate("SkinLabels", "Aux")
                 }
                 Skin.Button {
                     id: showSamplersButton
 
                     activeColor: Theme.white
                     checkable: true
-                    text: "Sampler"
+                    text: qsTranslate("SkinLabels", "Sampler")
                 }
                 Item {
                     Layout.fillWidth: true
@@ -174,7 +174,7 @@ Item {
 
                     activeColor: Theme.white
                     checkable: true
-                    text: "Edit"
+                    text: qsTranslate("SkinLabels", "Edit")
                 }
                 Skin.Button {
                     id: showDevToolsButton
@@ -182,7 +182,7 @@ Item {
                     activeColor: Theme.white
                     checkable: true
                     checked: devToolsWindow.visible
-                    text: "Develop"
+                    text: qsTranslate("SkinLabels", "Develop")
 
                     onClicked: {
                         if (devToolsWindow.visible)

@@ -235,7 +235,7 @@ Item {
                 Layout.minimumWidth: 120
                 editLabel.color: Theme.white
                 editLabel.font.capitalization: Font.AllUppercase
-                editLabel.text: "Loop"
+                editLabel.text: qsTranslate("SkinLabels", "Loop")
                 editOverlay.color: Theme.midGray
                 height: 92
 
@@ -252,7 +252,7 @@ Item {
                 Layout.preferredWidth: 120
                 editLabel.color: Theme.white
                 editLabel.font.capitalization: Font.AllUppercase
-                editLabel.text: "Beatjump"
+                editLabel.text: qsTranslate("SkinLabels", "Beatjump")
                 editOverlay.color: Theme.midGray
                 height: 92
 
@@ -271,7 +271,7 @@ Item {
                 blurRadius: 4
                 editLabel.color: Theme.white
                 editLabel.font.pixelSize: 14
-                editLabel.text: "Waveform overview"
+                editLabel.text: qsTranslate("SkinLabels", "Waveform overview")
                 editOverlay.color: Qt.alpha('black', 0.5)
 
                 DeckComponent.WaveformOverview {
@@ -293,7 +293,7 @@ Item {
                 Layout.fillHeight: true
                 editLabel.color: Theme.midGray
                 editLabel.font.capitalization: Font.AllUppercase
-                editLabel.text: "FX Assign"
+                editLabel.text: qsTranslate("SkinLabels", "FX Assign")
                 editOverlay.color: Theme.darkGray2
                 width: 135
 
@@ -310,7 +310,7 @@ Item {
                 Layout.preferredWidth: 75
                 blurRadius: 4
                 editLabel.color: Theme.white
-                editLabel.text: "Tempo"
+                editLabel.text: qsTranslate("SkinLabels", "Tempo")
                 editOverlay.color: Qt.alpha('black', 0.5)
 
                 DeckComponent.TempoColumn {
@@ -328,7 +328,7 @@ Item {
                 Layout.preferredWidth: 60
                 editLabel.color: Theme.white
                 editLabel.horizontalAlignment: Text.AlignHCenter
-                editLabel.text: "Play\nButton"
+                editLabel.text: qsTranslate("SkinLabels", "Play\nButton")
                 editOverlay.border.color: '#000000'
                 editOverlay.border.width: 2
                 editOverlay.color: Theme.darkGray2
@@ -348,7 +348,7 @@ Item {
                 Layout.preferredWidth: 60
                 editLabel.color: Theme.white
                 editLabel.horizontalAlignment: Text.AlignHCenter
-                editLabel.text: "Cue\nButton"
+                editLabel.text: qsTranslate("SkinLabels", "Cue\nButton")
                 editOverlay.border.color: '#000000'
                 editOverlay.border.width: 2
                 editOverlay.color: Theme.darkGray2
@@ -367,7 +367,7 @@ Item {
                 Layout.alignment: Qt.AlignTop
                 editLabel.color: Theme.midGray
                 editLabel.font.pixelSize: 14
-                editLabel.text: "Spinny"
+                editLabel.text: qsTranslate("SkinLabels", "Spinny")
                 editOverlay.color: "#BDBDBD"
                 editOverlay.radius: height
                 height: 140
@@ -404,7 +404,7 @@ Item {
                 blurRadius: 4
                 editLabel.color: Theme.white
                 editLabel.font.pixelSize: 14
-                editLabel.text: "Toolbar"
+                editLabel.text: qsTranslate("SkinLabels", "Toolbar")
                 editOverlay.color: Qt.alpha('black', 0.5)
 
                 DeckComponent.Toolbar {
@@ -422,7 +422,7 @@ Item {
                 blurRadius: 4
                 editLabel.color: Theme.white
                 editLabel.font.pixelSize: 14
-                editLabel.text: "Hotcue & Stem"
+                editLabel.text: qsTranslate("SkinLabels", "Hotcue & Stem")
                 editOverlay.color: Qt.alpha('black', 0.5)
                 height: 92
 

@@ -378,7 +378,7 @@ Rectangle {
                 Layout.margins: 15
                 color: '#626262'
                 font.pixelSize: 14
-                text: "Inputs"
+                text: qsTranslate("SkinLabels", "Inputs")
             }
             ListView {
                 id: inputList
@@ -503,13 +503,13 @@ Rectangle {
                     }
 
                     Mixxx.SettingParameter {
-                        label: "Multi-Soundcard Synchronization"
+                        label: qsTranslate("SkinLabels", "Multi-Soundcard Synchronization")
                     }
                 }
                 Text {
                     color: Theme.white
                     font.pixelSize: 14
-                    text: "Multi-Soundcard Synchronization"
+                    text: qsTranslate("SkinLabels", "Multi-Soundcard Synchronization")
                 }
                 Item {
                     Layout.fillWidth: true
@@ -533,7 +533,7 @@ Rectangle {
                 Layout.margins: 15
                 color: '#626262'
                 font.pixelSize: 14
-                text: "Outputs"
+                text: qsTranslate("SkinLabels", "Outputs")
             }
             ListView {
                 id: outputList
@@ -743,25 +743,25 @@ Rectangle {
             label: "PFL"
         }
         Mixxx.SettingParameter {
-            label: "Main"
+            label: qsTranslate("SkinLabels", "Main")
         }
         Mixxx.SettingParameter {
-            label: "Booth"
+            label: qsTranslate("SkinLabels", "Booth")
         }
         Mixxx.SettingParameter {
-            label: "Mixer"
+            label: qsTranslate("SkinLabels", "Mixer")
         }
         Mixxx.SettingParameter {
-            label: "Decks"
+            label: qsTranslate("SkinLabels", "Decks")
         }
         Mixxx.SettingParameter {
-            label: "Input"
+            label: qsTranslate("SkinLabels", "Input")
         }
         Mixxx.SettingParameter {
-            label: "Output"
+            label: qsTranslate("SkinLabels", "Output")
         }
         Mixxx.SettingParameter {
-            label: "Broadcast"
+            label: qsTranslate("SkinLabels", "Broadcast")
         }
     }
     Repeater {

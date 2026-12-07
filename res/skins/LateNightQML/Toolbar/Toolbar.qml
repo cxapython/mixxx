@@ -728,7 +728,7 @@ Rectangle {
                 id: maximizeLibraryButton
 
                 buttonWidth: 80
-                text: "BIG LIBRARY"
+                text: qsTranslate("SkinLabels", "BIG LIBRARY")
 
                 onActivated: {
                     showMaximizedLibraryControl.value = checked ? 1.0 : 0.0;
@@ -756,7 +756,7 @@ Rectangle {
                     id: showWaveformsButton
 
                     buttonWidth: 80
-                    text: "WAVEFORMS"
+                    text: qsTranslate("SkinLabels", "WAVEFORMS")
 
                     onActivated: {
                         root.setShowWaveforms(checked);
@@ -780,7 +780,7 @@ Rectangle {
                     id: show4DecksButton
 
                     buttonWidth: 52
-                    text: "4 DECKS"
+                    text: qsTranslate("SkinLabels", "4 DECKS")
 
                     onActivated: {
                         root.setShow4Decks(checked);
@@ -803,7 +803,7 @@ Rectangle {
                     id: showMixerButton
 
                     buttonWidth: 48
-                    text: "MIXER"
+                    text: qsTranslate("SkinLabels", "MIXER")
 
                     onActivated: {
                         root.setShowMixer(checked);
@@ -826,7 +826,7 @@ Rectangle {
                     id: showEffectsButton
 
                     buttonWidth: 59
-                    text: "EFFECTS"
+                    text: qsTranslate("SkinLabels", "EFFECTS")
 
                     onActivated: {
                         showEffectRackControl.value = checked ? 1.0 : 0.0;
@@ -849,7 +849,7 @@ Rectangle {
                     id: showSamplersButton
 
                     buttonWidth: 71
-                    text: "SAMPLERS"
+                    text: qsTranslate("SkinLabels", "SAMPLERS")
 
                     onActivated: {
                         showSamplersControl.value = checked ? 1.0 : 0.0;
@@ -872,7 +872,7 @@ Rectangle {
                     id: showMicAuxButton
 
                     buttonWidth: 61
-                    text: "MIC/AUX"
+                    text: qsTranslate("SkinLabels", "MIC/AUX")
 
                     onActivated: {
                         showMicAuxControl.value = checked ? 1.0 : 0.0;
@@ -893,7 +893,7 @@ Rectangle {
                     id: maxLibraryDecksButton
 
                     buttonWidth: 52
-                    text: "DECKS"
+                    text: qsTranslate("SkinLabels", "DECKS")
 
                     onActivated: {
                         root.setShowMaximizedDecks(checked);
@@ -918,7 +918,7 @@ Rectangle {
 
                     buttonWidth: 52
                     checked: show4DecksButton.checked
-                    text: "4 DECKS"
+                    text: qsTranslate("SkinLabels", "4 DECKS")
 
                     onActivated: {
                         root.setShow4Decks(checked);
@@ -1367,7 +1367,7 @@ Rectangle {
                     color: LateNightTheme.toolbarSettingsTextColor
                     font.family: "Open Sans"
                     font.pixelSize: 13
-                    text: "decks"
+                    text: qsTranslate("SkinLabels", "decks")
                 }
             }
             RowLayout {
@@ -1380,7 +1380,7 @@ Rectangle {
                     color: LateNightTheme.toolbarSettingsTextColor
                     font.family: "Open Sans"
                     font.pixelSize: 12
-                    text: "Deck Size:"
+                    text: qsTranslate("SkinLabels", "Deck Size:")
                 }
                 Item {
                     id: hideMixerBtn
@@ -1403,7 +1403,7 @@ Rectangle {
                         color: hideMixerMouseArea.containsMouse ? LateNightTheme.toolbarMenuHoverTextColor : LateNightTheme.toolbarSettingsTextColor
                         font.family: "Open Sans"
                         font.pixelSize: 12
-                        text: "hide mixer to select"
+                        text: qsTranslate("SkinLabels", "hide mixer to select")
                     }
 
                     MouseArea {
@@ -1425,7 +1425,7 @@ Rectangle {
                     ToolbarMenuInlineChoice {
                         checked: deckSizeControl.value === Toolbar.Full
                         minimumWidth: 40
-                        text: "Full"
+                        text: qsTranslate("SkinLabels", "Full")
 
                         onClicked: {
                             root.setDeckSize(Toolbar.Full);
@@ -1434,7 +1434,7 @@ Rectangle {
                     ToolbarMenuInlineChoice {
                         checked: deckSizeControl.value === Toolbar.Compact
                         minimumWidth: 66
-                        text: "Compact"
+                        text: qsTranslate("SkinLabels", "Compact")
 
                         onClicked: {
                             root.setDeckSize(Toolbar.Compact);
@@ -1443,7 +1443,7 @@ Rectangle {
                     ToolbarMenuInlineChoice {
                         checked: deckSizeControl.value === Toolbar.Mini
                         minimumWidth: 40
-                        text: "Mini"
+                        text: qsTranslate("SkinLabels", "Mini")
 
                         onClicked: {
                             root.setDeckSize(Toolbar.Mini);
@@ -1460,7 +1460,7 @@ Rectangle {
                 ToolbarMenuToggle {
                     Layout.fillWidth: false
                     control: showHotcuesControl
-                    text: "Hotcues"
+                    text: qsTranslate("SkinLabels", "Hotcues")
                 }
                 ToolbarMenuInlineChoice {
                     checked: showHotcuesControl.value > 0 && show8HotcuesControl.value <= 0
@@ -1497,93 +1497,93 @@ Rectangle {
             ToolbarMenuToggle {
                 visible: root.compactDeckSettingsVisible
                 control: showLoopControlsCompactControl
-                text: "Loop Controls"
+                text: qsTranslate("SkinLabels", "Loop Controls")
             }
             ToolbarMenuToggle {
                 visible: root.compactDeckSettingsVisible
                 control: showBeatjumpControlsCompactControl
-                text: "Beatjump Controls"
+                text: qsTranslate("SkinLabels", "Beatjump Controls")
             }
             ToolbarMenuToggle {
                 visible: root.compactDeckSettingsVisible
                 control: showRateControlsCompactControl
-                text: "Rate Controls"
+                text: qsTranslate("SkinLabels", "Rate Controls")
             }
             ToolbarMenuToggle {
                 enabled: showRateControlsCompactControl.value > 0
                 indent: 14
                 visible: root.compactDeckSettingsVisible
                 control: showSyncButtonCompactControl
-                text: "Sync Button"
+                text: qsTranslate("SkinLabels", "Sync Button")
             }
             ToolbarMenuToggle {
                 visible: root.compactDeckSettingsVisible
                 control: showKeyControlsCompactControl
-                text: "Key Controls"
+                text: qsTranslate("SkinLabels", "Key Controls")
             }
             ToolbarMenuToggle {
                 visible: root.compactDeckSettingsVisible
                 control: showVinylControlsControl
-                text: "Vinyl Control"
+                text: qsTranslate("SkinLabels", "Vinyl Control")
             }
             ToolbarMenuToggle {
                 visible: root.compactDeckSettingsVisible
                 control: showVuMetersCompactControl
-                text: "VU meters"
+                text: qsTranslate("SkinLabels", "VU meters")
             }
             ToolbarMenuToggle {
                 visible: root.fullDeckSettingsVisible
                 control: showIntroOutroCuesControl
-                text: "Intro & Outro Cues"
+                text: qsTranslate("SkinLabels", "Intro & Outro Cues")
             }
             ToolbarMenuToggle {
                 visible: root.fullDeckSettingsVisible
                 control: showLoopControlsControl
-                text: "Loop Controls"
+                text: qsTranslate("SkinLabels", "Loop Controls")
             }
             ToolbarMenuToggle {
                 visible: root.fullDeckSettingsVisible
                 control: showBeatjumpControlsControl
-                text: "Beatjump Controls"
+                text: qsTranslate("SkinLabels", "Beatjump Controls")
             }
             ToolbarMenuToggle {
                 visible: root.fullDeckSettingsVisible
                 control: showRateControlsControl
-                text: "Rate Controls"
+                text: qsTranslate("SkinLabels", "Rate Controls")
             }
             ToolbarMenuToggle {
                 visible: root.fullDeckSettingsVisible
                 control: showRateControlButtonsControl
                 enabled: showRateControlsControl.value > 0
                 indent: 14
-                text: "Rate Adjust Buttons"
+                text: qsTranslate("SkinLabels", "Rate Adjust Buttons")
             }
             ToolbarMenuToggle {
                 visible: root.fullDeckSettingsVisible
                 control: showKeyControlsControl
-                text: "Key Controls"
+                text: qsTranslate("SkinLabels", "Key Controls")
             }
             ToolbarMenuToggle {
                 visible: root.fullDeckSettingsVisible
                 control: showVinylControlsControl
-                text: "Vinyl Control"
+                text: qsTranslate("SkinLabels", "Vinyl Control")
             }
             ToolbarMenuToggle {
                 visible: root.fullDeckSettingsVisible || root.compactDeckSettingsVisible || root.miniDeckSettingsVisible
                 control: showSpinniesControl
-                text: "Spinny"
+                text: qsTranslate("SkinLabels", "Spinny")
             }
             ToolbarMenuToggle {
                 visible: root.fullDeckSettingsVisible || root.compactDeckSettingsVisible || root.miniDeckSettingsVisible
                 control: showCoverArtControl
-                text: "Cover Art"
+                text: qsTranslate("SkinLabels", "Cover Art")
             }
             ToolbarMenuToggle {
                 enabled: showSpinniesControl.value > 0 || showCoverArtControl.value > 0
                 visible: root.fullDeckSettingsVisible || root.compactDeckSettingsVisible
                 control: selectBigSpinnyOrCoverControl
                 indent: 14
-                text: "Big Spinny/Cover Art"
+                text: qsTranslate("SkinLabels", "Big Spinny/Cover Art")
             }
         }
     }
@@ -1592,29 +1592,29 @@ Rectangle {
 
         ToolbarMenuSectionToggle {
             showTitle: false
-            title: "Mixer"
+            title: qsTranslate("SkinLabels", "Mixer")
             control: showMixerControl
 
             ToolbarMenuToggle {
                 control: mainHeadMixerControl
                 enabled: showMixerControl.value > 0
-                text: "Main / Headphone Mixer"
+                text: qsTranslate("SkinLabels", "Main / Headphone Mixer")
             }
             ToolbarMenuToggle {
                 control: eqKnobsControl
                 enabled: showMixerControl.value > 0
-                text: "EQ Knobs"
+                text: qsTranslate("SkinLabels", "EQ Knobs")
             }
             ToolbarMenuToggle {
                 control: eqKillsControl
                 enabled: showMixerControl.value > 0 && eqKnobsControl.value > 0
                 indent: 14
-                text: "EQ Kill Buttons"
+                text: qsTranslate("SkinLabels", "EQ Kill Buttons")
             }
             ToolbarMenuToggle {
                 control: crossfaderControl
                 enabled: showMixerControl.value > 0
-                text: "Crossfader"
+                text: qsTranslate("SkinLabels", "Crossfader")
             }
         }
     }
@@ -1625,18 +1625,18 @@ Rectangle {
 
         ToolbarMenuSectionToggle {
             showTitle: false
-            title: "Waveforms"
+            title: qsTranslate("SkinLabels", "Waveforms")
             control: showWaveformsControl
 
             ToolbarMenuToggle {
                 control: hotcueTimingShiftControl
                 enabled: showWaveformsControl.value > 0
-                text: "Hotcue Shift Buttons"
+                text: qsTranslate("SkinLabels", "Hotcue Shift Buttons")
             }
             ToolbarMenuToggle {
                 control: equalWaveformHeightsControl
                 enabled: showWaveformsControl.value > 0
-                text: "Enforce equal heights"
+                text: qsTranslate("SkinLabels", "Enforce equal heights")
             }
         }
     }
@@ -1689,14 +1689,14 @@ Rectangle {
                         color: LateNightTheme.toolbarSettingsTextColor
                         font.family: "Open Sans"
                         font.pixelSize: 13
-                        text: "units"
+                        text: qsTranslate("SkinLabels", "units")
                     }
                 }
             }
 
             ToolbarMenuToggle {
                 control: showSuperKnobsControl
-                text: "Super Knobs"
+                text: qsTranslate("SkinLabels", "Super Knobs")
             }
         }
     }
@@ -1809,14 +1809,14 @@ Rectangle {
                         color: LateNightTheme.toolbarSettingsTextColor
                         font.family: "Open Sans"
                         font.pixelSize: 13
-                        text: "sample decks"
+                        text: qsTranslate("SkinLabels", "sample decks")
                     }
                 }
             }
 
             ToolbarMenuToggle {
                 control: showSamplerFxControl
-                text: "Fx controls"
+                text: qsTranslate("SkinLabels", "Fx controls")
             }
 
             RowLayout {
@@ -1847,7 +1847,7 @@ Rectangle {
                         font.family: "Open Sans"
                         font.pixelSize: 12
                         horizontalAlignment: Text.AlignHCenter
-                        text: "Load"
+                        text: qsTranslate("SkinLabels", "Load")
                         verticalAlignment: Text.AlignVCenter
                     }
 
@@ -1893,7 +1893,7 @@ Rectangle {
                         font.family: "Open Sans"
                         font.pixelSize: 12
                         horizontalAlignment: Text.AlignHCenter
-                        text: "Save"
+                        text: qsTranslate("SkinLabels", "Save")
                         verticalAlignment: Text.AlignVCenter
                     }
 
@@ -1915,7 +1915,7 @@ Rectangle {
                     font.family: "Open Sans"
                     font.pixelSize: 12
                     horizontalAlignment: Text.AlignLeft
-                    text: "Sampler Bank"
+                    text: qsTranslate("SkinLabels", "Sampler Bank")
                     Layout.fillWidth: true
                     Layout.preferredHeight: 18
                     verticalAlignment: Text.AlignVCenter
@@ -1930,15 +1930,15 @@ Rectangle {
 
         ToolbarMenuSection {
             showTitle: false
-            title: "Library"
+            title: qsTranslate("SkinLabels", "Library")
 
             ToolbarMenuToggle {
                 control: showPreviewDecksControl
-                text: "Preview Deck"
+                text: qsTranslate("SkinLabels", "Preview Deck")
             }
             ToolbarMenuToggle {
                 control: showLibraryCoverArtControl
-                text: "Cover Art"
+                text: qsTranslate("SkinLabels", "Cover Art")
             }
         }
     }
@@ -1993,7 +1993,7 @@ Rectangle {
             horizontalAlignment: Text.AlignHCenter
             opacity: broadcastIndicator.status === 1.0 || broadcastIndicator.status === 3.0 || broadcastIndicator.status === 4.0 ? broadcastIndicator.pulseOpacity : 1.0
             renderType: Text.NativeRendering
-            text: broadcastIndicator.status === 1.0 ? "..." : (broadcastIndicator.status === 3.0 || broadcastIndicator.status === 4.0 ? "ERROR" : "ON AIR")
+            text: broadcastIndicator.status === 1.0 ? "..." : (broadcastIndicator.status === 3.0 || broadcastIndicator.status === 4.0 ? qsTranslate("SkinLabels", "ERROR") : qsTranslate("SkinLabels", "ON AIR"))
             verticalAlignment: Text.AlignVCenter
         }
     }
@@ -2173,7 +2173,7 @@ Rectangle {
                 font.pixelSize: LateNightTheme.isClassic ? 10 : 8
                 height: 10
                 horizontalAlignment: Text.AlignHCenter
-                text: "Buffer %"
+                text: qsTranslate("SkinLabels", "Buffer %")
                 verticalAlignment: Text.AlignVCenter
                 width: 61
             }

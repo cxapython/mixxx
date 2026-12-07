@@ -112,13 +112,16 @@ DlgPrefInterface::DlgPrefInterface(
         if (!territoryName.isEmpty()) {
             displayName += QStringLiteral(" (") + territoryName + ')';
         }
+        if (locale.language() == QLocale::Chinese) {
+            displayName += QStringLiteral(" — ") + locale.nativeLanguageName();
+        }
         // The locale name is stored in the config
         ComboBoxLocale->addItem(displayName, localeName);
     }
     // Sort languages list...
     ComboBoxLocale->model()->sort(0);
     // ...and then insert entry for default system locale at the top
-    ComboBoxLocale->insertItem(0, QStringLiteral("System"), "");
+    ComboBoxLocale->insertItem(0, tr("System"), "");
     ComboBoxLocale->insertSeparator(1);
 
     if (pSkinLoader) {

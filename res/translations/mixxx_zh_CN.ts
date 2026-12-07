@@ -9,6 +9,26 @@
     </message>
 </context>
 <context>
+    <name>AboutDialog</name>
+    <message>
+        <location filename="../../res/qml/AboutDialog.qml" line="6"/>
+        <source>%1
+%2</source>
+        <translation>%1
+%2</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/AboutDialog.qml" line="7"/>
+        <source>%1 %2</source>
+        <translation>%1 %2</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/AboutDialog.qml" line="8"/>
+        <source>About %1</source>
+        <translation>关于 %1</translation>
+    </message>
+</context>
+<context>
     <name>AllTrackLibraryFeature</name>
     <message>
         <location filename="../../src/qml/qmllibrarysource.h" line="32"/>
@@ -22,6 +42,26 @@
         <location filename="../../src/library/analysis/analysisfeature.cpp" line="52"/>
         <source>Analyze</source>
         <translation>分析</translation>
+    </message>
+</context>
+<context>
+    <name>ApplicationMenuCommands</name>
+    <message>
+        <location filename="../../res/qml/ApplicationMenuCommands.qml" line="20"/>
+        <source>Deck %1 is currently playing a track.
+Are you sure you want to load a new track?</source>
+        <translation>碟盘 %1 正在播放音轨。
+确定要加载另一首音轨吗？</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/ApplicationMenuCommands.qml" line="68"/>
+        <source>Keywheel</source>
+        <translation>调性轮</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/ApplicationMenuCommands.qml" line="27"/>
+        <source>Load track to Deck %1</source>
+        <translation>将音轨加载到碟盘 %1</translation>
     </message>
 </context>
 <context>
@@ -581,7 +621,7 @@
     <message>
         <location filename="../../src/library/browse/browsefeature.cpp" line="88"/>
         <source>Add to Library</source>
-        <translation>添加至音乐库</translation>
+        <translation>添加至曲库</translation>
     </message>
     <message>
         <location filename="../../src/library/browse/browsefeature.cpp" line="94"/>
@@ -618,7 +658,7 @@
     <message>
         <location filename="../../src/library/browse/browsefeature.cpp" line="215"/>
         <source>You added one or more music directories. The tracks in these directories won&apos;t be available until you rescan your library. Would you like to rescan now?</source>
-        <translation>您已添加一个或多个音乐目录。这些音轨在重新扫描音乐库前暂不可用，你想立即重新扫描音乐库吗？</translation>
+        <translation>您已添加一个或多个音乐目录。这些音轨在重新扫描曲库前暂不可用，你想立即重新扫描曲库吗？</translation>
     </message>
     <message>
         <location filename="../../src/library/browse/browsefeature.cpp" line="219"/>
@@ -633,12 +673,12 @@
     <message>
         <location filename="../../src/library/browse/browsefeature.cpp" line="521"/>
         <source>It shows the data from the file tags, not track data from your Mixxx library like other track views.</source>
-        <translation>此处显示的是文件标签中的数据，而非其他音轨视图所显示的来自 Mixxx 音乐库的音轨数据。</translation>
+        <translation>此处显示的是文件标签中的数据，而非其他音轨视图所显示的来自 Mixxx 曲库的音轨数据。</translation>
     </message>
     <message>
         <location filename="../../src/library/browse/browsefeature.cpp" line="525"/>
         <source>If you load a track file from here, it will be added to your library.</source>
-        <translation>如果你从这里加载音轨文件，它将被添加到你的音乐库中。</translation>
+        <translation>如果你从这里加载音轨文件，它将被添加到你的曲库中。</translation>
     </message>
 </context>
 <context>
@@ -751,7 +791,7 @@
     <message>
         <location filename="../../src/library/browse/browsetablemodel.cpp" line="228"/>
         <source>Mixxx Library</source>
-        <translation>Mixxx 音乐库</translation>
+        <translation>Mixxx 曲库</translation>
     </message>
     <message>
         <location filename="../../src/library/browse/browsetablemodel.cpp" line="229"/>
@@ -837,7 +877,7 @@
     <message>
         <location filename="../../src/util/cmdlineargs.cpp" line="197"/>
         <source>Rescans the library when Mixxx is launched.</source>
-        <translation>启动Mixxx时重新扫描音乐库</translation>
+        <translation>启动Mixxx时重新扫描曲库</translation>
     </message>
     <message>
         <location filename="../../src/util/cmdlineargs.cpp" line="244"/>
@@ -913,6 +953,11 @@ trace    - Above + Profiling messages</source>
         <location filename="../../src/util/cmdlineargs.cpp" line="401"/>
         <source>Preview rendered controller screens in the Setting windows.</source>
         <translation>在设置窗口中预览渲染好的控制器屏幕。</translation>
+    </message>
+    <message>
+        <location filename="../../src/util/cmdlineargs.cpp" line="287"/>
+        <source>Enables collection of performance statistics.</source>
+        <translation>启用性能统计数据收集。</translation>
     </message>
 </context>
 <context>
@@ -1024,7 +1069,7 @@ trace    - Above + Profiling messages</source>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="28"/>
         <source>Preview Deck %1</source>
-        <translation>预览用碟机 %1</translation>
+        <translation>预听碟盘 %1</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="29"/>
@@ -1060,12 +1105,12 @@ trace    - Above + Profiling messages</source>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="58"/>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="59"/>
         <source>Crossfader</source>
-        <translation>平滑转换器</translation>
+        <translation>交叉推子</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="109"/>
         <source>Headphone mix (pre/main)</source>
-        <translation>耳机混音（单碟机/主输出）</translation>
+        <translation>耳机混音（预听／主输出）</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="115"/>
@@ -1419,7 +1464,7 @@ trace    - Above + Profiling messages</source>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="37"/>
         <source>Library</source>
-        <translation>媒体库</translation>
+        <translation>曲库</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="34"/>
@@ -1434,7 +1479,7 @@ trace    - Above + Profiling messages</source>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="114"/>
         <source>Headphone Split Cue</source>
-        <translation>耳机分离选听</translation>
+        <translation>耳机分离预听</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="119"/>
@@ -1639,7 +1684,7 @@ trace    - Above + Profiling messages</source>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="326"/>
         <source>Adjust Beatgrid Faster +.01</source>
-        <translation>加快节拍（+.01）</translation>
+        <translation>加快节拍网格（+0.01）</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="327"/>
@@ -1649,7 +1694,7 @@ trace    - Above + Profiling messages</source>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="330"/>
         <source>Adjust Beatgrid Slower -.01</source>
-        <translation>减慢节拍（-.01）</translation>
+        <translation>减慢节拍网格（−0.01）</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="331"/>
@@ -1659,7 +1704,7 @@ trace    - Above + Profiling messages</source>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="334"/>
         <source>Move Beatgrid Earlier</source>
-        <translation>提早节拍</translation>
+        <translation>提前节拍网格</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="335"/>
@@ -1669,7 +1714,7 @@ trace    - Above + Profiling messages</source>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="338"/>
         <source>Move Beatgrid Later</source>
-        <translation>推迟节拍</translation>
+        <translation>推迟节拍网格</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="339"/>
@@ -1679,7 +1724,7 @@ trace    - Above + Profiling messages</source>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="351"/>
         <source>Adjust Beatgrid</source>
-        <translation>调整节拍</translation>
+        <translation>调整节拍网格</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="352"/>
@@ -1694,7 +1739,7 @@ trace    - Above + Profiling messages</source>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="356"/>
         <source>Adjust beatgrid to match another playing deck.</source>
-        <translation>调整节拍样式以匹配另一个正在播放的碟机。</translation>
+        <translation>调整节拍网格以匹配另一个正在播放的碟盘。</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="367"/>
@@ -1820,22 +1865,22 @@ trace    - Above + Profiling messages</source>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="525"/>
         <source>Vinyl Control Next Deck</source>
-        <translation>唱盘控制下一碟机</translation>
+        <translation>唱盘控制下一碟盘</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="526"/>
         <source>Single deck mode - Switch vinyl control to next deck</source>
-        <translation>单碟机模式 - 切换唱盘控制器至下一碟机</translation>
+        <translation>单碟盘模式 - 切换唱盘控制器至下一碟盘</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="531"/>
         <source>Cue</source>
-        <translation>切入(Cue)</translation>
+        <translation>切入点（CUE）</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="532"/>
         <source>Set Cue</source>
-        <translation>设置Cue</translation>
+        <translation>设置切入点</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="534"/>
@@ -1865,7 +1910,7 @@ trace    - Above + Profiling messages</source>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="552"/>
         <source>Stutter Cue</source>
-        <translation>Stutter 切入</translation>
+        <translation>从切入点重复播放</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="555"/>
@@ -1975,22 +2020,22 @@ trace    - Above + Profiling messages</source>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="953"/>
         <source>Add to Auto DJ Queue (bottom)</source>
-        <translation>添加至自动 DJ 队列（底部）</translation>
+        <translation>添加至自动混音 队列（底部）</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="954"/>
         <source>Append the selected track to the Auto DJ Queue</source>
-        <translation>将所选音轨追加到自动 DJ 队列</translation>
+        <translation>将所选音轨追加到自动混音 队列</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="957"/>
         <source>Add to Auto DJ Queue (top)</source>
-        <translation>添加至自动 DJ 队列（顶部）</translation>
+        <translation>添加至自动混音 队列（顶部）</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="958"/>
         <source>Prepend selected track to the Auto DJ Queue</source>
-        <translation>将所选音轨前置于自动 DJ 队列</translation>
+        <translation>将所选音轨前置于自动混音 队列</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="943"/>
@@ -2026,7 +2071,7 @@ trace    - Above + Profiling messages</source>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="1014"/>
         <source>Deck %1 Quick Effect Super Knob</source>
-        <translation>碟机 %1 快捷效果的超级旋钮</translation>
+        <translation>碟盘 %1 快捷效果的超级旋钮</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="1015"/>
@@ -2162,22 +2207,22 @@ trace    - Above + Profiling messages</source>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="1445"/>
         <source>Shuffle the content of the Auto DJ queue</source>
-        <translation>随机播放自动 DJ 队列内容</translation>
+        <translation>随机播放自动混音 队列内容</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="1450"/>
         <source>Skip the next track in the Auto DJ queue</source>
-        <translation>跳过自动 DJ 队列的下个音轨</translation>
+        <translation>跳过自动混音 队列的下个音轨</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="1464"/>
         <source>Auto DJ Toggle</source>
-        <translation>自动 DJ 切换</translation>
+        <translation>自动混音 切换</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="1465"/>
         <source>Toggle Auto DJ On/Off</source>
-        <translation>开启/关闭自动 DJ</translation>
+        <translation>开启/关闭自动混音</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="1481"/>
@@ -2207,22 +2252,22 @@ trace    - Above + Profiling messages</source>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="1505"/>
         <source>Cover Art Show/Hide (Library)</source>
-        <translation>封面艺术展览/隐藏(音乐库)</translation>
+        <translation>封面艺术展览/隐藏(曲库)</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="1506"/>
         <source>Show/hide cover art in the library</source>
-        <translation>在音乐库展示/隐藏封面艺术</translation>
+        <translation>在曲库展示/隐藏封面艺术</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="1510"/>
         <source>Library Maximize/Restore</source>
-        <translation>音乐库界面最大化/还原</translation>
+        <translation>曲库界面最大化/还原</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="1511"/>
         <source>Maximize the track library to take up all the available screen space.</source>
-        <translation>最大化音乐库以占用所有可用的屏幕空间。</translation>
+        <translation>最大化曲库以占用所有可用的屏幕空间。</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="1490"/>
@@ -2358,7 +2403,7 @@ trace    - Above + Profiling messages</source>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="26"/>
         <source>Deck %1 Stem %2</source>
-        <translation type="unfinished"/>
+        <translation>碟盘 %1 分轨 %2</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="33"/>
@@ -2368,7 +2413,7 @@ trace    - Above + Profiling messages</source>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="36"/>
         <source>Button Parameter %1</source>
-        <translation>旋钮参数% 1</translation>
+        <translation>按钮参数 %1</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="46"/>
@@ -2383,7 +2428,7 @@ trace    - Above + Profiling messages</source>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="55"/>
         <source>Crossfader / Orientation</source>
-        <translation>唱片平滑转换器/方向</translation>
+        <translation>交叉推子／分配方向</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="83"/>
@@ -2536,7 +2581,7 @@ trace    - Above + Profiling messages</source>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="359"/>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="360"/>
         <source>Toggle the BPM/beatgrid lock</source>
-        <translation>切换 BPM/beatgrid 锁</translation>
+        <translation>切换 BPM/节拍网格 锁</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="363"/>
@@ -2687,32 +2732,32 @@ trace    - Above + Profiling messages</source>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="561"/>
         <source>Shift cue points earlier</source>
-        <translation>移动提示点</translation>
+        <translation>提前切入点</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="562"/>
         <source>Shift cue points 10 milliseconds earlier</source>
-        <translation>将提示点移动10毫秒</translation>
+        <translation>将切入点提前 10 毫秒</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="565"/>
         <source>Shift cue points earlier (fine)</source>
-        <translation>移动提示点(可选)</translation>
+        <translation>移动切入点(可选)</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="566"/>
         <source>Shift cue points 1 millisecond earlier</source>
-        <translation>将提示点移动1毫秒</translation>
+        <translation>将切入点移动1毫秒</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="569"/>
         <source>Shift cue points later</source>
-        <translation>稍后移动提示点</translation>
+        <translation>推迟切入点</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="570"/>
         <source>Shift cue points 10 milliseconds later</source>
-        <translation>10毫秒后移动提示点</translation>
+        <translation>将切入点推迟 10 毫秒</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="573"/>
@@ -2722,19 +2767,19 @@ trace    - Above + Profiling messages</source>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="574"/>
         <source>Shift cue points 1 millisecond later</source>
-        <translation>1毫秒后移动提示点</translation>
+        <translation>1毫秒后移动切入点</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="577"/>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="578"/>
         <source>Sort hotcues by position</source>
-        <translation>按位置排序热键点</translation>
+        <translation>按位置排序热切点</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="581"/>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="582"/>
         <source>Sort hotcues by position (remove offsets)</source>
-        <translation>按位置排序热键（移除偏移）</translation>
+        <translation>按位置排序热切点（移除偏移量）</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="610"/>
@@ -2790,7 +2835,7 @@ trace    - Above + Profiling messages</source>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="674"/>
         <source>Activate %1</source>
         <comment>[intro/outro marker</comment>
-        <translation>激活Cue</translation>
+        <translation>激活 %1</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="675"/>
@@ -2825,7 +2870,7 @@ trace    - Above + Profiling messages</source>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="694"/>
         <source>if the track has no beats the unit is seconds</source>
-        <translation>如果轨道没有节拍，则单位为秒</translation>
+        <translation>如果音轨没有节拍，则单位为秒</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="695"/>
@@ -2930,7 +2975,7 @@ trace    - Above + Profiling messages</source>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="793"/>
         <source>Jump / Move Loop Forward %1 Beats</source>
-        <translation>跳/移动循环前1拍</translation>
+        <translation>向前跳转／移动循环 %1 拍</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="794"/>
@@ -3160,12 +3205,12 @@ trace    - Above + Profiling messages</source>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="961"/>
         <source>Add to Auto DJ Queue (replace)</source>
-        <translation>添加至自动 DJ 队列（替换）</translation>
+        <translation>添加至自动混音 队列（替换）</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="962"/>
         <source>Replace Auto DJ Queue with selected tracks</source>
-        <translation>使用选中的轨道替换自动 DJ 队列</translation>
+        <translation>使用选中的音轨替换自动混音 队列</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="967"/>
@@ -3216,7 +3261,7 @@ trace    - Above + Profiling messages</source>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="987"/>
         <source>Select the next color in the color palette for the first selected track</source>
-        <translation>在调色板中选择第一个选定轨道的下一种颜色</translation>
+        <translation>在调色板中选择第一个选定音轨的下一种颜色</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="991"/>
@@ -3227,7 +3272,7 @@ trace    - Above + Profiling messages</source>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="992"/>
         <source>Select the previous color in the color palette for the first selected track</source>
-        <translation>在调色板中选择第一个选定轨道的上一种颜色</translation>
+        <translation>在调色板中选择第一个选定音轨的上一种颜色</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="1011"/>
@@ -3248,12 +3293,12 @@ trace    - Above + Profiling messages</source>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="1036"/>
         <source>Deck %1 Stem %2 Quick Effect Super Knob</source>
-        <translation>Deck %1 Stem %2 快捷效果超级旋钮</translation>
+        <translation>碟盘 %1 分轨 %2 的快速效果超级旋钮</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="1045"/>
         <source>Deck %1 Stem %2 Quick Effect Enable Button</source>
-        <translation>Deck %1 Stem %2 快捷效果启用按钮</translation>
+        <translation>碟盘 %1 分轨 %2 的快速效果启用按钮</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="1076"/>
@@ -3380,17 +3425,17 @@ trace    - Above + Profiling messages</source>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="1441"/>
         <source>Auto DJ</source>
-        <translation>自动 DJ</translation>
+        <translation>自动混音</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="1444"/>
         <source>Auto DJ Shuffle</source>
-        <translation>自动 DJ 随机播放</translation>
+        <translation>自动混音 随机播放</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="1449"/>
         <source>Auto DJ Skip Next</source>
-        <translation>自动 DJ 跳至下一首</translation>
+        <translation>自动混音 跳至下一首</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="1454"/>
@@ -3405,7 +3450,7 @@ trace    - Above + Profiling messages</source>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="1459"/>
         <source>Auto DJ Fade To Next</source>
-        <translation>自动 DJ 淡出至下一首</translation>
+        <translation>自动混音 淡出至下一首</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="1460"/>
@@ -3496,22 +3541,22 @@ trace    - Above + Profiling messages</source>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="1607"/>
         <source>Select the next color in the color palette for the loaded track.</source>
-        <translation>在调色板中选择加载轨道的下一种颜色。</translation>
+        <translation>在调色板中选择加载音轨的下一种颜色。</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="1611"/>
         <source>Select previous color in the color palette for the loaded track.</source>
-        <translation>在加载的轨道的调色板中选择上一种颜色。</translation>
+        <translation>在加载的音轨的调色板中选择上一种颜色。</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="1614"/>
         <source>Navigate Through Track Colors</source>
-        <translation>浏览轨道颜色</translation>
+        <translation>浏览音轨颜色</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="1615"/>
         <source>Select either next or previous color in the palette for the loaded track.</source>
-        <translation>选择调色板中加载轨道的下一个或上一个颜色</translation>
+        <translation>选择调色板中加载音轨的下一个或上一个颜色</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="1621"/>
@@ -3532,7 +3577,7 @@ trace    - Above + Profiling messages</source>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="1718"/>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="1746"/>
         <source>Deck %1 Stems</source>
-        <translation type="unfinished"/>
+        <translation>碟盘 %1 的分轨</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="1795"/>
@@ -3553,22 +3598,22 @@ trace    - Above + Profiling messages</source>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="1485"/>
         <source>Preview Deck Show/Hide</source>
-        <translation>预览用碟机 显示/隐藏</translation>
+        <translation>预览用碟盘 显示/隐藏</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="1486"/>
         <source>Show/hide the preview deck</source>
-        <translation>显示/隐藏 预览用碟机</translation>
+        <translation>显示/隐藏 预览用碟盘</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="1519"/>
         <source>Toggle 4 Decks</source>
-        <translation>切换 4 碟机</translation>
+        <translation>切换 4 碟盘</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="1520"/>
         <source>Switches between showing 2 decks and 4 decks.</source>
-        <translation>在 2 碟机视图和 4 碟机视图之间切换。</translation>
+        <translation>在 2 碟盘视图和 4 碟盘视图之间切换。</translation>
     </message>
     <message>
         <location filename="../../src/controllers/controlpickermenu.cpp" line="1524"/>
@@ -3662,6 +3707,19 @@ trace    - Above + Profiling messages</source>
         <location filename="../../src/controllers/controller.cpp" line="55"/>
         <source>Unknown</source>
         <translation>未知</translation>
+    </message>
+</context>
+<context>
+    <name>ControllerCard</name>
+    <message>
+        <location filename="../../res/qml/Settings/ControllerCard.qml" line="405"/>
+        <source>Select an image</source>
+        <translation>选择图片</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/ControllerCard.qml" line="457"/>
+        <source>Show all mappings...</source>
+        <translation>显示所有映射…</translation>
     </message>
 </context>
 <context>
@@ -3917,6 +3975,19 @@ trace    - Above + Profiling messages</source>
     </message>
 </context>
 <context>
+    <name>ControllerScreens</name>
+    <message>
+        <location filename="../../res/qml/Settings/ControllerScreens.qml" line="80"/>
+        <source>FPS: %0/%1</source>
+        <translation>帧率：%0/%1</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/ControllerScreens.qml" line="34"/>
+        <source>Off</source>
+        <translation>关闭</translation>
+    </message>
+</context>
+<context>
     <name>ControllerScriptEngineBase</name>
     <message>
         <location filename="../../src/controllers/scripting/controllerscriptenginebase.cpp" line="242"/>
@@ -3978,6 +4049,14 @@ trace    - Above + Profiling messages</source>
     </message>
 </context>
 <context>
+    <name>ControllerSettings</name>
+    <message>
+        <location filename="../../res/qml/Settings/ControllerSettings.qml" line="278"/>
+        <source>Select a file</source>
+        <translation>选择文件</translation>
+    </message>
+</context>
+<context>
     <name>CoverArtCopyWorker</name>
     <message>
         <location filename="../../src/library/export/coverartcopyworker.cpp" line="59"/>
@@ -4017,7 +4096,7 @@ trace    - Above + Profiling messages</source>
     <message>
         <location filename="../../src/library/trackset/crate/cratefeature.cpp" line="126"/>
         <source>Export Track Files</source>
-        <translation>导出轨道文件</translation>
+        <translation>导出音轨文件</translation>
     </message>
     <message>
         <location filename="../../src/library/trackset/crate/cratefeature.cpp" line="77"/>
@@ -4032,7 +4111,7 @@ trace    - Above + Profiling messages</source>
     <message>
         <location filename="../../src/library/trackset/crate/cratefeature.cpp" line="98"/>
         <source>Auto DJ Track Source</source>
-        <translation>自动 DJ 音轨源</translation>
+        <translation>自动混音 音轨源</translation>
     </message>
     <message>
         <location filename="../../src/library/trackset/crate/cratefeature.cpp" line="481"/>
@@ -4201,7 +4280,7 @@ trace    - Above + Profiling messages</source>
     <message>
         <location filename="../../src/dialog/dlgabout.cpp" line="38"/>
         <source>Mixxx %1.%2 Development Team</source>
-        <translation>Mixxx %1 开发团队</translation>
+        <translation>Mixxx %1.%2 开发团队</translation>
     </message>
     <message>
         <location filename="../../src/dialog/dlgabout.cpp" line="43"/>
@@ -4232,6 +4311,11 @@ trace    - Above + Profiling messages</source>
         <location filename="../../src/dialog/dlgabout.cpp" line="515"/>
         <source>Donate</source>
         <translation>捐献</translation>
+    </message>
+    <message>
+        <location filename="../../src/dialog/dlgabout.cpp" line="35"/>
+        <source>Mixxx is a registered trademark of Mixxx e.V.</source>
+        <translation>Mixxx 是 Mixxx e.V. 的注册商标。</translation>
     </message>
 </context>
 <context>
@@ -4312,7 +4396,7 @@ trace    - Above + Profiling messages</source>
     <message>
         <location filename="../../src/library/analysis/dlganalysis.ui" line="116"/>
         <source>Shows all tracks in the library.</source>
-        <translation>显示音乐库里所有音轨。</translation>
+        <translation>显示曲库里所有音轨。</translation>
     </message>
     <message>
         <location filename="../../src/library/analysis/dlganalysis.ui" line="119"/>
@@ -4332,7 +4416,7 @@ trace    - Above + Profiling messages</source>
     <message>
         <location filename="../../src/library/analysis/dlganalysis.ui" line="56"/>
         <source>Shows tracks added to the library recently.</source>
-        <translation>显示近期添加到音乐库中的曲目。</translation>
+        <translation>显示近期添加到曲库中的曲目。</translation>
     </message>
     <message>
         <location filename="../../src/library/analysis/dlganalysis.ui" line="132"/>
@@ -4377,7 +4461,7 @@ trace    - Above + Profiling messages</source>
         <source>Enable Auto DJ
 
 Shortcut: Shift+F12</source>
-        <translation>启用自动 DJ
+        <translation>启用自动混音
 
 快捷键：Shift+F12</translation>
     </message>
@@ -4386,7 +4470,7 @@ Shortcut: Shift+F12</source>
         <source>Disable Auto DJ
 
 Shortcut: Shift+F12</source>
-        <translation>禁用自动 DJ
+        <translation>禁用自动混音
 
 快捷键：Shift+F12</translation>
     </message>
@@ -4395,7 +4479,7 @@ Shortcut: Shift+F12</source>
         <source>Trigger the transition to the next track
 
 Shortcut: Shift+F11</source>
-        <translation>触发到下一个轨道的过渡
+        <translation>触发到下一个音轨的过渡
 
 快捷键：Shift+F11</translation>
     </message>
@@ -4461,7 +4545,7 @@ Skip Silence Start Full Volume:
 The same as Skip Silence, but starting transitions with a centered
 crossfader, so that the intro starts at full volume.
 </source>
-        <translation>自动 DJ 淡入淡出模式
+        <translation>自动混音 淡入淡出模式
 
 完整前奏 + 尾奏：
 播放完整的前奏和尾奏。使用前奏或尾奏的长度作为交叉淡化时间，取两者中较短的一个。
@@ -4511,7 +4595,7 @@ crossfader, so that the intro starts at full volume.
     <message>
         <location filename="../../src/library/autodj/dlgautodj.cpp" line="296"/>
         <source>Decks not used for Auto DJ must be stopped to enable Auto DJ mode.</source>
-        <translation>未用于自动DJ的碟机必须停止以启用自动DJ模式。</translation>
+        <translation>未用于自动混音的碟盘必须停止以启用自动混音模式。</translation>
     </message>
     <message>
         <location filename="../../src/library/autodj/dlgautodj.cpp" line="199"/>
@@ -4521,12 +4605,12 @@ crossfader, so that the intro starts at full volume.
     <message>
         <location filename="../../src/library/autodj/dlgautodj.cpp" line="284"/>
         <source>Auto DJ requires two decks assigned to opposite sides of the crossfader.</source>
-        <translation>自动 DJ 需要在交叉渐变器的相对两侧分配两个甲板。</translation>
+        <translation>自动混音需要将两个碟盘分别分配到交叉推子的两侧。</translation>
     </message>
     <message>
         <location filename="../../src/library/autodj/dlgautodj.cpp" line="290"/>
         <source>One deck must be stopped to enable Auto DJ mode.</source>
-        <translation>要启动自动 DJ 模式，必须停止一个碟机。</translation>
+        <translation>要启动自动混音 模式，必须停止一个碟盘。</translation>
     </message>
     <message>
         <location filename="../../src/library/autodj/dlgautodj.cpp" line="318"/>
@@ -4549,7 +4633,7 @@ crossfader, so that the intro starts at full volume.
         <location filename="../../src/library/autodj/dlgautodj.cpp" line="289"/>
         <location filename="../../src/library/autodj/dlgautodj.cpp" line="295"/>
         <source>Auto DJ</source>
-        <translation>自动 DJ</translation>
+        <translation>自动混音</translation>
     </message>
     <message>
         <location filename="../../src/library/autodj/dlgautodj.cpp" line="93"/>
@@ -4619,7 +4703,7 @@ Often results in higher quality beatgrids, but will not do well on tracks that h
     <message>
         <location filename="../../src/preferences/dialog/dlgprefbeatsdlg.ui" line="94"/>
         <source>Use rhythmic channel when analysing stem file</source>
-        <translation>分析 Stem 文件时使用节奏声部</translation>
+        <translation>分析 分轨 文件时使用节奏声部</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgprefbeatsdlg.ui" line="108"/>
@@ -4822,8 +4906,10 @@ Often results in higher quality beatgrids, but will not do well on tracks that h
 This could be because you are either using an old skin and this control is no longer supported, or you clicked a control that provides visual feedback and can only be mapped to outputs like LEDs via scripts.
 
 You tried to learn: %1,%2</source>
-        <translation>您在 Mixxx 中点击的控件无法学习。
-这可能是因为您使用的是旧皮肤，而该控件不再受支持，或者您点击的控件提供视觉反馈，只能通过脚本映射到 LED 等输出。</translation>
+        <translation>Mixxx 无法学习您点击的控件。
+可能是因为旧皮肤中使用的控件已不受支持，或该控件仅提供视觉反馈，只能通过脚本映射到 LED 等输出。
+
+尝试学习的控件：%1，%2</translation>
     </message>
 </context>
 <context>
@@ -4892,7 +4978,7 @@ You tried to learn: %1,%2</source>
     <message>
         <location filename="../../src/library/missing_hidden/dlghidden.ui" line="69"/>
         <source>Purge selected tracks from the library.</source>
-        <translation>清除从音乐库中选择的曲目。</translation>
+        <translation>清除从曲库中选择的曲目。</translation>
     </message>
     <message>
         <location filename="../../src/library/missing_hidden/dlghidden.ui" line="72"/>
@@ -4902,7 +4988,7 @@ You tried to learn: %1,%2</source>
     <message>
         <location filename="../../src/library/missing_hidden/dlghidden.ui" line="85"/>
         <source>Unhide selected tracks from the library.</source>
-        <translation>取消隐藏媒体库中所选的音轨。</translation>
+        <translation>取消隐藏曲库中所选的音轨。</translation>
     </message>
     <message>
         <location filename="../../src/library/missing_hidden/dlghidden.ui" line="88"/>
@@ -4958,7 +5044,7 @@ You tried to learn: %1,%2</source>
     <message>
         <location filename="../../src/library/missing_hidden/dlgmissing.ui" line="69"/>
         <source>Purge selected tracks from the library.</source>
-        <translation>清除从音乐库中选择的曲目。</translation>
+        <translation>清除从曲库中选择的曲目。</translation>
     </message>
     <message>
         <location filename="../../src/library/missing_hidden/dlgmissing.ui" line="72"/>
@@ -4971,7 +5057,7 @@ You tried to learn: %1,%2</source>
     <message>
         <location filename="../../src/preferences/dialog/dlgprefautodjdlg.ui" line="119"/>
         <source>Duration after which a track is eligible for selection by Auto DJ again</source>
-        <translation>音轨播放后，自动 DJ 再次选择该音轨所需的时间间隔</translation>
+        <translation>音轨播放后，自动混音 再次选择该音轨所需的时间间隔</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgprefautodjdlg.ui" line="122"/>
@@ -4986,12 +5072,12 @@ You tried to learn: %1,%2</source>
     <message>
         <location filename="../../src/preferences/dialog/dlgprefautodjdlg.ui" line="14"/>
         <source>Auto DJ Preferences</source>
-        <translation>自动 DJ 首选项</translation>
+        <translation>自动混音 首选项</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgprefautodjdlg.ui" line="21"/>
         <source>Re-queue Tracks</source>
-        <translation>重新排队轨道</translation>
+        <translation>重新排队音轨</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgprefautodjdlg.ui" line="45"/>
@@ -5022,7 +5108,7 @@ You tried to learn: %1,%2</source>
     <message>
         <location filename="../../src/preferences/dialog/dlgprefautodjdlg.ui" line="167"/>
         <source>Add Random Tracks</source>
-        <translation>添加随机轨道</translation>
+        <translation>添加随机音轨</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgprefautodjdlg.ui" line="183"/>
@@ -5052,7 +5138,7 @@ You tried to learn: %1,%2</source>
     <message>
         <location filename="../../src/preferences/dialog/dlgprefautodjdlg.ui" line="279"/>
         <source>Reset the Crossfader back to center after disabling AutoDJ</source>
-        <translation>自动 DJ 关闭后自动重置 crossfader</translation>
+        <translation>自动混音 关闭后自动重置 crossfader</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgprefautodjdlg.ui" line="317"/>
@@ -5503,7 +5589,7 @@ Two source connections to the same server that have the same mountpoint can not 
     <message>
         <location filename="../../src/preferences/dialog/dlgprefcolorsdlg.ui" line="27"/>
         <source>Track palette</source>
-        <translation>轨道调色板</translation>
+        <translation>音轨调色板</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgprefcolorsdlg.ui" line="95"/>
@@ -5946,7 +6032,7 @@ Apply settings and continue?</source>
     <message>
         <location filename="../../src/preferences/dialog/dlgprefinterfacedlg.ui" line="125"/>
         <source>Locale</source>
-        <translation>区域</translation>
+        <translation>语言和区域</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgprefinterfacedlg.ui" line="14"/>
@@ -6026,12 +6112,12 @@ Apply settings and continue?</source>
     <message>
         <location filename="../../src/preferences/dialog/dlgprefinterfacedlg.ui" line="260"/>
         <source>Library only</source>
-        <translation>只有音乐库</translation>
+        <translation>只有曲库</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgprefinterfacedlg.ui" line="270"/>
         <source>Library and Skin</source>
-        <translation>音乐库与皮肤</translation>
+        <translation>曲库与皮肤</translation>
     </message>
 </context>
 <context>
@@ -6114,7 +6200,7 @@ Apply settings and continue?</source>
     <message>
         <location filename="../../src/preferences/dialog/dlgprefdeck.cpp" line="157"/>
         <source>Beginning of track</source>
-        <translation>轨道起点</translation>
+        <translation>音轨起点</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgprefdeck.cpp" line="171"/>
@@ -6124,7 +6210,7 @@ Apply settings and continue?</source>
     <message>
         <location filename="../../src/preferences/dialog/dlgprefdeck.cpp" line="172"/>
         <source>Allow, but stop deck</source>
-        <translation>允许，但停止甲板</translation>
+        <translation>允许，但停止碟盘</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgprefdeck.cpp" line="174"/>
@@ -6182,7 +6268,7 @@ Apply settings and continue?</source>
     <message>
         <location filename="../../src/preferences/dialog/dlgprefdeckdlg.ui" line="20"/>
         <source>Deck options</source>
-        <translation>甲板上的选项</translation>
+        <translation>碟盘上的选项</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgprefdeckdlg.ui" line="39"/>
@@ -6266,12 +6352,12 @@ it will place it at the main cue point if the main cue point has been set previo
 This may be helpful for upgrading to Mixxx 2.3 from earlier versions.
 
 If this option is disabled, the intro start point is automatically placed at the first sound.</source>
-        <translation>当分析器自动放置介绍起点时， 如果之前已经设置了主提示点，它会将其放置在主提示点。 这对于从早期版本升级到 Mixxx 2.3 可能有所帮助。 如果禁用此选项，则前奏起点会自动放置在第一个声音处。</translation>
+        <translation>当分析器自动放置介绍起点时， 如果之前已经设置了主切入点，它会将其放置在主切入点。 这对于从早期版本升级到 Mixxx 2.3 可能有所帮助。 如果禁用此选项，则前奏起点会自动放置在第一个声音处。</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgprefdeckdlg.ui" line="62"/>
         <source>Set intro start to main cue when analyzing tracks</source>
-        <translation>在分析轨道时将 开始前奏 设置为 主cue</translation>
+        <translation>在分析音轨时将 开始前奏 设置为 主cue</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgprefdeckdlg.ui" line="124"/>
@@ -6281,18 +6367,18 @@ If this option is disabled, the intro start point is automatically placed at the
     <message>
         <location filename="../../src/preferences/dialog/dlgprefdeckdlg.ui" line="104"/>
         <source>Clone deck</source>
-        <translation>复制甲板</translation>
+        <translation>复制碟盘</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgprefdeckdlg.ui" line="29"/>
         <source>Loading a track, when deck is playing</source>
-        <translation>加载轨道， 当 Deck 正在播放时</translation>
+        <translation>加载音轨， 当 Deck 正在播放时</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgprefdeckdlg.ui" line="187"/>
         <source>Create a playing clone of the first playing deck by double-tapping a Load button on a controller or keyboard.
 You can always drag-and-drop tracks on screen to clone a deck.</source>
-        <translation>通过双击控制器或键盘上的 Load 按钮，创建第一个播放卡座的播放复制。 您始终可以在屏幕上拖放曲目以复制甲板。</translation>
+        <translation>通过双击控制器或键盘上的 Load 按钮，创建第一个播放卡座的播放复制。 您始终可以在屏幕上拖放曲目以复制碟盘。</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgprefdeckdlg.ui" line="191"/>
@@ -6350,7 +6436,7 @@ You can always drag-and-drop tracks on screen to clone a deck.</source>
     <message>
         <location filename="../../src/preferences/dialog/dlgprefdeckdlg.ui" line="361"/>
         <source>Sync mode (Dynamic tempo tracks)</source>
-        <translation>同步模式（动态速度轨道）</translation>
+        <translation>同步模式（动态速度音轨）</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgprefdeckdlg.ui" line="371"/>
@@ -6395,7 +6481,7 @@ You can always drag-and-drop tracks on screen to clone a deck.</source>
     <message>
         <location filename="../../src/preferences/dialog/dlgprefdeckdlg.ui" line="466"/>
         <source>Apply tempo changes from a soft-leading track (usually the leaving track in a transition) to the follower tracks. After the transition, the follower track will continue with the previous leader&apos;s very last tempo. Changes from explicit selected leaders are always applied.</source>
-        <translation>将速度变化从软引导轨道（通常是过渡中的离开轨道）应用到跟随轨道。过渡后，跟踪轨道将继续前一位主音的最后一个速度。始终应用显式选定引线的更改。</translation>
+        <translation>将速度变化从软引导音轨（通常是过渡中的离开音轨）应用到跟随音轨。过渡后，跟踪音轨将继续前一位主音的最后一个速度。始终应用显式选定引线的更改。</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgprefdeckdlg.ui" line="469"/>
@@ -6440,7 +6526,7 @@ You can always drag-and-drop tracks on screen to clone a deck.</source>
     <message>
         <location filename="../../src/preferences/dialog/dlgprefdeckdlg.ui" line="578"/>
         <source>Smoothly adjusts deck speed when temporary change buttons are held down</source>
-        <translation>当按下临时改变按钮时，平滑改变碟机的速度</translation>
+        <translation>当按下临时改变按钮时，平滑改变碟盘的速度</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgprefdeckdlg.ui" line="581"/>
@@ -6465,7 +6551,7 @@ You can always drag-and-drop tracks on screen to clone a deck.</source>
     <message>
         <location filename="../../src/preferences/dialog/dlgprefdeckdlg.ui" line="618"/>
         <source>The tempo of a previous soft leader track at the beginning of the transition is kept steady. After the transition, the follower track will maintain this original tempo. This technique serves as a workaround to avoid dynamic tempo changes, as seen during the outro of rubato-style tracks. For instance, it prevents the follower track from continuing with a slowed-down tempo of the soft leader. This corresponds to the behavior before Mixxx 2.4. Changes from explicit selected leaders are always applied.</source>
-        <translation>在过渡开始时，前一个主要轨道的速度保持稳定。过渡后，跟随轨道将保持此原始速度。此技术是一种解决方法，可避免动态速度变化，如 rubato 风格轨道的结尾所示。例如，它可以防止跟随轨道以后主速的减慢速度继续。这与 Mixxx 2.4 之前的行为相对应。始终应用显式选定引线的更改。</translation>
+        <translation>在过渡开始时，前一个主要音轨的速度保持稳定。过渡后，跟随音轨将保持此原始速度。此技术是一种解决方法，可避免动态速度变化，如 rubato 风格音轨的结尾所示。例如，它可以防止跟随音轨以后主速的减慢速度继续。这与 Mixxx 2.4 之前的行为相对应。始终应用显式选定引线的更改。</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgprefdeckdlg.ui" line="621"/>
@@ -6680,6 +6766,11 @@ You can always drag-and-drop tracks on screen to clone a deck.</source>
         <location filename="../../src/preferences/dialog/dlgprefinterface.cpp" line="458"/>
         <source>Mixxx must be restarted with the --developer command line option to use the experimental LateNight QML skin.</source>
         <translation>需以 `--developer` 命令行选项重启 Mixxx 才能使用实验性的暗夜 QML 界面主题。</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefinterface.cpp" line="124"/>
+        <source>System</source>
+        <translation>跟随系统</translation>
     </message>
 </context>
 <context>
@@ -6936,7 +7027,7 @@ and allows you to pitch adjust them for harmonic mixing.</source>
     <message>
         <location filename="../../src/preferences/dialog/dlgpreflibrary.cpp" line="208"/>
         <source>You added one or more music directories. The tracks in these directories won&apos;t be available until you rescan your library. Would you like to rescan now?</source>
-        <translation>您已添加一个或更多音乐目录。这些音轨将在您重新扫描音乐库前不可用。您想立即扫描音乐库吗？</translation>
+        <translation>您已添加一个或更多音乐目录。这些音轨将在您重新扫描曲库前不可用。您想立即扫描曲库吗？</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgpreflibrary.cpp" line="213"/>
@@ -6972,7 +7063,7 @@ and allows you to pitch adjust them for harmonic mixing.</source>
     <message>
         <location filename="../../src/preferences/dialog/dlgpreflibrary.cpp" line="512"/>
         <source>Metadata means all track details (artist, title, playcount, etc.) as well as beatgrids, hotcues, and loops. This choice only affects the Mixxx library. No files on disk will be changed or deleted.</source>
-        <translation>元数据即音轨的信息（艺术家、标题、播放次数等）、节拍模式、热切点和循环设置。这些选项仅影响 Mixxx 媒体库。不会更改或删除相关的媒体文件。</translation>
+        <translation>元数据即音轨的信息（艺术家、标题、播放次数等）、节拍模式、热切点和循环设置。这些选项仅影响 Mixxx 曲库。不会更改或删除相关的媒体文件。</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgpreflibrary.cpp" line="520"/>
@@ -7027,7 +7118,7 @@ and allows you to pitch adjust them for harmonic mixing.</source>
     <message>
         <location filename="../../src/preferences/dialog/dlgpreflibrary.cpp" line="749"/>
         <source>Select Library Font</source>
-        <translation>选择音乐库字体</translation>
+        <translation>选择曲库字体</translation>
     </message>
 </context>
 <context>
@@ -7061,7 +7152,7 @@ and allows you to pitch adjust them for harmonic mixing.</source>
         <location filename="../../src/preferences/dialog/dlgpreflibrarydlg.ui" line="59"/>
         <source>If an existing music directory is moved, Mixxx doesn&apos;t know where to find the audio files in it. Choose Relink to select the music directory in its new location. &lt;br/&gt; This will re-establish the links to the audio files in the Mixxx library.</source>
         <translation>如果现有音乐目录被移动，Mixxx 将无法查找这些音频文件。请选择“重新链接”来更改音乐目录的位置。&lt;br/&gt;
-这样做将会在 Mixxx 媒体库中建立到音频文件的链接。</translation>
+这样做将会在 Mixxx 曲库中建立到音频文件的链接。</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgpreflibrarydlg.ui" line="62"/>
@@ -7082,12 +7173,12 @@ and allows you to pitch adjust them for harmonic mixing.</source>
     <message>
         <location filename="../../src/preferences/dialog/dlgpreflibrarydlg.ui" line="172"/>
         <source>Track Table View</source>
-        <translation>轨道视图</translation>
+        <translation>音轨视图</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgpreflibrarydlg.ui" line="187"/>
         <source>Track Double-Click Action:</source>
-        <translation>轨道双击操作：</translation>
+        <translation>音轨双击操作：</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgpreflibrarydlg.ui" line="282"/>
@@ -7107,7 +7198,7 @@ and allows you to pitch adjust them for harmonic mixing.</source>
     <message>
         <location filename="../../src/preferences/dialog/dlgpreflibrarydlg.ui" line="488"/>
         <source>When playing a track again log it to the session history only if more than N other tracks have been played in the meantime</source>
-        <translation>再次播放轨道时，仅当同时播放了 N 个以上的其他轨道时，才会将其记录到会话历史记录中</translation>
+        <translation>再次播放音轨时，仅当同时播放了 N 个以上的其他音轨时，才会将其记录到会话历史记录中</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgpreflibrarydlg.ui" line="505"/>
@@ -7122,7 +7213,7 @@ and allows you to pitch adjust them for harmonic mixing.</source>
     <message>
         <location filename="../../src/preferences/dialog/dlgpreflibrarydlg.ui" line="257"/>
         <source>Library Font:</source>
-        <translation>音乐库字体：</translation>
+        <translation>曲库字体：</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgpreflibrarydlg.ui" line="95"/>
@@ -7227,7 +7318,7 @@ and allows you to pitch adjust them for harmonic mixing.</source>
     <message>
         <location filename="../../src/preferences/dialog/dlgpreflibrarydlg.ui" line="705"/>
         <source>The Mixxx settings directory contains the library database, various configuration files, log files, track analysis data, as well as custom controller mappings.</source>
-        <translation>Mixxx 设置目录包含库数据库、各种配置文件、日志文件、轨道分析数据以及自定义控制器映射。</translation>
+        <translation>Mixxx 设置目录包含库数据库、各种配置文件、日志文件、音轨分析数据以及自定义控制器映射。</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgpreflibrarydlg.ui" line="728"/>
@@ -7242,7 +7333,7 @@ and allows you to pitch adjust them for harmonic mixing.</source>
     <message>
         <location filename="../../src/preferences/dialog/dlgpreflibrarydlg.ui" line="230"/>
         <source>Library Row Height:</source>
-        <translation>音乐库行高：</translation>
+        <translation>曲库行高：</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgpreflibrarydlg.ui" line="161"/>
@@ -7262,12 +7353,12 @@ and allows you to pitch adjust them for harmonic mixing.</source>
     <message>
         <location filename="../../src/preferences/dialog/dlgpreflibrarydlg.ui" line="142"/>
         <source>Synchronize library track metadata from/to file tags</source>
-        <translation>从文件标签同步库轨道数据/与文件标签同步</translation>
+        <translation>从文件标签同步库音轨数据/与文件标签同步</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgpreflibrarydlg.ui" line="139"/>
         <source>Automatically write modified track metadata from the library into file tags and reimport metadata from updated file tags into the library</source>
-        <translation>自动将修改后的轨道元数据从库写入文件标签，并将元数据从更新的文件标签重新导入到库中</translation>
+        <translation>自动将修改后的音轨元数据从库写入文件标签，并将元数据从更新的文件标签重新导入到库中</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgpreflibrarydlg.ui" line="153"/>
@@ -7277,12 +7368,12 @@ and allows you to pitch adjust them for harmonic mixing.</source>
     <message>
         <location filename="../../src/preferences/dialog/dlgpreflibrarydlg.ui" line="150"/>
         <source>Keeps track color, beat grid, bpm lock, cue points, and loops synchronized with SERATO_MARKERS/MARKERS2 file tags.&lt;br/&gt;&lt;br/&gt;WARNING: Enabling this option also enables the reimport of Serato metadata after files have been modified outside of Mixxx. On reimport existing metadata in Mixxx is replaced with the metadata found in file tags. Custom metadata not included in file tags like loop colors is lost.</source>
-        <translation>使轨道颜色、节拍网格、bpm 锁定、提示点和 Loop 与 SERATO_MARKERS/MARKERS2 文件标签保持同步。&lt;br/&gt;&lt;br/&gt;警告：启用此选项还会在 Mixxx 之外修改文件后重新导入 Serato 元数据。重新导入时，Mixxx 中的现有元数据将替换为文件标签中的数据。文件标签中未包含的自定义元数据（如循环颜色）将丢失。</translation>
+        <translation>使音轨颜色、节拍网格、bpm 锁定、切入点和 Loop 与 SERATO_MARKERS/MARKERS2 文件标签保持同步。&lt;br/&gt;&lt;br/&gt;警告：启用此选项还会在 Mixxx 之外修改文件后重新导入 Serato 元数据。重新导入时，Mixxx 中的现有元数据将替换为文件标签中的数据。文件标签中未包含的自定义元数据（如循环颜色）将丢失。</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgpreflibrarydlg.ui" line="179"/>
         <source>Edit metadata after clicking selected track</source>
-        <translation>单击所选轨道后编辑数据</translation>
+        <translation>单击所选音轨后编辑数据</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgpreflibrarydlg.ui" line="359"/>
@@ -7298,7 +7389,7 @@ and allows you to pitch adjust them for harmonic mixing.</source>
     <message>
         <location filename="../../src/preferences/dialog/dlgpreflibrarydlg.ui" line="198"/>
         <source>Load track to next available deck</source>
-        <translation>将音轨载入下一个可用碟机</translation>
+        <translation>将音轨载入下一个可用碟盘</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgpreflibrarydlg.ui" line="536"/>
@@ -7313,22 +7404,22 @@ and allows you to pitch adjust them for harmonic mixing.</source>
     <message>
         <location filename="../../src/preferences/dialog/dlgpreflibrarydlg.ui" line="542"/>
         <source>Show Rhythmbox Library</source>
-        <translation>显示Rhythmbox音乐库</translation>
+        <translation>显示Rhythmbox曲库</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgpreflibrarydlg.ui" line="133"/>
         <source>Track Metadata Synchronization / Playlists</source>
-        <translation>轨道数据同步/播放列表</translation>
+        <translation>音轨数据同步/播放列表</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgpreflibrarydlg.ui" line="208"/>
         <source>Add track to Auto DJ queue (bottom)</source>
-        <translation>将轨道添加到 Auto DJ 队列（底部）</translation>
+        <translation>将音轨添加到 Auto DJ 队列（底部）</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgpreflibrarydlg.ui" line="215"/>
         <source>Add track to Auto DJ queue (top)</source>
-        <translation>将轨道添加到 Auto DJ 队列（顶部）</translation>
+        <translation>将音轨添加到 Auto DJ 队列（顶部）</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgpreflibrarydlg.ui" line="222"/>
@@ -7338,17 +7429,17 @@ and allows you to pitch adjust them for harmonic mixing.</source>
     <message>
         <location filename="../../src/preferences/dialog/dlgpreflibrarydlg.ui" line="552"/>
         <source>Show Banshee Library</source>
-        <translation>显示Banshee音乐库</translation>
+        <translation>显示Banshee曲库</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgpreflibrarydlg.ui" line="562"/>
         <source>Show iTunes Library</source>
-        <translation>显示iTunes音乐库</translation>
+        <translation>显示iTunes曲库</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgpreflibrarydlg.ui" line="572"/>
         <source>Show Traktor Library</source>
-        <translation>显示Traktor音乐库</translation>
+        <translation>显示Traktor曲库</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgpreflibrarydlg.ui" line="582"/>
@@ -7365,18 +7456,23 @@ and allows you to pitch adjust them for harmonic mixing.</source>
         <source>All external libraries shown are write protected.</source>
         <translation>所有显示的外部库均为写保护模式。</translation>
     </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgpreflibrarydlg.ui" line="296"/>
+        <source>Use track color as track row background</source>
+        <translation>使用音轨颜色作为行背景</translation>
+    </message>
 </context>
 <context>
     <name>DlgPrefMixerDlg</name>
     <message>
         <location filename="../../src/preferences/dialog/dlgprefmixerdlg.ui" line="20"/>
         <source>Crossfader Preferences</source>
-        <translation>平滑转换器选项</translation>
+        <translation>交叉推子选项</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgprefmixerdlg.ui" line="27"/>
         <source>Crossfader Curve</source>
-        <translation>平滑转换曲线</translation>
+        <translation>交叉推子曲线</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgprefmixerdlg.ui" line="39"/>
@@ -7411,7 +7507,7 @@ and allows you to pitch adjust them for harmonic mixing.</source>
     <message>
         <location filename="../../src/preferences/dialog/dlgprefmixerdlg.ui" line="185"/>
         <source>Reverse crossfader (Hamster Style)</source>
-        <translation>反向平滑转换（Hamster 类型）</translation>
+        <translation>反向交叉推子（Hamster 类型）</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgprefmixerdlg.ui" line="196"/>
@@ -7431,12 +7527,12 @@ and allows you to pitch adjust them for harmonic mixing.</source>
     <message>
         <location filename="../../src/preferences/dialog/dlgprefmixerdlg.ui" line="218"/>
         <source>Use the same EQ filter for all decks</source>
-        <translation>对所有碟机使用相同均衡器</translation>
+        <translation>对所有碟盘使用相同均衡器</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgprefmixerdlg.ui" line="215"/>
         <source>Uncheck to allow different decks to use different EQ effects.</source>
-        <translation>取消选中可以使不同碟机使用不同均衡器效果。</translation>
+        <translation>取消选中可以使不同碟盘使用不同均衡器效果。</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgprefmixerdlg.ui" line="240"/>
@@ -7481,7 +7577,7 @@ and allows you to pitch adjust them for harmonic mixing.</source>
     <message>
         <location filename="../../src/preferences/dialog/dlgprefmixerdlg.ui" line="316"/>
         <source>Reset stem controls on track load</source>
-        <translation>加载曲目时重置 Stem 控制</translation>
+        <translation>加载曲目时重置 分轨 控制</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgprefmixerdlg.ui" line="327"/>
@@ -7700,7 +7796,7 @@ and allows you to pitch adjust them for harmonic mixing.</source>
     <message>
         <location filename="../../src/preferences/dialog/dlgprefmodplug.cpp" line="35"/>
         <source>All settings take effect on next track load. Currently loaded tracks are not affected. For an explanation of these settings, see the %1</source>
-        <translation>所有设置都会在下一次轨道加载时生效。当前加载的轨迹不受影响。有关这些设置的说明，请参阅 %1</translation>
+        <translation>所有设置都会在下一次音轨加载时生效。当前加载的轨迹不受影响。有关这些设置的说明，请参阅 %1</translation>
     </message>
 </context>
 <context>
@@ -8069,12 +8165,12 @@ The loudness target is approximate and assumes track pregain and main output lev
     <message>
         <location filename="../../src/preferences/dialog/dlgprefsound.cpp" line="218"/>
         <source>Use PipeWire API</source>
-        <translation type="unfinished"/>
+        <translation>使用 PipeWire API</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgprefsound.cpp" line="235"/>
         <source>Mixxx must be restarted for the PipeWire API selection to take effect.</source>
-        <translation type="unfinished"/>
+        <translation>重启 Mixxx 后，PipeWire API 选择才会生效。</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgprefsound.cpp" line="319"/>
@@ -8216,6 +8312,35 @@ The loudness target is approximate and assumes track pregain and main output lev
         <location filename="../../src/preferences/dialog/dlgprefsound.cpp" line="448"/>
         <source>Configuration error</source>
         <translation>配置错误</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefsound.cpp" line="311"/>
+        <location filename="../../src/preferences/dialog/dlgprefsound.cpp" line="337"/>
+        <location filename="../../src/preferences/dialog/dlgprefsound.cpp" line="346"/>
+        <location filename="../../src/preferences/dialog/dlgprefsound.cpp" line="974"/>
+        <source>%1 frames/period</source>
+        <translation>每周期 %1 帧</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefsound.cpp" line="274"/>
+        <source>Force PipeWire Buffer Size</source>
+        <translation>强制指定 PipeWire 缓冲区大小</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefsound.cpp" line="275"/>
+        <source>Force PipeWire Samplerate</source>
+        <translation>强制指定 PipeWire 采样率</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefsound.cpp" line="368"/>
+        <location filename="../../src/preferences/dialog/dlgprefsound.cpp" line="379"/>
+        <source>Server is providing different buffer size (%1) or samplerate (%2) than forced.</source>
+        <translation>服务器提供的缓冲区大小（%1）或采样率（%2）与强制指定的值不一致。</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefsound.cpp" line="253"/>
+        <source>Sync with external patchbay</source>
+        <translation>与外部音频路由同步</translation>
     </message>
 </context>
 <context>
@@ -8528,12 +8653,12 @@ The loudness target is approximate and assumes track pregain and main output lev
     <message>
         <location filename="../../src/preferences/dialog/dlgprefwaveform.cpp" line="102"/>
         <source>Overlapping</source>
-        <translation type="unfinished"/>
+        <translation>叠加</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgprefwaveform.cpp" line="103"/>
         <source>Stacked</source>
-        <translation type="unfinished"/>
+        <translation>堆叠</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgprefwaveform.cpp" line="310"/>
@@ -8549,6 +8674,31 @@ The loudness target is approximate and assumes track pregain and main output lev
         <location filename="../../src/preferences/dialog/dlgprefwaveform.cpp" line="819"/>
         <source>Cached waveforms occupy %1 on disk.</source>
         <translation>缓存的波形在磁盘上占用 %1 空间。</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefwaveform.cpp" line="71"/>
+        <source>Measuring…</source>
+        <translation>正在测量…</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefwaveform.cpp" line="374"/>
+        <source>OpenGL disabled in safe mode</source>
+        <translation>安全模式下已禁用 OpenGL</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefwaveform.cpp" line="379"/>
+        <source>OpenGL version not supported: %1</source>
+        <translation>不支持 OpenGL %1 版</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefwaveform.cpp" line="357"/>
+        <source>Qt Quick renderer: %1</source>
+        <translation>Qt Quick 渲染器：%1</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefwaveform.cpp" line="873"/>
+        <source>dropped frames unavailable</source>
+        <translation>丢帧数据不可用</translation>
     </message>
 </context>
 <context>
@@ -8684,7 +8834,7 @@ Select from different types of displays for the waveform overview, which differ 
         <location filename="../../src/preferences/dialog/dlgprefwaveformdlg.ui" line="58"/>
         <source>The waveform shows the waveform envelope of the track near the current playback position.
 Select from different types of displays for the waveform, which differ primarily in the level of detail shown in the waveform.</source>
-        <translation>波形显示当前播放位置附近轨道的波形包络。
+        <translation>波形显示当前播放位置附近音轨的波形包络。
 从波形的不同类型的显示中进行选择，它们的主要区别在于波形中显示的细节级别。</translation>
     </message>
     <message>
@@ -8801,7 +8951,7 @@ Select from different types of displays for the waveform, which differ primarily
     <message>
         <location filename="../../src/preferences/dialog/dlgprefwaveformdlg.ui" line="595"/>
         <source>Stem</source>
-        <translation type="unfinished"/>
+        <translation>分轨</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgprefwaveformdlg.ui" line="610"/>
@@ -8816,22 +8966,22 @@ Select from different types of displays for the waveform, which differ primarily
     <message>
         <location filename="../../src/preferences/dialog/dlgprefwaveformdlg.ui" line="636"/>
         <source>Display mode</source>
-        <translation type="unfinished"/>
+        <translation>显示模式</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgprefwaveformdlg.ui" line="650"/>
         <source>Main stem opacity</source>
-        <translation>主 Stem 不透明度</translation>
+        <translation>主 分轨 不透明度</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgprefwaveformdlg.ui" line="669"/>
         <source>Outline stem opacity</source>
-        <translation>Stem 轮廓不透明度</translation>
+        <translation>分轨 轮廓不透明度</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgprefwaveformdlg.ui" line="688"/>
         <source>Select the display layout for stem waveforms</source>
-        <translation type="unfinished"/>
+        <translation>选择分轨波形的显示布局</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgprefwaveformdlg.ui" line="695"/>
@@ -8869,6 +9019,16 @@ Select from different types of displays for the waveform, which differ primarily
         <source>Clear Cached Waveforms</source>
         <translation>清除波形缓存</translation>
     </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefwaveformdlg.ui" line="863"/>
+        <source>Displays the graphics API used by the current renderer.</source>
+        <translation>显示当前渲染器使用的图形 API。</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefwaveformdlg.ui" line="851"/>
+        <source>Graphics API Status</source>
+        <translation>图形 API 状态</translation>
+    </message>
 </context>
 <context>
     <name>DlgPreferences</name>
@@ -8885,7 +9045,7 @@ Select from different types of displays for the waveform, which differ primarily
     <message>
         <location filename="../../src/preferences/dialog/dlgpreferences.cpp" line="122"/>
         <source>Library</source>
-        <translation>媒体库</translation>
+        <translation>曲库</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgpreferences.cpp" line="169"/>
@@ -8905,12 +9065,12 @@ Select from different types of displays for the waveform, which differ primarily
     <message>
         <location filename="../../src/preferences/dialog/dlgpreferences.cpp" line="209"/>
         <source>Auto DJ</source>
-        <translation>自动 DJ</translation>
+        <translation>自动混音</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgpreferences.cpp" line="191"/>
         <source>Decks</source>
-        <translation>碟机</translation>
+        <translation>碟盘</translation>
     </message>
     <message>
         <location filename="../../src/preferences/dialog/dlgpreferences.cpp" line="185"/>
@@ -9078,7 +9238,7 @@ Select from different types of displays for the waveform, which differ primarily
     <message>
         <location filename="../../src/dialog/dlgreplacecuecolordlg.ui" line="149"/>
         <source>If you don&apos;t specify any conditions, the colors of all cues in the library will be replaced.</source>
-        <translation>如果您未指定任何条件，则库中所有提示点的颜色都将被替换。</translation>
+        <translation>如果您未指定任何条件，则库中所有切入点的颜色都将被替换。</translation>
     </message>
     <message>
         <location filename="../../src/dialog/dlgreplacecuecolordlg.ui" line="171"/>
@@ -9113,7 +9273,7 @@ Select from different types of displays for the waveform, which differ primarily
     <message>
         <location filename="../../src/dialog/dlgreplacecuecolor.cpp" line="376"/>
         <source>The colors of %1 cues in %2 tracks will be replaced. This change cannot be undone! Are you sure?</source>
-        <translation>%2 轨道中 %1 提示点的颜色将被替换。此更改无法撤消！是否确定？</translation>
+        <translation>%2 音轨中 %1 切入点的颜色将被替换。此更改无法撤消！是否确定？</translation>
     </message>
 </context>
 <context>
@@ -9470,7 +9630,7 @@ This can not be undone!</source>
     <message>
         <location filename="../../src/library/dlgtrackinfo.ui" line="980"/>
         <source>Clear BPM and Beatgrid</source>
-        <translation>清除 BPM 和节拍样式</translation>
+        <translation>清除 BPM 和节拍网格</translation>
     </message>
     <message>
         <location filename="../../src/library/dlgtrackinfo.ui" line="1025"/>
@@ -9656,7 +9816,7 @@ Often results in higher quality beatgrids, but will not do well on tracks that h
     <message>
         <location filename="../../src/library/dlgtrackinfo.ui" line="987"/>
         <source>Hint: Use the Library Analyze view to run BPM detection.</source>
-        <translation>提示: 使用音乐库分析视图运行 BPM 检测。</translation>
+        <translation>提示: 使用曲库分析视图运行 BPM 检测。</translation>
     </message>
     <message>
         <location filename="../../src/library/dlgtrackinfo.ui" line="1108"/>
@@ -9722,7 +9882,7 @@ Often results in higher quality beatgrids, but will not do well on tracks that h
     <message>
         <location filename="../../src/library/dlgtrackinfomulti.ui" line="20"/>
         <source>Track Editor</source>
-        <translation>轨道编辑器</translation>
+        <translation>音轨编辑器</translation>
     </message>
     <message>
         <location filename="../../src/library/dlgtrackinfomulti.ui" line="54"/>
@@ -10033,6 +10193,24 @@ Often results in higher quality beatgrids, but will not do well on tracks that h
     </message>
 </context>
 <context>
+    <name>EffectChainPresetPopup</name>
+    <message>
+        <location filename="../../res/qml/Effects/EffectChainPresetPopup.qml" line="107"/>
+        <source>Rename Preset</source>
+        <translation>重命名预设</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Effects/EffectChainPresetPopup.qml" line="121"/>
+        <source>Save As New Preset...</source>
+        <translation>另存为新预设…</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Effects/EffectChainPresetPopup.qml" line="92"/>
+        <source>Update Preset</source>
+        <translation>更新预设</translation>
+    </message>
+</context>
+<context>
     <name>EffectManifestTableModel</name>
     <message>
         <location filename="../../src/preferences/effectmanifesttablemodel.cpp" line="49"/>
@@ -10051,6 +10229,14 @@ Often results in higher quality beatgrids, but will not do well on tracks that h
         <location filename="../../src/effects/effectparameterslotbase.cpp" line="40"/>
         <source>No effect loaded.</source>
         <translation>未加载效果器。</translation>
+    </message>
+</context>
+<context>
+    <name>EffectSlotPresetMenu</name>
+    <message>
+        <location filename="../../res/qml/Effects/EffectSlotPresetMenu.qml" line="87"/>
+        <source>Save snapshot</source>
+        <translation>保存快照</translation>
     </message>
 </context>
 <context>
@@ -10073,32 +10259,32 @@ Often results in higher quality beatgrids, but will not do well on tracks that h
     <message>
         <location filename="../../src/engine/enginebuffer.h" line="180"/>
         <source>Soundtouch (fastest, low quality)</source>
-        <translation type="unfinished"/>
+        <translation>SoundTouch（速度最快，音质较低）</translation>
     </message>
     <message>
         <location filename="../../src/engine/enginebuffer.h" line="183"/>
         <source>Rubberband (fast, medium quality)</source>
-        <translation type="unfinished"/>
+        <translation>Rubberband（速度快，音质中等）</translation>
     </message>
     <message>
         <location filename="../../src/engine/enginebuffer.h" line="186"/>
         <source>Rubberband R3 MW (slow, highest quality)</source>
-        <translation type="unfinished"/>
+        <translation>Rubberband R3 MW（速度慢，音质最高）</translation>
     </message>
     <message>
         <location filename="../../src/engine/enginebuffer.h" line="191"/>
         <source>Rubberband R3 SW (fast, high quality)</source>
-        <translation type="unfinished"/>
+        <translation>Rubberband R3 SW（速度快，音质高）</translation>
     </message>
     <message>
         <location filename="../../src/engine/enginebuffer.h" line="197"/>
         <source>Unknown, using Rubberband (fast, medium quality)</source>
-        <translation type="unfinished"/>
+        <translation>未知，使用 Rubberband（速度快，音质中等）</translation>
     </message>
     <message>
         <location filename="../../src/engine/enginebuffer.h" line="199"/>
         <source>Unknown, using Soundtouch (fastest, low quality)</source>
-        <translation type="unfinished"/>
+        <translation>未知，使用 SoundTouch（速度最快，音质较低）</translation>
     </message>
 </context>
 <context>
@@ -10252,7 +10438,7 @@ Often results in higher quality beatgrids, but will not do well on tracks that h
     <message>
         <location filename="../../src/library/itunes/itunesfeature.cpp" line="259"/>
         <source>Select your iTunes library</source>
-        <translation>选择你的 iTunes 音乐库</translation>
+        <translation>选择你的 iTunes 曲库</translation>
     </message>
     <message>
         <location filename="../../src/library/itunes/itunesfeature.cpp" line="233"/>
@@ -10262,17 +10448,17 @@ Often results in higher quality beatgrids, but will not do well on tracks that h
     <message>
         <location filename="../../src/library/itunes/itunesfeature.cpp" line="271"/>
         <source>Use Default Library</source>
-        <translation>使用默认音乐库</translation>
+        <translation>使用默认曲库</translation>
     </message>
     <message>
         <location filename="../../src/library/itunes/itunesfeature.cpp" line="272"/>
         <source>Choose Library...</source>
-        <translation>选择音乐库...</translation>
+        <translation>选择曲库...</translation>
     </message>
     <message>
         <location filename="../../src/library/itunes/itunesfeature.cpp" line="387"/>
         <source>Error Loading iTunes Library</source>
-        <translation>加载iTunes音乐库时发生错误</translation>
+        <translation>加载iTunes曲库时发生错误</translation>
     </message>
     <message>
         <location filename="../../src/library/itunes/itunesfeature.cpp" line="388"/>
@@ -10286,6 +10472,22 @@ Often results in higher quality beatgrids, but will not do well on tracks that h
         <location filename="../../src/controllers/keyboard/keyboardeventfilter.cpp" line="377"/>
         <source>Shortcut</source>
         <translation>快捷键</translation>
+    </message>
+</context>
+<context>
+    <name>LateNightTrackPropertyText</name>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Deck/LateNightTrackPropertyText.qml" line="97"/>
+        <source>title</source>
+        <translation>标题</translation>
+    </message>
+</context>
+<context>
+    <name>LateNightWaveformDisplay</name>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Waveforms/LateNightWaveformDisplay.qml" line="300"/>
+        <source>Passthrough</source>
+        <translation>直通</translation>
     </message>
 </context>
 <context>
@@ -10450,7 +10652,7 @@ Aborting the operation to avoid library inconsistencies</source>
         <source>Could not add &lt;b&gt;%1&lt;/b&gt; to your library.
 
 %2</source>
-        <translation>无法添加1%11添加到您的库中。
+        <translation>无法将 &lt;b&gt;%1&lt;/b&gt; 添加到曲库。
 
 %2</translation>
     </message>
@@ -10482,6 +10684,183 @@ Aborting the operation to avoid library inconsistencies</source>
         <translation>无法重新链接&lt;b&gt;%1&lt;/b&gt;自&lt;b&gt;%2&lt;/b&gt;.
 
 %3</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="742"/>
+        <location filename="../../res/qml/Settings/Library.qml" line="774"/>
+        <source> track</source>
+        <translation> 条音轨</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="742"/>
+        <location filename="../../res/qml/Settings/Library.qml" line="774"/>
+        <source> tracks</source>
+        <translation> 条音轨</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="240"/>
+        <source>Add</source>
+        <translation>添加</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="464"/>
+        <location filename="../../res/qml/Settings/Library.qml" line="986"/>
+        <source>Cancel</source>
+        <translation>取消</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="223"/>
+        <source>Choose a music directory</source>
+        <translation>选择音乐文件夹</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="752"/>
+        <source>Delete history playlist with less than</source>
+        <translation>删除音轨数低于此值的历史播放列表：</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="445"/>
+        <source>File scanning...</source>
+        <translation>正在扫描文件…</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="678"/>
+        <location filename="../../res/qml/Settings/Library.qml" line="690"/>
+        <source>History</source>
+        <translation>历史记录</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="299"/>
+        <source>Icon</source>
+        <translation>图标</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="148"/>
+        <source>Library</source>
+        <translation>曲库</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="544"/>
+        <location filename="../../res/qml/Settings/Library.qml" line="556"/>
+        <source>Metadata</source>
+        <translation>元数据</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="217"/>
+        <source>Music Directory</source>
+        <translation>音乐文件夹</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="920"/>
+        <source>Pitch slider for fuzz BPM search</source>
+        <translation>模糊 BPM 搜索使用的音高推子范围</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="644"/>
+        <source>Prefer relative path on playlist export</source>
+        <translation>导出播放列表时优先使用相对路径</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="330"/>
+        <source>Relink</source>
+        <translation>重新关联</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="314"/>
+        <source>Relink music directory to new location</source>
+        <translation>将音乐文件夹重新关联到新位置</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="359"/>
+        <source>Remove</source>
+        <translation>移除</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="964"/>
+        <source>Reset</source>
+        <translation>重置</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="998"/>
+        <source>Save</source>
+        <translation>保存</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="422"/>
+        <source>Save to import new folder</source>
+        <translation>保存后导入新文件夹</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="330"/>
+        <source>Save to proceed</source>
+        <translation>保存后继续</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="789"/>
+        <location filename="../../res/qml/Settings/Library.qml" line="801"/>
+        <source>Search</source>
+        <translation>搜索</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="831"/>
+        <source>Search completion</source>
+        <translation>搜索补全</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="860"/>
+        <source>Search history keyboard shortcuts</source>
+        <translation>搜索历史快捷键</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="889"/>
+        <source>Search-as-you-type timeout</source>
+        <translation>输入即搜索延迟</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="174"/>
+        <location filename="../../res/qml/Settings/Library.qml" line="182"/>
+        <source>Sources</source>
+        <translation>来源</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="615"/>
+        <source>Synchronise metadata with Serato library</source>
+        <translation>与 Serato 曲库同步元数据</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="586"/>
+        <source>Synchronise metadata with file</source>
+        <translation>与文件同步元数据</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="97"/>
+        <source>This directory can not be found.</source>
+        <translation>找不到此文件夹。</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="720"/>
+        <source>Track duplicate distance</source>
+        <translation>音轨重复判定距离</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="415"/>
+        <source>hide imported tracks</source>
+        <translation>隐藏已导入的音轨</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="414"/>
+        <source>keep already imported tracks</source>
+        <translation>保留已导入的音轨</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="416"/>
+        <source>purge imported tracks</source>
+        <translation>从曲库移除已导入的音轨</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="909"/>
+        <source>sec</source>
+        <translation>秒</translation>
     </message>
 </context>
 <context>
@@ -10515,12 +10894,12 @@ Do you really want to overwrite it?</source>
     <message>
         <location filename="../../src/library/scanner/libraryscannerdlg.cpp" line="18"/>
         <source>Library Scanner</source>
-        <translation>音乐库扫描器</translation>
+        <translation>曲库扫描器</translation>
     </message>
     <message>
         <location filename="../../src/library/scanner/libraryscannerdlg.cpp" line="22"/>
         <source>It&apos;s taking Mixxx a minute to scan your music library, please wait...</source>
-        <translation>Mixxx正在扫描您的音乐库，这可能需要几分钟，请耐心等待...</translation>
+        <translation>Mixxx正在扫描您的曲库，这可能需要几分钟，请耐心等待...</translation>
     </message>
     <message>
         <location filename="../../src/library/scanner/libraryscannerdlg.cpp" line="45"/>
@@ -10540,7 +10919,7 @@ Do you really want to overwrite it?</source>
     <message>
         <location filename="../../src/library/scanner/libraryscannerdlg.cpp" line="145"/>
         <source>Looking for substitute for</source>
-        <translation type="unfinished"/>
+        <translation>正在查找替代文件</translation>
     </message>
 </context>
 <context>
@@ -10587,6 +10966,19 @@ Do you really want to overwrite it?</source>
         <location filename="../../src/controllers/delegates/midioptionsdelegate.cpp" line="65"/>
         <source>Unset all</source>
         <translation>全部取消设置</translation>
+    </message>
+</context>
+<context>
+    <name>MiniDeck</name>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Deck/MiniDeck.qml" line="190"/>
+        <source>Unknown Artist</source>
+        <translation>未知艺人</translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Deck/MiniDeck.qml" line="158"/>
+        <source>Unknown Title</source>
+        <translation>未知标题</translation>
     </message>
 </context>
 <context>
@@ -10780,12 +11172,12 @@ Do you really want to overwrite it?</source>
     <message>
         <location filename="../../src/mixxxmainwindow.cpp" line="1048"/>
         <source>Load track to Deck %1</source>
-        <translation>加载音轨到碟机 %1</translation>
+        <translation>加载音轨到碟盘 %1</translation>
     </message>
     <message>
         <location filename="../../src/mixxxmainwindow.cpp" line="1049"/>
         <source>Deck %1 is currently playing a track.</source>
-        <translation>碟机 %1 当前正在播放。</translation>
+        <translation>碟盘 %1 当前正在播放。</translation>
     </message>
     <message>
         <location filename="../../src/mixxxmainwindow.cpp" line="1051"/>
@@ -10926,16 +11318,24 @@ Do you want to select an input device?</source>
     </message>
 </context>
 <context>
+    <name>OverviewRow</name>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Deck/OverviewRow.qml" line="422"/>
+        <source>Passthrough</source>
+        <translation>直通</translation>
+    </message>
+</context>
+<context>
     <name>PipewireEnumerator</name>
     <message>
         <location filename="../../src/soundio/pipewireenumerator.cpp" line="840"/>
         <source>Information</source>
-        <translation type="unfinished"/>
+        <translation>信息</translation>
     </message>
     <message>
         <location filename="../../src/soundio/pipewireenumerator.cpp" line="841"/>
         <source>PipeWire server disconnected, query devices to reconnect.</source>
-        <translation type="unfinished"/>
+        <translation>PipeWire 服务器已断开，请重新查询设备以连接。</translation>
     </message>
 </context>
 <context>
@@ -11164,7 +11564,7 @@ Do you want to select an input device?</source>
         <source>Mixxx now supports displaying cover art.
 Do you want to scan your library for cover files now?</source>
         <translation>Mixxx现已支持显示歌曲封面。
-您想要立即扫描音乐库内的封面文件吗？</translation>
+您想要立即扫描曲库内的封面文件吗？</translation>
     </message>
     <message>
         <location filename="../../src/preferences/upgrade.cpp" line="664"/>
@@ -11189,7 +11589,7 @@ Do you want to scan your library for cover files now?</source>
     <message>
         <location filename="../../src/preferences/upgrade.cpp" line="677"/>
         <source>When you load tracks, Mixxx can re-analyze them and generate new, more accurate beatgrids. This will make automatic beatsync and looping more reliable.</source>
-        <translation>当您加载音轨时，Mixxx 会重新分析它们，并生成新的、更加准确的节拍样式。这将使自动节拍同步和循环播放更加可靠。</translation>
+        <translation>当您加载音轨时，Mixxx 会重新分析它们，并生成新的、更加准确的节拍网格。这将使自动节拍同步和循环播放更加可靠。</translation>
     </message>
     <message>
         <location filename="../../src/preferences/upgrade.cpp" line="681"/>
@@ -11199,17 +11599,17 @@ Do you want to scan your library for cover files now?</source>
     <message>
         <location filename="../../src/preferences/upgrade.cpp" line="683"/>
         <source>If you do not want Mixxx to re-analyze your tracks, choose &quot;Keep Current Beatgrids&quot;. You can change this setting at any time from the &quot;Beat Detection&quot; section of the Preferences.</source>
-        <translation>若您不希望 Mixxx 重新分析音轨，请选择“保留当前节拍样式”。您可以之后在首选项中的“节拍检测”选项卡中更改此设置。</translation>
+        <translation>若您不希望 Mixxx 重新分析音轨，请选择“保留当前节拍网格”。您可以之后在首选项中的“节拍检测”选项卡中更改此设置。</translation>
     </message>
     <message>
         <location filename="../../src/preferences/upgrade.cpp" line="687"/>
         <source>Keep Current Beatgrids</source>
-        <translation>保留当前节拍样式</translation>
+        <translation>保留当前节拍网格</translation>
     </message>
     <message>
         <location filename="../../src/preferences/upgrade.cpp" line="688"/>
         <source>Generate New Beatgrids</source>
-        <translation>生成新节拍样式</translation>
+        <translation>生成新节拍网格</translation>
     </message>
 </context>
 <context>
@@ -11444,11 +11844,11 @@ After clicking OK, you will see a file picker. Please select &apos;%2&apos; to p
 To allow Mixxx to use your old library and settings, click the Open button in the file selection dialog. Mixxx will then move your old settings into the sandbox. This only needs to be done once.
 
 If you do not want to grant Mixxx access, click Cancel on the file picker. Mixxx will create a new music library and use default settings.</source>
-        <translation>由于 macOS 沙盒，Mixxx 需要您的许可才能从 2.3.0 之前的 Mixxx 版本访问您的音乐库和设置。单击 OK 后，您将看到一个文件选择对话框。
+        <translation>由于 macOS 沙盒，Mixxx 需要您的许可才能从 2.3.0 之前的 Mixxx 版本访问您的曲库和设置。单击 OK 后，您将看到一个文件选择对话框。
 
 要允许 Mixxx 使用您的旧库和设置，请单击文件选择对话框中的 Open 按钮。然后 Mixxx 会将您的旧设置移动到沙盒中。这只需要执行一次。
 
-如果您不想授予 Mixxx 访问权限，请单击文件选取器上的 Cancel。Mixxx 将创建一个新的音乐库并使用默认设置。</translation>
+如果您不想授予 Mixxx 访问权限，请单击文件选取器上的 Cancel。Mixxx 将创建一个新的曲库并使用默认设置。</translation>
     </message>
     <message>
         <location filename="../../src/util/sandbox.cpp" line="583"/>
@@ -12786,7 +13186,7 @@ Hint: compensates &quot;chipmunk&quot; or &quot;growling&quot; voices</source>
         <location filename="../../src/effects/backends/builtin/distortioneffect.cpp" line="44"/>
         <location filename="../../src/effects/backends/builtin/distortioneffect.cpp" line="45"/>
         <source>Drive</source>
-        <translation type="unfinished"/>
+        <translation>驱动</translation>
     </message>
     <message>
         <location filename="../../src/effects/backends/builtin/distortioneffect.cpp" line="46"/>
@@ -13078,7 +13478,7 @@ may introduce a &apos;pumping&apos; effect and/or distortion.</source>
     <message>
         <location filename="../../src/track/steminfoimporter.cpp" line="199"/>
         <source>Stem #%1</source>
-        <translation type="unfinished"/>
+        <translation>分轨 %1</translation>
     </message>
     <message>
         <location filename="../../src/waveform/waveformwidgetfactory.cpp" line="1378"/>
@@ -13180,6 +13580,26 @@ may introduce a &apos;pumping&apos; effect and/or distortion.</source>
         <location filename="../../src/qml/qmlwaveformrenderer.cpp" line="54"/>
         <source>path %1 for end icon cannot be found</source>
         <translation>找不到结束图标路径 %1</translation>
+    </message>
+    <message>
+        <location filename="../../src/effects/backends/builtin/tremoloeffect.cpp" line="22"/>
+        <source>Cycles the volume up and down. Use sine wave for tremolo and square wave for trans effect.</source>
+        <translation>周期性改变音量。正弦波产生震音，方波产生 Trans 效果。</translation>
+    </message>
+    <message>
+        <location filename="../../src/effects/backends/builtin/tremoloeffect.cpp" line="64"/>
+        <source>Shape of the volume modulation wave
+Fully left: Square wave (Trans)
+Fully right: Sine wave (Tremolo)</source>
+        <translation>音量调制波形
+最左：方波（Trans）
+最右：正弦波（震音）</translation>
+    </message>
+    <message>
+        <location filename="../../src/effects/backends/builtin/tremoloeffect.cpp" line="17"/>
+        <location filename="../../src/effects/backends/builtin/tremoloeffect.cpp" line="18"/>
+        <source>Tremolo/Trans</source>
+        <translation>震音／Trans</translation>
     </message>
 </context>
 <context>
@@ -13630,11 +14050,1670 @@ may introduce a &apos;pumping&apos; effect and/or distortion.</source>
     </message>
 </context>
 <context>
+    <name>SkinLabels</name>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="11"/>
+        <source>(automatic)</source>
+        <translation>（自动）</translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="783"/>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="921"/>
+        <source>4 DECKS</source>
+        <translation>4 碟盘</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/MainWindow.qml" line="123"/>
+        <source>4 Decks</source>
+        <translation>4 碟盘</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="12"/>
+        <source>4 Effect Units</source>
+        <translation>4 个效果器单元</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1226"/>
+        <source>6% (semitone)</source>
+        <translation>6%（半音）</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="13"/>
+        <source>8 Hotcues</source>
+        <translation>8 个热切点</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1226"/>
+        <source>8% (Technics SL-1210)</source>
+        <translation>8%（Technics SL-1210）</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AutoDJ.qml" line="8"/>
+        <source>A black square</source>
+        <translation>黑色方块</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/MixerEffect.qml" line="8"/>
+        <source>A green square</source>
+        <translation>绿色方块</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Analyzer.qml" line="8"/>
+        <location filename="../../res/qml/Settings/StatsPerformance.qml" line="8"/>
+        <source>A grey square</source>
+        <translation>灰色方块</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Recording.qml" line="8"/>
+        <source>A red square</source>
+        <translation>红色方块</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="595"/>
+        <source>A white square</source>
+        <translation>白色方块</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Broadcast.qml" line="8"/>
+        <source>A yellow square</source>
+        <translation>黄色方块</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="14"/>
+        <source>ABS</source>
+        <translation>绝对</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="15"/>
+        <source>AUTO</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1388"/>
+        <source>Adjustment buttons</source>
+        <translation>调整按钮</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="16"/>
+        <source>Always Show Level Meters</source>
+        <translation>始终显示电平表</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Analyzer.qml" line="5"/>
+        <source>Analyzer</source>
+        <translation>音轨分析</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="17"/>
+        <source>Artist &amp; Track Title</source>
+        <translation>艺人和音轨标题</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="423"/>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="426"/>
+        <source>Audio Buffer</source>
+        <translation>音频缓冲区</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/ControllerCard.qml" line="518"/>
+        <source>Author</source>
+        <translation>作者</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="334"/>
+        <source>Auto-hide the menu bar</source>
+        <translation>自动隐藏菜单栏</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AutoDJ.qml" line="5"/>
+        <source>AutoDJ</source>
+        <translation>自动混音</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/MainWindow.qml" line="160"/>
+        <source>Aux</source>
+        <translation>辅助输入</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/AuxiliaryUnit.qml" line="142"/>
+        <source>Aux %1</source>
+        <translation>辅助输入 %1</translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="731"/>
+        <source>BIG LIBRARY</source>
+        <translation>放大曲库</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="492"/>
+        <source>BPM display precision</source>
+        <translation>BPM 显示精度</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="18"/>
+        <source>BPM/Sync &amp; Pitch Fader</source>
+        <translation>BPM／同步和音高推子</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="327"/>
+        <source>Beat-grid opacity</source>
+        <translation>节拍网格不透明度</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Deck/Toolbar.qml" line="61"/>
+        <source>Beatgrid</source>
+        <translation>节拍网格</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Deck/BeatJump.qml" line="21"/>
+        <location filename="../../res/qml/Deck.qml" line="255"/>
+        <source>Beatjump</source>
+        <translation>节拍跳转</translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1505"/>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1547"/>
+        <source>Beatjump Controls</source>
+        <translation>节拍跳转控件</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1092"/>
+        <source>Beginning of track</source>
+        <translation>音轨起点</translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1586"/>
+        <source>Big Spinny/Cover Art</source>
+        <translation>大唱盘／封面</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="749"/>
+        <source>Booth</source>
+        <translation>监听</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="536"/>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="539"/>
+        <source>Booth Output</source>
+        <translation>监听输出</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="469"/>
+        <source>Bottom</source>
+        <translation>底部</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="764"/>
+        <location filename="../../res/qml/Settings/Broadcast.qml" line="5"/>
+        <location filename="../../res/qml/Settings/Interface.qml" line="261"/>
+        <source>Broadcast</source>
+        <translation>直播</translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="2176"/>
+        <source>Buffer %</source>
+        <translation>缓冲区占用率</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="19"/>
+        <source>CONST</source>
+        <translation>连续</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="579"/>
+        <source>Cached waveforms occupy %1 on disk.</source>
+        <translation>波形缓存占用 %1 磁盘空间。</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="543"/>
+        <source>Caching</source>
+        <translation>缓存</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Controller.qml" line="238"/>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1567"/>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="643"/>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="653"/>
+        <source>Cancel</source>
+        <translation>取消</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="469"/>
+        <source>Center</source>
+        <translation>居中</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/ControllerSettings.qml" line="107"/>
+        <source>Change color</source>
+        <translation>更改颜色</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="20"/>
+        <source>Channel Mixer</source>
+        <translation>通道混音器</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/HotcuePopup.qml" line="85"/>
+        <source>Clear</source>
+        <translation>清除</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="582"/>
+        <source>Clear cached waveforms</source>
+        <translation>清除波形缓存</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1404"/>
+        <source>Coarse</source>
+        <translation>粗调</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="231"/>
+        <source>Color</source>
+        <translation>颜色</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="603"/>
+        <location filename="../../res/qml/Settings/Interface.qml" line="615"/>
+        <source>Colors</source>
+        <translation>颜色</translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1437"/>
+        <source>Compact</source>
+        <translation>紧凑</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/AuxiliaryUnit.qml" line="148"/>
+        <location filename="../../res/qml/MicrophoneUnit.qml" line="135"/>
+        <source>Configure</source>
+        <translation>配置</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Controller.qml" line="36"/>
+        <source>Controllers</source>
+        <translation>控制器</translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1579"/>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1941"/>
+        <source>Cover Art</source>
+        <translation>封面</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="21"/>
+        <source>Cover Art in Library</source>
+        <translation>曲库封面</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Controller.qml" line="167"/>
+        <source>Create device</source>
+        <translation>创建设备</translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1617"/>
+        <source>Crossfader</source>
+        <translation>交叉推子</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Deck.qml" line="351"/>
+        <source>Cue
+Button</source>
+        <translation>切入点
+按钮</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="908"/>
+        <source>Cue mode</source>
+        <translation>切入点模式</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="376"/>
+        <source>Customize</source>
+        <translation>自定义</translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="896"/>
+        <source>DECKS</source>
+        <translation>碟盘</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/main.qml" line="114"/>
+        <source>DJ your way</source>
+        <translation>用你的方式混音</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="22"/>
+        <source>DUCK</source>
+        <translation>闪避</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="23"/>
+        <source>DUCKING</source>
+        <translation>闪避</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="242"/>
+        <source>Dark</source>
+        <translation>深色</translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1383"/>
+        <source>Deck Size:</source>
+        <translation>碟盘大小：</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="755"/>
+        <location filename="../../res/qml/Settings/Interface.qml" line="878"/>
+        <source>Decks</source>
+        <translation>碟盘</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="305"/>
+        <source>Default zoom</source>
+        <translation>默认缩放</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1280"/>
+        <source>Define which end of the slider will increase the pitch</source>
+        <translation>指定推子向哪一端移动时提高音高</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="488"/>
+        <source>Delays</source>
+        <translation>延迟</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/ControllerCard.qml" line="557"/>
+        <source>Description</source>
+        <translation>说明</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/MainWindow.qml" line="185"/>
+        <source>Develop</source>
+        <translation>开发</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/DeveloperToolsWindow.qml" line="14"/>
+        <source>Developer Tools</source>
+        <translation>开发者工具</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="473"/>
+        <source>Direct monitor (recording and broadcasting only)</source>
+        <translation>直接监听（仅录音与直播）</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="288"/>
+        <source>Disable screen saver</source>
+        <translation>禁用屏幕保护程序</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1051"/>
+        <source>Double-press Load button to clone playing track</source>
+        <translation>双击加载按钮以复制正在播放的音轨</translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="829"/>
+        <source>EFFECTS</source>
+        <translation>效果器</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="24"/>
+        <source>EQ &amp; QuickEffect Knobs</source>
+        <translation>均衡和快速效果旋钮</translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1612"/>
+        <source>EQ Kill Buttons</source>
+        <translation>均衡频段静音按钮</translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1606"/>
+        <source>EQ Knobs</source>
+        <translation>均衡旋钮</translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1996"/>
+        <source>ERROR</source>
+        <translation>错误</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/MainWindow.qml" line="177"/>
+        <source>Edit</source>
+        <translation>编辑</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="25"/>
+        <source>Effect Units</source>
+        <translation>效果器单元</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/MainWindow.qml" line="153"/>
+        <source>Effects</source>
+        <translation>效果器</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Sampler.qml" line="206"/>
+        <source>Eject</source>
+        <translation>弹出</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="549"/>
+        <source>Enable waveform caching</source>
+        <translation>启用波形缓存</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="265"/>
+        <source>Enabled</source>
+        <translation>启用</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="316"/>
+        <source>End-of-track warning</source>
+        <translation>音轨结束提醒</translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1639"/>
+        <source>Enforce equal heights</source>
+        <translation>等高显示</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="219"/>
+        <source>Engine</source>
+        <translation>引擎</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="26"/>
+        <source>Equalizers</source>
+        <translation>均衡器</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="27"/>
+        <source>FULL</source>
+        <translation>完整</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Deck/FXAssign.qml" line="46"/>
+        <location filename="../../res/qml/Deck.qml" line="296"/>
+        <source>FX Assign</source>
+        <translation>效果器分配</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="28"/>
+        <source>Faders</source>
+        <translation>推子</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="181"/>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="250"/>
+        <source>Filtered</source>
+        <translation>滤波</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1396"/>
+        <source>Fine</source>
+        <translation>微调</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1092"/>
+        <source>First hotcue</source>
+        <translation>首个热切点</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1092"/>
+        <source>First sound</source>
+        <translation>首个有声位置</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/ControllerCard.qml" line="533"/>
+        <source>Forum Link</source>
+        <translation>论坛链接</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="279"/>
+        <source>Frame rate</source>
+        <translation>帧率</translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1428"/>
+        <source>Full</source>
+        <translation>完整</translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1819"/>
+        <source>Fx controls</source>
+        <translation>效果器控件</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="218"/>
+        <source>Gain scaling</source>
+        <translation>增益缩放</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="563"/>
+        <source>Generate while analyzing</source>
+        <translation>分析时生成</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="597"/>
+        <source>Graphics API Status</source>
+        <translation>图形 API 状态</translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Mixer/MainHeadphonePanel.qml" line="98"/>
+        <source>HEAD</source>
+        <translation>耳机</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="29"/>
+        <source>HOT</source>
+        <translation>热切</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="30"/>
+        <source>Head</source>
+        <translation>耳机</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="564"/>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="567"/>
+        <source>Headphone Output</source>
+        <translation>耳机输出</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="414"/>
+        <source>High detail (legacy)</source>
+        <translation>高精度（旧版）</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="428"/>
+        <source>High detail is retained for compatibility but is unavailable in the QML scene-graph renderer.</source>
+        <translation>为兼容旧版而保留高精度模式，QML 场景图渲染器不支持此模式。</translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Deck/LateNightHotcuePopup.qml" line="213"/>
+        <source>Hotcue #%1</source>
+        <translation>热切点 %1</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Deck.qml" line="425"/>
+        <source>Hotcue &amp; Stem</source>
+        <translation>热切点与分轨</translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1634"/>
+        <source>Hotcue Shift Buttons</source>
+        <translation>热切点切换按钮</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="31"/>
+        <source>Hotcue buttons</source>
+        <translation>热切点按钮</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="690"/>
+        <source>Hotcue default color</source>
+        <translation>热切点默认颜色</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="804"/>
+        <source>Hotcue palette</source>
+        <translation>热切点调色板</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="32"/>
+        <source>Hotcue shift buttons</source>
+        <translation>热切点切换按钮</translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1463"/>
+        <source>Hotcues</source>
+        <translation>热切点</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="33"/>
+        <source>IN</source>
+        <translation>入点</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Deck/Loop.qml" line="95"/>
+        <source>In</source>
+        <translation>入点</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="758"/>
+        <source>Input</source>
+        <translation>输入</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="381"/>
+        <source>Inputs</source>
+        <translation>输入</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="134"/>
+        <source>Interface</source>
+        <translation>界面</translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1537"/>
+        <source>Intro &amp; Outro Cues</source>
+        <translation>前奏与尾奏切入点</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1092"/>
+        <source>Intro start</source>
+        <translation>前奏起点</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="836"/>
+        <source>Jump default color</source>
+        <translation>跳转标记默认颜色</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Sampler.qml" line="179"/>
+        <source>Key</source>
+        <translation>调性</translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1522"/>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1564"/>
+        <source>Key Controls</source>
+        <translation>调性控件</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="724"/>
+        <source>Key color</source>
+        <translation>调性颜色</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="34"/>
+        <source>Key/Key Match</source>
+        <translation>调性／匹配调性</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="309"/>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="347"/>
+        <source>Keylock engine</source>
+        <translation>音调锁引擎</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1297"/>
+        <source>Keylock mode</source>
+        <translation>音调锁模式</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1324"/>
+        <source>Keyunlock mode</source>
+        <translation>解锁音调模式</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="35"/>
+        <source>Kill Switches</source>
+        <translation>频段静音开关</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Effects/EffectSlot.qml" line="199"/>
+        <source>LINK %1</source>
+        <translation>联动 %1</translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Deck/LateNightHotcuePopup.qml" line="242"/>
+        <source>Label...</source>
+        <translation>标签…</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="36"/>
+        <source>Large VU meter</source>
+        <translation>大电平表</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="250"/>
+        <source>Layout</source>
+        <translation>布局</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/MainWindow.qml" line="131"/>
+        <location filename="../../res/qml/Settings/Interface.qml" line="387"/>
+        <location filename="../../res/qml/Settings/Interface.qml" line="399"/>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1933"/>
+        <source>Library</source>
+        <translation>曲库</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="569"/>
+        <source>Library Row Height</source>
+        <translation>曲库行高</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="242"/>
+        <source>Light</source>
+        <translation>浅色</translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1850"/>
+        <source>Load</source>
+        <translation>加载</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="37"/>
+        <source>Load /</source>
+        <translation>加载／</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="38"/>
+        <source>Load Bank</source>
+        <translation>加载采样库</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1104"/>
+        <source>Loading a track when playing</source>
+        <translation>播放期间加载音轨</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Deck/Loop.qml" line="21"/>
+        <location filename="../../res/qml/Deck.qml" line="238"/>
+        <location filename="../../res/qml/Sampler.qml" line="186"/>
+        <source>Loop</source>
+        <translation>循环</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="39"/>
+        <source>Loop / Beatjump Buttons</source>
+        <translation>循环／节拍跳转按钮</translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1500"/>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1542"/>
+        <source>Loop Controls</source>
+        <translation>循环控件</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="771"/>
+        <source>Loop default color</source>
+        <translation>循环默认颜色</translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Mixer/MainHeadphonePanel.qml" line="39"/>
+        <source>MAIN</source>
+        <translation>主输出</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="40"/>
+        <source>MAN</source>
+        <translation>手动</translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="875"/>
+        <source>MIC/AUX</source>
+        <translation>麦克风／辅助</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="41"/>
+        <source>MICS &amp; AUX</source>
+        <translation>麦克风与辅助输入</translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Mixer/MainHeadphonePanel.qml" line="106"/>
+        <source>MIX</source>
+        <translation>混音</translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="806"/>
+        <source>MIXER</source>
+        <translation>混音器</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/AuxiliaryUnit.qml" line="99"/>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="746"/>
+        <source>Main</source>
+        <translation>主输出</translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1601"/>
+        <source>Main / Headphone Mixer</source>
+        <translation>主输出／耳机混音器</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="242"/>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="245"/>
+        <source>Main Mix</source>
+        <translation>主混音</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="510"/>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="513"/>
+        <source>Main Output</source>
+        <translation>主输出</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="264"/>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="267"/>
+        <source>Main Output Mode</source>
+        <translation>主输出模式</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="473"/>
+        <source>Main and booth outputs</source>
+        <translation>主输出和监听输出</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1092"/>
+        <source>Main cue</source>
+        <translation>主切入点</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="473"/>
+        <source>Main output only</source>
+        <translation>仅主输出</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="42"/>
+        <source>Main/Headphone Mixer</source>
+        <translation>主输出／耳机混音器</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="463"/>
+        <source>Marker alignment</source>
+        <translation>标记对齐方式</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="478"/>
+        <source>Marker text size</source>
+        <translation>标记文字大小</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="43"/>
+        <source>Match</source>
+        <translation>匹配</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="462"/>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="465"/>
+        <source>Microphone Monitor Mode</source>
+        <translation>麦克风监听模式</translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1446"/>
+        <source>Mini</source>
+        <translation>迷你</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="204"/>
+        <source>Minute markers</source>
+        <translation>分钟标记</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="44"/>
+        <source>Mix</source>
+        <translation>混音</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="752"/>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1595"/>
+        <source>Mixer</source>
+        <translation>混音器</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/MixerEffect.qml" line="5"/>
+        <source>Mixer &amp; Effects</source>
+        <translation>混音器与效果器</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="924"/>
+        <source>Mixxx (no blinking)</source>
+        <translation>Mixxx（不闪烁）</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="506"/>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="512"/>
+        <source>Multi-Soundcard Synchronization</source>
+        <translation>多声卡同步</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="45"/>
+        <source>OFF</source>
+        <translation>关</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Effects/EffectSlot.qml" line="51"/>
+        <location filename="../../res/qml/Effects/EffectSlot.qml" line="169"/>
+        <source>ON</source>
+        <translation>开</translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1996"/>
+        <source>ON AIR</source>
+        <translation>直播中</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="46"/>
+        <source>OUT</source>
+        <translation>出点</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/ControllerCard.qml" line="660"/>
+        <source>Off</source>
+        <translation>关</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/ControllerCard.qml" line="660"/>
+        <source>On</source>
+        <translation>开</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Controller.qml" line="195"/>
+        <source>Other detected devices</source>
+        <translation>其他检测到的设备</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Deck/Loop.qml" line="107"/>
+        <source>Out</source>
+        <translation>出点</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="761"/>
+        <source>Output</source>
+        <translation>输出</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="536"/>
+        <source>Outputs</source>
+        <translation>输出</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="169"/>
+        <source>Overview Waveforms</source>
+        <translation>概览波形</translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Deck/VinylControlsPlaceholder.qml" line="156"/>
+        <source>PASS</source>
+        <translation>直通</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="47"/>
+        <source>Parallel Waveforms &amp; Stems</source>
+        <translation>并排波形与分轨</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/WaveformOverview.qml" line="142"/>
+        <source>Passthrough Enabled</source>
+        <translation>已启用直通</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="261"/>
+        <source>Performance</source>
+        <translation>演出</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1448"/>
+        <source>Permanent</source>
+        <translation>固定</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="48"/>
+        <source>Permanent Deck Controls:</source>
+        <translation>常驻碟盘控件：</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1350"/>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1375"/>
+        <source>Pitch bend behaviour</source>
+        <translation>临时变速方式</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Deck/PlayButton.qml" line="65"/>
+        <location filename="../../res/qml/Sampler.qml" line="96"/>
+        <source>Play</source>
+        <translation>播放</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Deck.qml" line="331"/>
+        <source>Play
+Button</source>
+        <translation>播放
+按钮</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="338"/>
+        <source>Play-marker position</source>
+        <translation>播放标记位置</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/ControllerSettings.qml" line="127"/>
+        <source>Please choose a color</source>
+        <translation>请选择颜色</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="49"/>
+        <source>Preview</source>
+        <translation>预听</translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1937"/>
+        <source>Preview Deck</source>
+        <translation>预听碟盘</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/PreviewDeck.qml" line="40"/>
+        <source>PreviewDeck placeholder</source>
+        <translation>预听碟盘占位区</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/ControllerCard.qml" line="209"/>
+        <source>Product</source>
+        <translation>产品</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="602"/>
+        <source>Qt Quick renderer: %1</source>
+        <translation>Qt Quick 渲染器：%1</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="50"/>
+        <source>REL</source>
+        <translation>相对</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1487"/>
+        <source>Ramping sensitivity</source>
+        <translation>渐变灵敏度</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/RangeButton.qml" line="26"/>
+        <source>Range</source>
+        <translation>范围</translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1559"/>
+        <source>Rate Adjust Buttons</source>
+        <translation>速度调整按钮</translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1510"/>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1552"/>
+        <source>Rate Controls</source>
+        <translation>速度控件</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="51"/>
+        <source>Rate/Key Adjustment Buttons</source>
+        <translation>速度／调性调整按钮</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Deck/Loop.qml" line="119"/>
+        <source>Recall</source>
+        <translation>调用</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Recording.qml" line="5"/>
+        <source>Recording</source>
+        <translation>录音</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="509"/>
+        <source>Reorder stems when volume changes</source>
+        <translation>音量变化时重新排列分轨</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Controller.qml" line="215"/>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1537"/>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="631"/>
+        <source>Reset</source>
+        <translation>重置</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1184"/>
+        <source>Reset on track load</source>
+        <translation>加载音轨时重置</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="610"/>
+        <source>Router</source>
+        <translation>路由</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="614"/>
+        <source>Runtime API reported by Qt Quick</source>
+        <translation>由 Qt Quick 报告的运行时 API</translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="852"/>
+        <source>SAMPLERS</source>
+        <translation>采样器</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="52"/>
+        <source>SETTINGS</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Mixer/MainHeadphonePanel.qml" line="131"/>
+        <source>SPLIT</source>
+        <translation>分离</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="53"/>
+        <source>STEMS</source>
+        <translation>分轨</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="384"/>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="387"/>
+        <source>Sample Rate</source>
+        <translation>采样率</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/MainWindow.qml" line="167"/>
+        <source>Sampler</source>
+        <translation>采样器</translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1918"/>
+        <source>Sampler Bank</source>
+        <translation>采样库</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="54"/>
+        <source>Samplers</source>
+        <translation>采样器</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Controller.qml" line="249"/>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1585"/>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="666"/>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="665"/>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1896"/>
+        <source>Save</source>
+        <translation>保存</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="55"/>
+        <source>Save Bank</source>
+        <translation>保存采样库</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="238"/>
+        <source>Scrolling Waveforms</source>
+        <translation>滚动波形</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/DeveloperToolsWindow.qml" line="25"/>
+        <source>Search Term...</source>
+        <translation>搜索词…</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="430"/>
+        <source>Search completion</source>
+        <translation>搜索补全</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="461"/>
+        <source>Search history keyboard shortcuts</source>
+        <translation>搜索历史快捷键</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings.qml" line="70"/>
+        <source>Search...</source>
+        <translation>搜索…</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/ControllerSettings.qml" line="268"/>
+        <source>Select file</source>
+        <translation>选择文件</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/ControllerCard.qml" line="222"/>
+        <source>Serial number</source>
+        <translation>序列号</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="994"/>
+        <source>Set intro start to main cue when analyzing tracks</source>
+        <translation>分析音轨时将前奏起点设为主切入点</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings.qml" line="207"/>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="435"/>
+        <source>Show beats until marker</source>
+        <translation>显示距标记的节拍数</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="449"/>
+        <source>Show time until marker</source>
+        <translation>显示距标记的时间</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="250"/>
+        <source>Simple</source>
+        <translation>简洁</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="258"/>
+        <source>Simple, Filtered, HSV, RGB and Stacked are supported by the QML renderer.</source>
+        <translation>QML 渲染器支持简洁、滤波、HSV、RGB 和堆叠波形。</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="56"/>
+        <source>Size:</source>
+        <translation>大小：</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="212"/>
+        <source>Skin</source>
+        <translation>皮肤</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="57"/>
+        <source>Skin Settings</source>
+        <translation>皮肤设置</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1264"/>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1273"/>
+        <source>Slider orientation</source>
+        <translation>推子方向</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1209"/>
+        <source>Slider range</source>
+        <translation>推子范围</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="360"/>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="375"/>
+        <source>Sound API</source>
+        <translation>音频 API</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="287"/>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="290"/>
+        <source>Sound Clock</source>
+        <translation>音频时钟</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="149"/>
+        <source>Sound hardware</source>
+        <translation>音频硬件</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1132"/>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1146"/>
+        <source>Speed &amp; Key</source>
+        <translation>速度与调性</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="58"/>
+        <source>Spinnies</source>
+        <translation>旋转唱盘</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Deck.qml" line="370"/>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1574"/>
+        <source>Spinny</source>
+        <translation>旋转唱盘</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="393"/>
+        <source>Split stereo signal</source>
+        <translation>拆分立体声信号</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="407"/>
+        <source>Split stereo signal is used by the RGB renderer.</source>
+        <translation>RGB 渲染器使用拆分后的立体声信号。</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="250"/>
+        <source>Stacked</source>
+        <translation>堆叠</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="59"/>
+        <source>Star Rating</source>
+        <translation>星级</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="307"/>
+        <source>Start in full-screen mode</source>
+        <translation>启动时全屏</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="587"/>
+        <source>Stats</source>
+        <translation>统计</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/StatsPerformance.qml" line="5"/>
+        <source>Stats &amp; Performance</source>
+        <translation>统计与性能</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="489"/>
+        <source>Stem channel opacity</source>
+        <translation>分轨通道不透明度</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="523"/>
+        <source>Stem display mode</source>
+        <translation>分轨显示模式</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="499"/>
+        <source>Stem outline opacity</source>
+        <translation>分轨轮廓不透明度</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="190"/>
+        <source>Stereo channels</source>
+        <translation>立体声通道</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="60"/>
+        <source>Strength</source>
+        <translation>强度</translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1699"/>
+        <source>Super Knobs</source>
+        <translation>超级旋钮</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="61"/>
+        <source>Superknob</source>
+        <translation>超级旋钮</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="62"/>
+        <source>Symmetric Overviews</source>
+        <translation>对称的概览波形</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="63"/>
+        <source>Symmetric Time/Duration</source>
+        <translation>对称的时间／时长</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Sampler.qml" line="172"/>
+        <source>Sync</source>
+        <translation>同步</translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1517"/>
+        <source>Sync Button</source>
+        <translation>同步按钮</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="291"/>
+        <source>Sync deck zoom</source>
+        <translation>同步碟盘缩放</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1236"/>
+        <source>Sync mode</source>
+        <translation>同步模式</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="64"/>
+        <source>TAP</source>
+        <translation>打拍</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/MicrophoneUnit.qml" line="87"/>
+        <source>Talk</source>
+        <translation>通话</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Deck.qml" line="313"/>
+        <source>Tempo</source>
+        <translation>速度</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1411"/>
+        <source>Temporary</source>
+        <translation>临时</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="185"/>
+        <source>Theme &amp; Color</source>
+        <translation>主题与颜色</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="935"/>
+        <source>Time format</source>
+        <translation>时间格式</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="347"/>
+        <source>Toggle it with a single Alt key press</source>
+        <translation>按一下 Alt 键即可切换显示</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="269"/>
+        <source>Tool tips</source>
+        <translation>工具提示</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Deck.qml" line="407"/>
+        <source>Toolbar</source>
+        <translation>工具栏</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="469"/>
+        <source>Top</source>
+        <translation>顶部</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="65"/>
+        <source>Track Comment</source>
+        <translation>音轨备注</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="66"/>
+        <source>Track has no STEMs</source>
+        <translation>此音轨没有分轨</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1077"/>
+        <source>Track load point</source>
+        <translation>音轨加载位置</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="658"/>
+        <source>Track palette</source>
+        <translation>音轨调色板</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1022"/>
+        <source>Track time display</source>
+        <translation>音轨时间显示</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/ControllerCard.qml" line="235"/>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="175"/>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="244"/>
+        <source>Type</source>
+        <translation>类型</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="223"/>
+        <source>Unnamed</source>
+        <translation>未命名</translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Deck/VinylControlsPlaceholder.qml" line="60"/>
+        <source>VINYL</source>
+        <translation>黑胶</translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1532"/>
+        <source>VU meters</source>
+        <translation>电平表</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/ControllerCard.qml" line="196"/>
+        <source>Vendor</source>
+        <translation>厂商</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="67"/>
+        <source>Vinyl</source>
+        <translation>黑胶</translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1527"/>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1569"/>
+        <source>Vinyl Control</source>
+        <translation>黑胶控制</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="68"/>
+        <source>Vinyl Control Options</source>
+        <translation>黑胶控制选项</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="349"/>
+        <source>Visual gain (all)</source>
+        <translation>显示增益（全频）</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="382"/>
+        <source>Visual gain (high)</source>
+        <translation>显示增益（高频）</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="360"/>
+        <source>Visual gain (low)</source>
+        <translation>显示增益（低频）</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="371"/>
+        <source>Visual gain (mid)</source>
+        <translation>显示增益（中频）</translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="759"/>
+        <source>WAVEFORMS</source>
+        <translation>波形</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Deck.qml" line="274"/>
+        <source>Waveform overview</source>
+        <translation>概览波形</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="14"/>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1628"/>
+        <source>Waveforms</source>
+        <translation>波形</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/ControllerCard.qml" line="545"/>
+        <source>Wiki Link</source>
+        <translation>Wiki 链接</translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1370"/>
+        <source>decks</source>
+        <translation>碟盘</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Deck/Loop.qml" line="119"/>
+        <source>exit</source>
+        <translation>退出</translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1406"/>
+        <source>hide mixer to select</source>
+        <translation>隐藏混音器后即可选择</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/MicrophoneUnit.qml" line="129"/>
+        <source>mic %1</source>
+        <translation>麦克风 %1</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="69"/>
+        <source>mini</source>
+        <translation>迷你</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1154"/>
+        <source>or tempo &amp; pitch</source>
+        <translation>或速度与音高</translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1812"/>
+        <source>sample decks</source>
+        <translation>采样碟盘</translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Toolbar/Toolbar.qml" line="1692"/>
+        <source>units</source>
+        <translation>单元</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="579"/>
+        <source>unknown</source>
+        <translation>未知</translation>
+    </message>
+</context>
+<context>
     <name>SoftwareWaveformWidget</name>
     <message>
         <location filename="../../src/waveform/widgets/softwarewaveformwidget.h" line="17"/>
         <source>Filtered</source>
         <translation>筛选</translation>
+    </message>
+</context>
+<context>
+    <name>SoundHardware</name>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="20"/>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="396"/>
+        <source>%1 Hz</source>
+        <translation>%1 赫兹</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="439"/>
+        <source>%1 ms</source>
+        <translation>%1 毫秒</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="325"/>
+        <source>Better</source>
+        <translation>更高音质</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="321"/>
+        <source>Faster</source>
+        <translation>更快</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="329"/>
+        <source>Near-hi-fi quality</source>
+        <translation>接近高保真音质</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="324"/>
+        <source>Rubberband</source>
+        <translation>Rubber Band</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="328"/>
+        <source>Rubberband R3</source>
+        <translation>Rubber Band R3</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="320"/>
+        <source>Soundtouch</source>
+        <translation>SoundTouch</translation>
     </message>
 </context>
 <context>
@@ -13659,6 +15738,54 @@ may introduce a &apos;pumping&apos; effect and/or distortion.</source>
         <location filename="../../src/soundio/soundmanager.cpp" line="509"/>
         <source>Error opening &quot;%1&quot;</source>
         <translation>无法打开 &quot;%1&quot;</translation>
+    </message>
+</context>
+<context>
+    <name>SourceTree</name>
+    <message>
+        <location filename="../../res/qml/Library/SourceTree.qml" line="111"/>
+        <source>Album</source>
+        <translation>专辑</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Library/SourceTree.qml" line="163"/>
+        <source>All...</source>
+        <translation>全部…</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Library/SourceTree.qml" line="102"/>
+        <source>Artist</source>
+        <translation>艺人</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Library/SourceTree.qml" line="153"/>
+        <source>Bitrate</source>
+        <translation>比特率</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Library/SourceTree.qml" line="127"/>
+        <source>Bpm</source>
+        <translation>BPM</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Library/SourceTree.qml" line="144"/>
+        <source>File Type</source>
+        <translation>文件类型</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Library/SourceTree.qml" line="135"/>
+        <source>Key</source>
+        <translation>调性</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Library/SourceTree.qml" line="94"/>
+        <source>Title</source>
+        <translation>标题</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Library/SourceTree.qml" line="119"/>
+        <source>Year</source>
+        <translation>年份</translation>
     </message>
 </context>
 <context>
@@ -13715,6 +15842,14 @@ may introduce a &apos;pumping&apos; effect and/or distortion.</source>
     </message>
 </context>
 <context>
+    <name>StemControls</name>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Waveforms/StemControls.qml" line="71"/>
+        <source>Track has no STEMs</source>
+        <translation>此音轨没有分轨</translation>
+    </message>
+</context>
+<context>
     <name>TagFetcher</name>
     <message>
         <location filename="../../src/musicbrainz/tagfetcher.cpp" line="39"/>
@@ -13745,6 +15880,19 @@ may introduce a &apos;pumping&apos; effect and/or distortion.</source>
         <location filename="../../src/musicbrainz/tagfetcher.cpp" line="174"/>
         <source>Retrieving metadata from MusicBrainz</source>
         <translation>从 MusicBrainz 检索元数据</translation>
+    </message>
+</context>
+<context>
+    <name>TitleTimeRowsCompact</name>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Deck/TitleTimeRowsCompact.qml" line="81"/>
+        <source>Unknown Artist</source>
+        <translation>未知艺人</translation>
+    </message>
+    <message>
+        <location filename="../../res/skins/LateNightQML/Deck/TitleTimeRowsCompact.qml" line="48"/>
+        <source>Unknown Title</source>
+        <translation>未知标题</translation>
     </message>
 </context>
 <context>
@@ -13853,7 +16001,7 @@ may introduce a &apos;pumping&apos; effect and/or distortion.</source>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="80"/>
         <source>Right click to show cover art of loaded track.</source>
-        <translation>右键单击可显示已加载轨道的封面图。</translation>
+        <translation>右键单击可显示已加载音轨的封面图。</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="89"/>
@@ -13938,7 +16086,7 @@ may introduce a &apos;pumping&apos; effect and/or distortion.</source>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="202"/>
         <source>Crossfader</source>
-        <translation>平滑转换器</translation>
+        <translation>交叉推子</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="208"/>
@@ -13973,7 +16121,7 @@ may introduce a &apos;pumping&apos; effect and/or distortion.</source>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="229"/>
         <source>Headphone Split Cue</source>
-        <translation>耳机分离选听</translation>
+        <translation>耳机分离预听</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="232"/>
@@ -13993,7 +16141,7 @@ may introduce a &apos;pumping&apos; effect and/or distortion.</source>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="244"/>
         <source>Sampler</source>
-        <translation>采样</translation>
+        <translation>采样器</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="245"/>
@@ -14013,12 +16161,12 @@ may introduce a &apos;pumping&apos; effect and/or distortion.</source>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="253"/>
         <source>Preview Deck</source>
-        <translation>预览碟机</translation>
+        <translation>预听碟盘</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="254"/>
         <source>Show/hide the Preview deck.</source>
-        <translation>显示/隐藏预览碟机。</translation>
+        <translation>显示/隐藏预览碟盘。</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="257"/>
@@ -14035,22 +16183,22 @@ may introduce a &apos;pumping&apos; effect and/or distortion.</source>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="265"/>
         <source>Toggle 4 Decks</source>
-        <translation>切换 4 碟机</translation>
+        <translation>切换 4 碟盘</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="266"/>
         <source>Switches between showing 2 decks and 4 decks.</source>
-        <translation>在 2 碟机视图和 4 碟机视图之间切换。</translation>
+        <translation>在 2 碟盘视图和 4 碟盘视图之间切换。</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="278"/>
         <source>Show Library</source>
-        <translation>显示音乐库</translation>
+        <translation>显示曲库</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="279"/>
         <source>Show or hide the track library.</source>
-        <translation>显示或隐藏音乐库。</translation>
+        <translation>显示或隐藏曲库。</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="282"/>
@@ -14296,7 +16444,7 @@ may introduce a &apos;pumping&apos; effect and/or distortion.</source>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="532"/>
         <source>Toggling keylock during playback may result in a momentary audio glitch.</source>
-        <translation>在回放时切换音高锁定可能会导致音频出现瞬间的噪音（glitch）。</translation>
+        <translation>在回放时切换音调锁定可能会导致音频出现瞬间的噪音（glitch）。</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="539"/>
@@ -14356,7 +16504,7 @@ may introduce a &apos;pumping&apos; effect and/or distortion.</source>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="619"/>
         <source>Plays track from the cue point.</source>
-        <translation>从提示点播放轨道。</translation>
+        <translation>从切入点播放音轨。</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="627"/>
@@ -14376,7 +16524,7 @@ may introduce a &apos;pumping&apos; effect and/or distortion.</source>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="664"/>
         <source>Tap to sync the tempo to other playing tracks or the sync leader.</source>
-        <translation>点击可将速度同步到其他正在播放的轨道或同步引导。</translation>
+        <translation>点击可将速度同步到其他正在播放的音轨或同步引导。</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="677"/>
@@ -14391,12 +16539,12 @@ may introduce a &apos;pumping&apos; effect and/or distortion.</source>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="679"/>
         <source>This is relevant when a dynamic tempo track is loaded to a sync leader deck.In that case, other synced devices will adopt the changing tempo.</source>
-        <translation>当动态速度轨道加载到同步引导界面时，这一点很重要。在这种情况下，其他同步装置将采用不断变化的速度。</translation>
+        <translation>当动态速度音轨加载到同步引导界面时，这一点很重要。在这种情况下，其他同步装置将采用不断变化的速度。</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="684"/>
         <source>Changes the track playback speed (affects both the tempo and the pitch). If keylock is enabled, only the tempo is affected.</source>
-        <translation>改变音轨回放速度（影响速度和音高）。若启用了音高锁，则仅影响速度。</translation>
+        <translation>改变音轨回放速度（影响速度和音高）。若启用了音调锁，则仅影响速度。</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="714"/>
@@ -14421,12 +16569,12 @@ may introduce a &apos;pumping&apos; effect and/or distortion.</source>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="975"/>
         <source>Track Comment</source>
-        <translation>轨道评级</translation>
+        <translation>音轨评级</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="976"/>
         <source>Displays the comment tag of the loaded track.</source>
-        <translation>显示加载的轨道的注释标签。</translation>
+        <translation>显示加载的音轨的注释标签。</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="1011"/>
@@ -14471,7 +16619,7 @@ may introduce a &apos;pumping&apos; effect and/or distortion.</source>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="86"/>
         <source>Show a big version of the Spinny or track cover art if enabled.</source>
-        <translation>如果启用，则显示 Spinny 或轨道封面艺术的大版本。</translation>
+        <translation>如果启用，则显示 Spinny 或音轨封面艺术的大版本。</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="110"/>
@@ -14553,7 +16701,7 @@ may introduce a &apos;pumping&apos; effect and/or distortion.</source>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="262"/>
         <source>Show/hide Cover Art of the selected track in the library.</source>
-        <translation>在库中显示/隐藏所选轨道的封面。</translation>
+        <translation>在库中显示/隐藏所选音轨的封面。</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="269"/>
@@ -14568,7 +16716,7 @@ may introduce a &apos;pumping&apos; effect and/or distortion.</source>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="275"/>
         <source>Show/hide the stem mixing controls section</source>
-        <translation>显示/隐藏 Stem 混音控制区域</translation>
+        <translation>显示/隐藏 分轨 混音控制区域</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="287"/>
@@ -14619,7 +16767,7 @@ may introduce a &apos;pumping&apos; effect and/or distortion.</source>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="338"/>
         <source>Raises the track playback speed (tempo).</source>
-        <translation>提高轨道播放速度（速度）。</translation>
+        <translation>提高音轨播放速度（速度）。</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="341"/>
@@ -14634,7 +16782,7 @@ may introduce a &apos;pumping&apos; effect and/or distortion.</source>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="347"/>
         <source>Lowers the track playback speed (tempo).</source>
-        <translation>降低轨道播放速度（速度）。</translation>
+        <translation>降低音轨播放速度（速度）。</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="350"/>
@@ -14753,7 +16901,7 @@ tracks with constant tempo.</source>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="515"/>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="521"/>
         <source>Shift cues imported from Serato or Rekordbox if they are slightly off time.</source>
-        <translation>如果从 Serato 或 Rekordbox 导入的提示点时间稍有偏差则调整它们。</translation>
+        <translation>如果从 Serato 或 Rekordbox 导入的切入点时间稍有偏差则调整它们。</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="516"/>
@@ -14860,7 +17008,7 @@ tracks with constant tempo.</source>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="825"/>
         <source>Sets the track Loop-In Marker to the current play position.</source>
-        <translation>将当前播放位置设为碟机循环起始位置。</translation>
+        <translation>将当前播放位置设为碟盘循环起始位置。</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="828"/>
@@ -14875,7 +17023,7 @@ tracks with constant tempo.</source>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="834"/>
         <source>Sets the track Loop-Out Marker to the current play position.</source>
-        <translation>将当前播放位置设为碟机循环起始位置。</translation>
+        <translation>将当前播放位置设为碟盘循环起始位置。</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="837"/>
@@ -14890,7 +17038,7 @@ tracks with constant tempo.</source>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="849"/>
         <source>If the track has no beats the unit is seconds.</source>
-        <translation>如果轨道没有节拍，则单位为秒。</translation>
+        <translation>如果音轨没有节拍，则单位为秒。</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="852"/>
@@ -15060,7 +17208,7 @@ tracks with constant tempo.</source>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="1025"/>
         <source>Ensure all waveforms to have the same height across all channels. By default, when displaying the stem controls, waveform for channel that have no stem may render with a shorter height in order to honor the waveform container size you have requested..</source>
-        <translation>确保所有声道的波形具有相同高度。默认在显示 Stem 控制时，没有 Stem 的声道波形可能会以较短高度显示来适配您设置的波形容器大小。</translation>
+        <translation>确保所有声道的波形具有相同高度。默认在显示 分轨 控制时，没有 分轨 的声道波形可能会以较短高度显示来适配您设置的波形容器大小。</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="1032"/>
@@ -15141,7 +17289,7 @@ tracks with constant tempo.</source>
         <source>Dry/Wet mode (crossed lines): Mix knob crossfades between dry and wet
 Use this to change the sound of the track with EQ and filter effects.</source>
         <translation>干/湿模式（交叉线）：混合旋钮在干湿之间交叉淡化
-使用此选项可通过 EQ 和滤波器效果更改轨道的声音。</translation>
+使用此选项可通过 EQ 和滤波器效果更改音轨的声音。</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="1083"/>
@@ -15173,42 +17321,42 @@ Use this to change only the effected (wet) signal with EQ and filter effects.</s
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="1221"/>
         <source>Stem Label</source>
-        <translation>Stem 标签</translation>
+        <translation>分轨 标签</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="1222"/>
         <source>Name of the stem stored in the stem file</source>
-        <translation>存储在 Stem 文件中的 Stem 名称</translation>
+        <translation>存储在 分轨 文件中的 分轨 名称</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="1223"/>
         <source>Text is displayed in the stem color stored in the stem file</source>
-        <translation>以 Stem 文件中存储的 Stem 颜色来显示文本</translation>
+        <translation>以 分轨 文件中存储的 分轨 颜色来显示文本</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="1224"/>
         <source>this stem color is also used for the waveform of this stem</source>
-        <translation>此 Stem 颜色也用于波形显示</translation>
+        <translation>此 分轨 颜色也用于波形显示</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="1227"/>
         <source>Stem Mute</source>
-        <translation>Stem 静音</translation>
+        <translation>分轨 静音</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="1228"/>
         <source>Toggle the stem mute/unmuted</source>
-        <translation>切换 Stem 静音/取消静音</translation>
+        <translation>切换 分轨 静音/取消静音</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="1231"/>
         <source>Stem Volume Knob</source>
-        <translation>Stem 音量旋钮</translation>
+        <translation>分轨 音量旋钮</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="1232"/>
         <source>Adjusts the volume of the stem</source>
-        <translation>调整 Stem 音量</translation>
+        <translation>调整 分轨 音量</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="1248"/>
@@ -15539,18 +17687,18 @@ Use this to change only the effected (wet) signal with EQ and filter effects.</s
         <location filename="../../src/skin/legacy/tooltips.cpp" line="480"/>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="485"/>
         <source>Adjust Beatgrid</source>
-        <translation>调整节拍</translation>
+        <translation>调整节拍网格</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="481"/>
         <source>Adjust beatgrid so the closest beat is aligned with the current play position.</source>
-        <translation>调整节拍样式，使得当前播放位置与周围最近的节拍对齐。</translation>
+        <translation>调整节拍网格，使得当前播放位置与周围最近的节拍对齐。</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="482"/>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="486"/>
         <source>Adjust beatgrid to match another playing deck.</source>
-        <translation>调整节拍样式以匹配另一个正在播放的碟机。</translation>
+        <translation>调整节拍网格以匹配另一个正在播放的碟盘。</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="554"/>
@@ -15687,12 +17835,12 @@ Use this to change only the effected (wet) signal with EQ and filter effects.</s
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="49"/>
         <source>Shows information about the track currently loaded in this deck.</source>
-        <translation>显示有关此转盘中当前加载的轨道的信息。</translation>
+        <translation>显示有关此转盘中当前加载的音轨的信息。</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="50"/>
         <source>Left click to jump around in the track.</source>
-        <translation>单击鼠标左键可在轨道中跳转。</translation>
+        <translation>单击鼠标左键可在音轨中跳转。</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="53"/>
@@ -15777,27 +17925,27 @@ Use this to change only the effected (wet) signal with EQ and filter effects.</s
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="164"/>
         <source>Preview Deck Volume Meter</source>
-        <translation>预览碟机音量表</translation>
+        <translation>预览碟盘音量表</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="165"/>
         <source>Shows the current Preview Deck volume.</source>
-        <translation>显示当前预览碟机的音量。</translation>
+        <translation>显示当前预览碟盘的音量。</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="168"/>
         <source>Preview Deck Peak Indicator</source>
-        <translation>预览碟机波峰指示器</translation>
+        <translation>预览碟盘波峰指示器</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="169"/>
         <source>Indicates when the signal on the Preview Deck is clipping,</source>
-        <translation>指示当前预览碟机中的信号是否被削减，</translation>
+        <translation>指示当前预览碟盘中的信号是否被削减，</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="286"/>
         <source>Maximize Library</source>
-        <translation>最大化音乐库 </translation>
+        <translation>最大化曲库 </translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="325"/>
@@ -15858,7 +18006,7 @@ Use this to change only the effected (wet) signal with EQ and filter effects.</s
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="610"/>
         <source>Cue</source>
-        <translation>切入(Cue)</translation>
+        <translation>切入点（CUE）</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="626"/>
@@ -15878,27 +18026,27 @@ Use this to change only the effected (wet) signal with EQ and filter effects.</s
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="657"/>
         <source>Syncs to the first deck (in numerical order) that is playing a track and has a BPM.</source>
-        <translation>与第一个（按数字顺序）正在播放音轨（且音轨有 BPM 信息）的碟机同步。</translation>
+        <translation>与第一个（按数字顺序）正在播放音轨（且音轨有 BPM 信息）的碟盘同步。</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="658"/>
         <source>If no deck is playing, syncs to the first deck that has a BPM.</source>
-        <translation>若没有正在播放的碟机，与第一个有 BPM 信息的碟机同步。</translation>
+        <translation>若没有正在播放的碟盘，与第一个有 BPM 信息的碟盘同步。</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="659"/>
         <source>Decks can&apos;t sync to samplers and samplers can only sync to decks.</source>
-        <translation>无法将碟机与采样器同步，采样器仅能与碟机同步。</translation>
+        <translation>无法将碟盘与采样器同步，采样器仅能与碟盘同步。</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="665"/>
         <source>Hold for at least a second to enable sync lock for this deck.</source>
-        <translation>按住一秒钟，可以启用此碟机的同步锁定。</translation>
+        <translation>按住一秒钟，可以启用此碟盘的同步锁定。</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="666"/>
         <source>Decks with sync locked will all play at the same tempo, and decks that also have quantize enabled will always have their beats lined up.</source>
-        <translation>启用了同步锁定的碟机将会以相同的速度播放；其中启用了量化模式的碟机还会自动同步节拍。</translation>
+        <translation>启用了同步锁定的碟盘将会以相同的速度播放；其中启用了量化模式的碟盘还会自动同步节拍。</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="674"/>
@@ -15985,7 +18133,7 @@ Use this to change only the effected (wet) signal with EQ and filter effects.</s
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="784"/>
         <source>When enabled, the deck directly plays the audio arriving on the vinyl input.</source>
-        <translation>若启用，碟机将会直接播放来自唱盘的输入信号。</translation>
+        <translation>若启用，碟盘将会直接播放来自唱盘的输入信号。</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="870"/>
@@ -16056,7 +18204,7 @@ Use this to change only the effected (wet) signal with EQ and filter effects.</s
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="1001"/>
         <source>Do not enable keylock, effects or additional decks in this situation.</source>
-        <translation>在这个情况不要启用音调锁，效果器或者额外的碟机。</translation>
+        <translation>在这个情况不要启用音调锁，效果器或者额外的碟盘。</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="1004"/>
@@ -16071,12 +18219,12 @@ Use this to change only the effected (wet) signal with EQ and filter effects.</s
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="30"/>
         <source>Drop tracks from library, external file manager, or other decks/samplers here.</source>
-        <translation>从音乐库、文件浏览器、其他碟机/采样器拖动音轨到这里。</translation>
+        <translation>从曲库、文件浏览器、其他碟盘/采样器拖动音轨到这里。</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="205"/>
         <source>Change the crossfader curve in Preferences -&gt; Crossfader</source>
-        <translation>可以在 首选项 -&gt; 平滑转换器 中改变平滑转换曲线</translation>
+        <translation>可以在 首选项 -&gt; 交叉推子 中改变交叉推子曲线</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="235"/>
@@ -16131,7 +18279,7 @@ Use this to change only the effected (wet) signal with EQ and filter effects.</s
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="672"/>
         <source>Sets the pitch to a key that allows a harmonic transition from the other track. Requires a detected key on both involved decks.</source>
-        <translation>选择音调的音高，以便从其他音轨进行和声转换。需要双方碟机均已检测到音调信息。</translation>
+        <translation>选择音调的音高，以便从其他音轨进行和声转换。需要双方碟盘均已检测到音调信息。</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="688"/>
@@ -16248,7 +18396,7 @@ Use this to change only the effected (wet) signal with EQ and filter effects.</s
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="843"/>
         <source>Deck immediately loops if past the new endpoint.</source>
-        <translation>在到达新的结束位置后，碟机将会立即循环。</translation>
+        <translation>在到达新的结束位置后，碟盘将会立即循环。</translation>
     </message>
     <message>
         <location filename="../../src/skin/legacy/tooltips.cpp" line="846"/>
@@ -16355,6 +18503,80 @@ Use this to change only the effected (wet) signal with EQ and filter effects.</s
         <source>Displays the artist and title of the loaded track.</source>
         <translation>显示音轨的艺术家和标题。</translation>
     </message>
+    <message>
+        <location filename="../../src/skin/legacy/tooltips.cpp" line="1014"/>
+        <source>Flashing frame:</source>
+        <translation>闪烁边框：</translation>
+    </message>
+</context>
+<context>
+    <name>Track</name>
+    <message>
+        <location filename="../../res/qml/Library/Track.qml" line="90"/>
+        <source>Add to playlists</source>
+        <translation>添加到播放列表</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Library/Track.qml" line="120"/>
+        <location filename="../../res/qml/Library/Track.qml" line="123"/>
+        <source>Analyze</source>
+        <translation>分析</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Library/Track.qml" line="105"/>
+        <source>Crates</source>
+        <translation>分类列表</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Library/Track.qml" line="111"/>
+        <source>Create New Crate</source>
+        <translation>新建分类列表</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Library/Track.qml" line="96"/>
+        <source>Create New Playlist</source>
+        <translation>新建播放列表</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Library/Track.qml" line="52"/>
+        <source>Deck</source>
+        <translation>碟盘</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Library/Track.qml" line="58"/>
+        <source>Deck %1</source>
+        <translation>碟盘 %1</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Library/Track.qml" line="40"/>
+        <source>File</source>
+        <translation>文件</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Library/Track.qml" line="46"/>
+        <source>Load to</source>
+        <translation>加载到</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Library/Track.qml" line="131"/>
+        <source>Reanalyze</source>
+        <translation>重新分析</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Library/Track.qml" line="135"/>
+        <source>Reanalyze (constant BPM)</source>
+        <translation>重新分析（固定 BPM）</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Library/Track.qml" line="139"/>
+        <source>Reanalyze (variable BPM)</source>
+        <translation>重新分析（可变 BPM）</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Library/Track.qml" line="69"/>
+        <source>Sampler</source>
+        <translation>采样器</translation>
+    </message>
 </context>
 <context>
     <name>TrackCollection</name>
@@ -16394,7 +18616,7 @@ Use this to change only the effected (wet) signal with EQ and filter effects.</s
     <message>
         <location filename="../../src/library/export/trackexportdlg.cpp" line="78"/>
         <source>&amp;Replace</source>
-        <translation type="unfinished"/>
+        <translation>替换(&amp;R)</translation>
     </message>
     <message>
         <location filename="../../src/library/export/trackexportdlg.cpp" line="81"/>
@@ -16465,12 +18687,12 @@ Use this to change only the effected (wet) signal with EQ and filter effects.</s
     <message>
         <location filename="../../src/library/traktor/traktorfeature.cpp" line="722"/>
         <source>Error Loading Traktor Library</source>
-        <translation>加载Traktor音乐库时发生错误</translation>
+        <translation>加载Traktor曲库时发生错误</translation>
     </message>
     <message>
         <location filename="../../src/library/traktor/traktorfeature.cpp" line="723"/>
         <source>There was an error loading your Traktor library. Some of your Traktor tracks or playlists may not have loaded.</source>
-        <translation>在加载您的Traktor音乐库时发生了错误。部分歌曲或播放列表可能没有加载成功。</translation>
+        <translation>在加载您的Traktor曲库时发生了错误。部分歌曲或播放列表可能没有加载成功。</translation>
     </message>
 </context>
 <context>
@@ -16535,6 +18757,29 @@ Use this to change only the effected (wet) signal with EQ and filter effects.</s
         <location filename="../../src/widget/wcolorpicker.cpp" line="197"/>
         <source>Custom color</source>
         <translation>自定义颜色</translation>
+    </message>
+</context>
+<context>
+    <name>WCoverArtLabel</name>
+    <message>
+        <location filename="../../src/widget/wcoverartlabel.cpp" line="62"/>
+        <source>Displays options for editing cover artwork.</source>
+        <translation>显示封面编辑选项。</translation>
+    </message>
+    <message>
+        <location filename="../../src/widget/wcoverartlabel.cpp" line="56"/>
+        <source>Left-click</source>
+        <translation>左键单击</translation>
+    </message>
+    <message>
+        <location filename="../../src/widget/wcoverartlabel.cpp" line="57"/>
+        <source>Opens separate artwork viewer.</source>
+        <translation>在独立窗口中查看封面。</translation>
+    </message>
+    <message>
+        <location filename="../../src/widget/wcoverartlabel.cpp" line="61"/>
+        <source>Right-click</source>
+        <translation>右键单击</translation>
     </message>
 </context>
 <context>
@@ -16792,12 +19037,12 @@ If this is already a jump cue, swap the jump position and the cue/target positio
     <message>
         <location filename="../../src/widget/wmainmenubar.cpp" line="108"/>
         <source>Load Track to Deck &amp;%1</source>
-        <translation>载入音轨到碟机 &amp;%1</translation>
+        <translation>载入音轨到碟盘 &amp;%1</translation>
     </message>
     <message>
         <location filename="../../src/widget/wmainmenubar.cpp" line="109"/>
         <source>Loads a track in deck %1</source>
-        <translation>载入音轨至碟机 %1</translation>
+        <translation>载入音轨至碟盘 %1</translation>
     </message>
     <message>
         <location filename="../../src/widget/wmainmenubar.cpp" line="110"/>
@@ -16817,17 +19062,17 @@ If this is already a jump cue, swap the jump position and the cue/target positio
     <message>
         <location filename="../../src/widget/wmainmenubar.cpp" line="150"/>
         <source>&amp;Library</source>
-        <translation>音乐库(&amp;L)</translation>
+        <translation>曲库(&amp;L)</translation>
     </message>
     <message>
         <location filename="../../src/widget/wmainmenubar.cpp" line="155"/>
         <source>&amp;Rescan Library</source>
-        <translation>重新扫描音乐库(&amp;R)</translation>
+        <translation>重新扫描曲库(&amp;R)</translation>
     </message>
     <message>
         <location filename="../../src/widget/wmainmenubar.cpp" line="156"/>
         <source>Rescans library folders for changes to tracks.</source>
-        <translation>当音轨发生变化时，重新扫描媒体库文件夹。</translation>
+        <translation>当音轨发生变化时，重新扫描曲库文件夹。</translation>
     </message>
     <message>
         <location filename="../../src/widget/wmainmenubar.cpp" line="184"/>
@@ -16923,12 +19168,12 @@ If this is already a jump cue, swap the jump position and the cue/target positio
     <message>
         <location filename="../../src/widget/wmainmenubar.cpp" line="325"/>
         <source>Show Preview Deck</source>
-        <translation>显示预览用碟机</translation>
+        <translation>显示预览用碟盘</translation>
     </message>
     <message>
         <location filename="../../src/widget/wmainmenubar.cpp" line="326"/>
         <source>Show the preview deck in the Mixxx interface.</source>
-        <translation>在 Mixxx 内显示显示预览用碟机。</translation>
+        <translation>在 Mixxx 内显示显示预览用碟盘。</translation>
     </message>
     <message>
         <location filename="../../src/widget/wmainmenubar.cpp" line="341"/>
@@ -16943,22 +19188,22 @@ If this is already a jump cue, swap the jump position and the cue/target positio
     <message>
         <location filename="../../src/widget/wmainmenubar.cpp" line="372"/>
         <source>Maximize Library</source>
-        <translation>最大化音乐库 </translation>
+        <translation>最大化曲库 </translation>
     </message>
     <message>
         <location filename="../../src/widget/wmainmenubar.cpp" line="373"/>
         <source>Maximize the track library to take up all the available screen space.</source>
-        <translation>最大化音乐库以占用所有可用的屏幕空间。</translation>
+        <translation>最大化曲库以占用所有可用的屏幕空间。</translation>
     </message>
     <message>
         <location filename="../../src/widget/wmainmenubar.cpp" line="389"/>
         <source>Show Auto DJ</source>
-        <translation>显示自动 DJ</translation>
+        <translation>显示自动混音</translation>
     </message>
     <message>
         <location filename="../../src/widget/wmainmenubar.cpp" line="390"/>
         <source>Switch to the Auto DJ view.</source>
-        <translation>切换到自动 DJ 视图。</translation>
+        <translation>切换到自动混音 视图。</translation>
     </message>
     <message>
         <location filename="../../src/widget/wmainmenubar.cpp" line="404"/>
@@ -17334,7 +19579,7 @@ If this is already a jump cue, swap the jump position and the cue/target positio
     <message>
         <location filename="../../src/widget/wsearchrelatedtracksmenu.cpp" line="177"/>
         <source>%1 - %2</source>
-        <translation type="unfinished"/>
+        <translation>%1 — %2</translation>
     </message>
     <message>
         <location filename="../../src/widget/wsearchrelatedtracksmenu.cpp" line="207"/>
@@ -17402,7 +19647,7 @@ If this is already a jump cue, swap the jump position and the cue/target positio
     <message>
         <location filename="../../src/widget/wtrackmenu.cpp" line="180"/>
         <source>Sampler</source>
-        <translation>采样</translation>
+        <translation>采样器</translation>
     </message>
     <message>
         <location filename="../../src/widget/wtrackmenu.cpp" line="185"/>
@@ -17454,22 +19699,22 @@ If this is already a jump cue, swap the jump position and the cue/target positio
     <message>
         <location filename="../../src/widget/wtrackmenu.cpp" line="315"/>
         <source>Add to Auto DJ Queue (bottom)</source>
-        <translation>添加至自动 DJ 队列（底部）</translation>
+        <translation>添加至自动混音 队列（底部）</translation>
     </message>
     <message>
         <location filename="../../src/widget/wtrackmenu.cpp" line="318"/>
         <source>Add to Auto DJ Queue (top)</source>
-        <translation>添加至自动 DJ 队列（顶部）</translation>
+        <translation>添加至自动混音 队列（顶部）</translation>
     </message>
     <message>
         <location filename="../../src/widget/wtrackmenu.cpp" line="321"/>
         <source>Add to Auto DJ Queue (replace)</source>
-        <translation>添加至自动 DJ 队列（替换）</translation>
+        <translation>添加至自动混音 队列（替换）</translation>
     </message>
     <message>
         <location filename="../../src/widget/wtrackmenu.cpp" line="1101"/>
         <source>Preview Deck</source>
-        <translation>预览碟机</translation>
+        <translation>预听碟盘</translation>
     </message>
     <message>
         <location filename="../../src/widget/wtrackmenu.cpp" line="328"/>
@@ -17489,22 +19734,22 @@ If this is already a jump cue, swap the jump position and the cue/target positio
     <message>
         <location filename="../../src/widget/wtrackmenu.cpp" line="342"/>
         <source>Hide from Library</source>
-        <translation>在媒体库中隐藏</translation>
+        <translation>在曲库中隐藏</translation>
     </message>
     <message>
         <location filename="../../src/widget/wtrackmenu.cpp" line="351"/>
         <source>Unhide from Library</source>
-        <translation>在媒体库中显示</translation>
+        <translation>在曲库中显示</translation>
     </message>
     <message>
         <location filename="../../src/widget/wtrackmenu.cpp" line="354"/>
         <source>Purge from Library</source>
-        <translation>从媒体库中清除</translation>
+        <translation>从曲库中清除</translation>
     </message>
     <message>
         <location filename="../../src/widget/wtrackmenu.cpp" line="360"/>
         <source>Move Track File(s) to Trash</source>
-        <translation>将轨道文件移至废纸篓</translation>
+        <translation>将音轨文件移至废纸篓</translation>
     </message>
     <message>
         <location filename="../../src/widget/wtrackmenu.cpp" line="363"/>
@@ -17605,12 +19850,12 @@ If this is already a jump cue, swap the jump position and the cue/target positio
     <message>
         <location filename="../../src/widget/wtrackmenu.cpp" line="489"/>
         <source>Sort hotcues by position (remove offsets)</source>
-        <translation>按位置排序 Hotcue（移除偏移）</translation>
+        <translation>按位置排序热切点（移除偏移量）</translation>
     </message>
     <message>
         <location filename="../../src/widget/wtrackmenu.cpp" line="497"/>
         <source>Sort hotcues by position</source>
-        <translation>按位置排序 Hotcue</translation>
+        <translation>按位置排序热切点</translation>
     </message>
     <message>
         <location filename="../../src/widget/wtrackmenu.cpp" line="507"/>
@@ -17899,7 +20144,7 @@ If this is already a jump cue, swap the jump position and the cue/target positio
     <message>
         <location filename="../../src/widget/wtrackmenu.cpp" line="2588"/>
         <source>Move Track File(s) to Trash?</source>
-        <translation>要把轨道文件移到垃圾桶吗？</translation>
+        <translation>要把音轨文件移到垃圾桶吗？</translation>
     </message>
     <message>
         <location filename="../../src/widget/wtrackmenu.cpp" line="2646"/>
@@ -17914,12 +20159,12 @@ If this is already a jump cue, swap the jump position and the cue/target positio
     <message>
         <location filename="../../src/widget/wtrackmenu.cpp" line="2655"/>
         <source>%1 track files were moved to trash and purged from the Mixxx database.</source>
-        <translation>%1 轨道文件被移至废纸篓并从 Mixxx 数据库中清除。</translation>
+        <translation>%1 音轨文件被移至废纸篓并从 Mixxx 数据库中清除。</translation>
     </message>
     <message>
         <location filename="../../src/widget/wtrackmenu.cpp" line="2652"/>
         <source>%1 track files were deleted from disk and purged from the Mixxx database.</source>
-        <translation>%1 轨道文件已从磁盘中删除，并从 Mixxx 数据库中清除。</translation>
+        <translation>%1 音轨文件已从磁盘中删除，并从 Mixxx 数据库中清除。</translation>
     </message>
     <message>
         <location filename="../../src/widget/wtrackmenu.cpp" line="2664"/>
@@ -17944,7 +20189,7 @@ If this is already a jump cue, swap the jump position and the cue/target positio
     <message>
         <location filename="../../src/widget/wtrackmenu.cpp" line="2739"/>
         <source>Remaining Track File(s)</source>
-        <translation>剩余轨道文件</translation>
+        <translation>剩余音轨文件</translation>
     </message>
     <message>
         <location filename="../../src/widget/wtrackmenu.cpp" line="2730"/>
@@ -17965,7 +20210,7 @@ If this is already a jump cue, swap the jump position and the cue/target positio
     <message>
         <location filename="../../src/widget/wtrackmenu.cpp" line="555"/>
         <source>Clear BPM and Beatgrid</source>
-        <translation>清除 BPM 和节拍样式</translation>
+        <translation>清除 BPM 和节拍网格</translation>
     </message>
     <message>
         <location filename="../../src/widget/wtrackmenu.cpp" line="561"/>
@@ -17975,22 +20220,22 @@ If this is already a jump cue, swap the jump position and the cue/target positio
     <message>
         <location filename="../../src/widget/wtrackmenu.cpp" line="2544"/>
         <source>Move this track file to the trash bin?</source>
-        <translation>把这个轨道文件移到垃圾桶吗？</translation>
+        <translation>把这个音轨文件移到垃圾桶吗？</translation>
     </message>
     <message>
         <location filename="../../src/widget/wtrackmenu.cpp" line="2540"/>
         <source>Permanently delete this track file from disk?</source>
-        <translation>永久删除这个轨道文件吗？</translation>
+        <translation>永久删除这个音轨文件吗？</translation>
     </message>
     <message>
         <location filename="../../src/widget/wtrackmenu.cpp" line="2549"/>
         <source>All decks where these tracks are loaded will be stopped and the tracks will be ejected.</source>
-        <translation>加载这些轨道的所有卡盘都将停止，轨道将被弹出。</translation>
+        <translation>加载这些音轨的所有卡盘都将停止，音轨将被弹出。</translation>
     </message>
     <message>
         <location filename="../../src/widget/wtrackmenu.cpp" line="2553"/>
         <source>All decks where this track is loaded will be stopped and the track will be ejected.</source>
-        <translation>加载此轨道的所有卡盘都将停止，轨道将被弹出。</translation>
+        <translation>加载此音轨的所有卡盘都将停止，音轨将被弹出。</translation>
     </message>
     <message>
         <location filename="../../src/widget/wtrackmenu.cpp" line="2620"/>
@@ -18030,12 +20275,12 @@ If this is already a jump cue, swap the jump position and the cue/target positio
     <message>
         <location filename="../../src/widget/wtrackmenu.cpp" line="2864"/>
         <source>Replace current Auto DJ queue?</source>
-        <translation>替换当前自动 DJ 队列？</translation>
+        <translation>替换当前自动混音 队列？</translation>
     </message>
     <message>
         <location filename="../../src/widget/wtrackmenu.cpp" line="2866"/>
         <source>Do you want to replace the entire Auto DJ queue with the selected tracks?</source>
-        <translation>是否要用所选曲目替换整个自动 DJ 队列？</translation>
+        <translation>是否要用所选曲目替换整个自动混音 队列？</translation>
     </message>
     <message>
         <location filename="../../src/widget/wtrackmenu.cpp" line="2869"/>
@@ -18052,6 +20297,13 @@ If this is already a jump cue, swap the jump position and the cue/target positio
         <source>Reloading cover art of %n track(s)</source>
         <translation><numerusform>重新加载 %n 个轨道的封面艺术</numerusform></translation>
     </message>
+    <message numerus="yes">
+        <location filename="../../src/widget/wtrackmenu.cpp" line="2576"/>
+        <source>Moving %n track file(s) to trash...</source>
+        <translation>
+            <numerusform>正在将 %n 个音轨文件移至废纸篓…</numerusform>
+        </translation>
+    </message>
 </context>
 <context>
     <name>WTrackProperty</name>
@@ -18066,7 +20318,7 @@ If this is already a jump cue, swap the jump position and the cue/target positio
     <message>
         <location filename="../../src/widget/wtrackstemmenu.cpp" line="27"/>
         <source>Load for stem mixing</source>
-        <translation>加载用于 Stem 混音</translation>
+        <translation>加载用于 分轨 混音</translation>
     </message>
     <message>
         <location filename="../../src/widget/wtrackstemmenu.cpp" line="34"/>
@@ -18076,17 +20328,17 @@ If this is already a jump cue, swap the jump position and the cue/target positio
     <message>
         <location filename="../../src/widget/wtrackstemmenu.cpp" line="45"/>
         <source>Load the &quot;%1&quot; stem</source>
-        <translation>加载 “%1” Stem</translation>
+        <translation>加载 “%1” 分轨</translation>
     </message>
     <message>
         <location filename="../../src/widget/wtrackstemmenu.cpp" line="61"/>
         <source>Load multiple stem into a stereo deck</source>
-        <translation>将多个 Stem 加载到立体声 Deck</translation>
+        <translation>将多条分轨加载到立体声碟盘</translation>
     </message>
     <message>
         <location filename="../../src/widget/wtrackstemmenu.cpp" line="92"/>
         <source>Select stems to load</source>
-        <translation>选择要加载的 Stem</translation>
+        <translation>选择要加载的分轨</translation>
     </message>
     <message>
         <location filename="../../src/widget/wtrackstemmenu.cpp" line="93"/>
@@ -18096,7 +20348,7 @@ If this is already a jump cue, swap the jump position and the cue/target positio
     <message>
         <location filename="../../src/widget/wtrackstemmenu.cpp" line="95"/>
         <source>Use &quot;CTRL&quot; to select multiple stems</source>
-        <translation>使用 Ctrl 键选择多个 Stem</translation>
+        <translation>使用 Ctrl 键选择多个 分轨</translation>
     </message>
 </context>
 <context>
@@ -18104,12 +20356,12 @@ If this is already a jump cue, swap the jump position and the cue/target positio
     <message>
         <location filename="../../src/widget/wtracktableview.cpp" line="1434"/>
         <source>Confirm track hide</source>
-        <translation>确认轨道隐藏</translation>
+        <translation>确认音轨隐藏</translation>
     </message>
     <message>
         <location filename="../../src/widget/wtracktableview.cpp" line="1435"/>
         <source>Are you sure you want to hide the selected tracks?</source>
-        <translation>您确定要隐藏选定的轨道吗？</translation>
+        <translation>您确定要隐藏选定的音轨吗？</translation>
     </message>
     <message>
         <location filename="../../src/widget/wtracktableview.cpp" line="1441"/>
@@ -18119,7 +20371,7 @@ If this is already a jump cue, swap the jump position and the cue/target positio
     <message>
         <location filename="../../src/widget/wtracktableview.cpp" line="1445"/>
         <source>Are you sure you want to remove the selected tracks from this crate?</source>
-        <translation>您确定要隐藏选定的轨道吗？</translation>
+        <translation>您确定要隐藏选定的音轨吗？</translation>
     </message>
     <message>
         <location filename="../../src/widget/wtracktableview.cpp" line="1449"/>
@@ -18134,7 +20386,7 @@ If this is already a jump cue, swap the jump position and the cue/target positio
     <message>
         <location filename="../../src/widget/wtracktableview.cpp" line="1437"/>
         <source>Confirm track removal</source>
-        <translation>确认轨道移除</translation>
+        <translation>确认音轨移除</translation>
     </message>
 </context>
 <context>
@@ -18148,6 +20400,24 @@ If this is already a jump cue, swap the jump position and the cue/target positio
         <location filename="../../src/widget/wtracktableviewheader.cpp" line="265"/>
         <source>Shuffle Tracks</source>
         <translation>随机播放曲目</translation>
+    </message>
+</context>
+<context>
+    <name>WaveformOverview</name>
+    <message>
+        <location filename="../../res/qml/Mixxx/Controls/WaveformOverview.qml" line="31"/>
+        <source>Finalizing...</source>
+        <translation>即将完成…</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Mixxx/Controls/WaveformOverview.qml" line="22"/>
+        <source>Loading track...</source>
+        <translation>正在加载音轨…</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Mixxx/Controls/WaveformOverview.qml" line="28"/>
+        <source>Ready to play, analyzing...</source>
+        <translation>可以播放，正在分析…</translation>
     </message>
 </context>
 <context>
@@ -18212,17 +20482,17 @@ Click OK to exit.</source>
     <message>
         <location filename="../../src/coreservices.cpp" line="566"/>
         <source>decks</source>
-        <translation>甲板</translation>
+        <translation>碟盘</translation>
     </message>
     <message>
         <location filename="../../src/coreservices.cpp" line="612"/>
         <source>library</source>
-        <translation>媒体库</translation>
+        <translation>曲库</translation>
     </message>
     <message>
         <location filename="../../src/coreservices.cpp" line="704"/>
         <source>Choose music library directory</source>
-        <translation>选择音乐库目录</translation>
+        <translation>选择曲库目录</translation>
     </message>
     <message>
         <location filename="../../src/coreservices.cpp" line="715"/>
@@ -18278,7 +20548,7 @@ Mixxx 需要支持 SQLite 的 Qt。请参阅 Qt SQL 驱动程序文档，了解�
     <message>
         <location filename="../../src/library/export/dlglibraryexport.cpp" line="97"/>
         <source>Entire music library</source>
-        <translation>整个音乐库</translation>
+        <translation>整个曲库</translation>
     </message>
     <message>
         <location filename="../../src/library/export/dlglibraryexport.cpp" line="64"/>
@@ -18339,12 +20609,12 @@ Mixxx 需要支持 SQLite 的 Qt。请参阅 Qt SQL 驱动程序文档，了解�
     <message>
         <location filename="../../src/library/export/dlglibraryexport.cpp" line="246"/>
         <source>No export directory was chosen. Please choose a directory in order to export the music library.</source>
-        <translation>未选择导出目录。请选择一个目录以导出音乐库。</translation>
+        <translation>未选择导出目录。请选择一个目录以导出曲库。</translation>
     </message>
     <message>
         <location filename="../../src/library/export/dlglibraryexport.cpp" line="321"/>
         <source>A database already exists in the chosen directory. Exported tracks will be added into this database.</source>
-        <translation>所选目录中已存在数据库。导出的轨道将被添加到此数据库中。</translation>
+        <translation>所选目录中已存在数据库。导出的音轨将被添加到此数据库中。</translation>
     </message>
     <message>
         <location filename="../../src/library/export/dlglibraryexport.cpp" line="331"/>
@@ -18357,12 +20627,12 @@ Mixxx 需要支持 SQLite 的 Qt。请参阅 Qt SQL 驱动程序文档，了解�
     <message>
         <location filename="../../src/library/dlgtrackmetadataexport.cpp" line="16"/>
         <source>Export Modified Track Metadata</source>
-        <translation>导出修改后的轨道元数据</translation>
+        <translation>导出修改后的音轨元数据</translation>
     </message>
     <message>
         <location filename="../../src/library/dlgtrackmetadataexport.cpp" line="17"/>
         <source>Mixxx may wait to modify files until they are not loaded to any decks or samplers. If you do not see changed metadata in other programs immediately, eject the track from all decks and samplers or shutdown Mixxx.</source>
-        <translation>Mixxx 可能会等待修改文件，直到它们没有加载到任何 Deck 或 sampler 中。如果您没有立即在其他程序中看到更改的元数据，请从所有 Deck 和 Sampler 中弹出轨道或关闭 Mixxx。</translation>
+        <translation>Mixxx 可能会等待修改文件，直到它们没有加载到任何 Deck 或 sampler 中。如果您没有立即在其他程序中看到更改的元数据，请从所有 Deck 和 Sampler 中弹出音轨或关闭 Mixxx。</translation>
     </message>
 </context>
 <context>
@@ -18456,6 +20726,25 @@ Please select an input device in the sound hardware preferences first.</source>
         <source>&amp;Preferences</source>
         <translation>&amp;设置</translation>
     </message>
+    <message>
+        <location filename="../../src/qml/qmlapplication.cpp" line="309"/>
+        <source>There is no input device selected for this auxiliary.
+Do you want to select an input device?</source>
+        <translation>此辅助输入未选定音频设备。
+要现在选择输入设备吗？</translation>
+    </message>
+    <message>
+        <location filename="../../src/qml/qmlapplication.cpp" line="301"/>
+        <source>There is no input device selected for this microphone.
+Do you want to select an input device?</source>
+        <translation>此麦克风输入未选定音频设备。
+要现在选择输入设备吗？</translation>
+    </message>
+    <message>
+        <location filename="../../src/qml/qmlapplication.cpp" line="350"/>
+        <source>skin</source>
+        <translation>皮肤</translation>
+    </message>
 </context>
 <context>
     <name>mixxx::qml::QmlControllerDeviceProxy</name>
@@ -18465,6 +20754,77 @@ Please select an input device in the sound hardware preferences first.</source>
         <location filename="../../src/qml/qmlpreferencesproxy.cpp" line="422"/>
         <source>N/A</source>
         <translation>不适用</translation>
+    </message>
+</context>
+<context>
+    <name>mixxx::qml::QmlLibraryProxy</name>
+    <message numerus="yes">
+        <location filename="../../src/qml/qmllibraryproxy.cpp" line="278"/>
+        <source>%n moved track(s) detected</source>
+        <translation>
+            <numerusform>检测到 %n 条已移动的音轨</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../../src/qml/qmllibraryproxy.cpp" line="274"/>
+        <source>%n new track(s) found</source>
+        <translation>
+            <numerusform>找到 %n 条新音轨</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../../src/qml/qmllibraryproxy.cpp" line="292"/>
+        <source>%n track(s) in total</source>
+        <translation>
+            <numerusform>共 %n 条音轨</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../../src/qml/qmllibraryproxy.cpp" line="281"/>
+        <source>%n track(s) missing (%1 total)</source>
+        <translation>
+            <numerusform>缺少 %n 条音轨（共 %1 条）</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../../src/qml/qmllibraryproxy.cpp" line="287"/>
+        <source>%n track(s) rediscovered</source>
+        <translation>
+            <numerusform>重新找到 %n 条音轨</numerusform>
+        </translation>
+    </message>
+    <message>
+        <location filename="../../src/qml/qmllibraryproxy.cpp" line="261"/>
+        <source>Add directories in the library preferences.</source>
+        <translation>请在曲库首选项中添加文件夹。</translation>
+    </message>
+    <message>
+        <location filename="../../src/qml/qmllibraryproxy.cpp" line="257"/>
+        <source>Library scan finished</source>
+        <translation>曲库扫描完成</translation>
+    </message>
+    <message>
+        <location filename="../../src/qml/qmllibraryproxy.cpp" line="271"/>
+        <source>No changes detected.</source>
+        <translation>未检测到任何变化。</translation>
+    </message>
+    <message>
+        <location filename="../../src/qml/qmllibraryproxy.cpp" line="260"/>
+        <source>No music directories configured for scanning.</source>
+        <translation>未设置要扫描的音乐文件夹。</translation>
+    </message>
+    <message>
+        <location filename="../../src/qml/qmllibraryproxy.cpp" line="265"/>
+        <source>Scan took %1</source>
+        <translation>扫描用时 %1</translation>
+    </message>
+</context>
+<context>
+    <name>mixxx::qml::QmlPlayerManagerProxy</name>
+    <message>
+        <location filename="../../src/qml/qmlplayermanagerproxy.cpp" line="129"/>
+        <source>Audio (%1)</source>
+        <translation>音频（%1）</translation>
     </message>
 </context>
 <context>

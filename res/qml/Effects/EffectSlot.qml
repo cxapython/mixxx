@@ -48,7 +48,7 @@ Item {
             anchors.top: parent.top
             group: root.group
             key: "enabled"
-            text: "ON"
+            text: qsTranslate("SkinLabels", "ON")
             toggleable: true
             width: 40
         }
@@ -166,7 +166,7 @@ Item {
                         activeColor: Theme.effectColor
                         group: root.group
                         key: parameter.controlKey
-                        text: "ON"
+                        text: qsTranslate("SkinLabels", "ON")
                         toggleable: true
                     }
                 }
@@ -196,7 +196,7 @@ Item {
                         Text {
                             anchors.centerIn: parent
                             font.pixelSize: 7
-                            text: "LINK " + Math.round(linkTypeControl.value)
+                            text: qsTranslate("SkinLabels", "LINK %1").arg(Math.round(linkTypeControl.value))
                         }
                         TapHandler {
                             onTapped: linkTypeControl.value = (Math.round(linkTypeControl.value) + 1) % 5

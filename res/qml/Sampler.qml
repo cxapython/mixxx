@@ -93,7 +93,7 @@ Rectangle {
             height: 40
             highlight: playLatchedControl.value > 0 || root.playing
             key: "cue_gotoandplay"
-            text: "Play"
+            text: qsTranslate("SkinLabels", "Play")
             width: 40
 
             MouseArea {
@@ -169,21 +169,21 @@ Rectangle {
                 Layout.fillWidth: true
                 group: root.group
                 key: "sync_enabled"
-                text: "Sync"
+                text: qsTranslate("SkinLabels", "Sync")
                 toggleable: true
             }
             Skin.ControlButton {
                 Layout.fillWidth: true
                 group: root.group
                 key: "keylock"
-                text: "Key"
+                text: qsTranslate("SkinLabels", "Key")
                 toggleable: true
             }
             Skin.ControlButton {
                 Layout.fillWidth: true
                 group: root.group
                 key: "repeat"
-                text: "Loop"
+                text: qsTranslate("SkinLabels", "Loop")
                 toggleable: true
             }
             Skin.ControlButton {
@@ -203,7 +203,7 @@ Rectangle {
                 Layout.fillWidth: true
                 group: root.group
                 key: "eject"
-                text: "Eject"
+                text: qsTranslate("SkinLabels", "Eject")
             }
         }
         Skin.ControlFader {

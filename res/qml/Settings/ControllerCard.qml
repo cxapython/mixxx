@@ -193,7 +193,7 @@ Item {
                             Layout.fillWidth: true
                             color: Theme.white
                             font.pixelSize: 12
-                            text: "Vendor"
+                            text: qsTranslate("SkinLabels", "Vendor")
                         }
                         Text {
                             Layout.alignment: Qt.AlignRight
@@ -206,7 +206,7 @@ Item {
                             Layout.fillWidth: true
                             color: Theme.white
                             font.pixelSize: 12
-                            text: "Product"
+                            text: qsTranslate("SkinLabels", "Product")
                         }
                         Text {
                             Layout.alignment: Qt.AlignLeft
@@ -219,7 +219,7 @@ Item {
                             Layout.fillWidth: true
                             color: Theme.white
                             font.pixelSize: 12
-                            text: "Serial number"
+                            text: qsTranslate("SkinLabels", "Serial number")
                         }
                         Text {
                             Layout.alignment: Qt.AlignRight
@@ -232,7 +232,7 @@ Item {
                             Layout.fillWidth: true
                             color: Theme.white
                             font.pixelSize: 12
-                            text: "Type"
+                            text: qsTranslate("SkinLabels", "Type")
                         }
                         Text {
                             Layout.alignment: Qt.AlignRight
@@ -515,7 +515,7 @@ Item {
                                 Layout.fillWidth: true
                                 color: Theme.white
                                 font.pixelSize: 12
-                                text: "Author"
+                                text: qsTranslate("SkinLabels", "Author")
                             }
                             Text {
                                 Layout.alignment: Qt.AlignRight
@@ -530,7 +530,7 @@ Item {
                                 Layout.fillWidth: true
                                 color: Theme.white
                                 font.pixelSize: 12
-                                text: "Forum Link"
+                                text: qsTranslate("SkinLabels", "Forum Link")
                             }
                             ControllerMappingLink {
                                 Layout.alignment: Qt.AlignRight
@@ -542,7 +542,7 @@ Item {
                                 Layout.fillWidth: true
                                 color: Theme.white
                                 font.pixelSize: 12
-                                text: "Wiki Link"
+                                text: qsTranslate("SkinLabels", "Wiki Link")
                             }
                             ControllerMappingLink {
                                 Layout.alignment: Qt.AlignRight
@@ -554,7 +554,7 @@ Item {
                                 Layout.fillWidth: true
                                 color: Theme.white
                                 font.pixelSize: 12
-                                text: "Description"
+                                text: qsTranslate("SkinLabels", "Description")
                             }
                             Text {
                                 Layout.alignment: Qt.AlignRight
@@ -657,7 +657,7 @@ Item {
             anchors.rightMargin: root.focused ? 15 : 25
             checkable: true
             checked: modelData.enabled
-            text: checked ? "On" : "Off"
+            text: checked ? qsTranslate("SkinLabels", "On") : qsTranslate("SkinLabels", "Off")
 
             onCheckedChanged: {
                 modelData.enabled = checked;

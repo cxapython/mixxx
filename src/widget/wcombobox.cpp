@@ -23,7 +23,7 @@ void WComboBox::setup(const QDomNode& node, const SkinContext& context) {
         if (state.isElement() && state.nodeName() == "State") {
             int iState = 0;
             if (context.hasNodeSelectInt(state, "Number", &iState)) {
-                QString text = context.selectString(state, "Text");
+                QString text = SkinContext::translateLabel(context.selectString(state, "Text"));
                 QString icon = context.selectString(state, "Icon");
                 addItem(QIcon(icon), text, QVariant(iState));
             } else {

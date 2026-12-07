@@ -96,7 +96,7 @@ Row {
                             activeColor: Theme.deckActiveColor
                             group: root.group
                             key: "main_mix"
-                            text: "Main"
+                            text: qsTranslate("SkinLabels", "Main")
                             toggleable: true
                         }
                     }
@@ -139,13 +139,13 @@ Row {
             Skin.SectionText {
                 color: Theme.darkGray3
                 height: 21
-                text: "Aux " + root.unitNumber
+                text: qsTranslate("SkinLabels", "Aux %1").arg(root.unitNumber)
                 width: 80
             }
             Skin.ControlButton {
                 group: root.group
                 key: "main_mix"
-                text: "Configure"
+                text: qsTranslate("SkinLabels", "Configure")
                 width: 80
             }
         }

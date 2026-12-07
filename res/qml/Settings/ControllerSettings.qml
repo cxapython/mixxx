@@ -104,7 +104,7 @@ ColumnLayout {
 
                 Layout.fillWidth: true
                 activeColor: modelData.currentValue
-                text: "Change color"
+                text: qsTranslate("SkinLabels", "Change color")
 
                 onPressed: {
                     colorDialog.open();
@@ -124,7 +124,7 @@ ColumnLayout {
                     id: colorDialog
 
                     selectedColor: modelData.currentValue
-                    title: "Please choose a color"
+                    title: qsTranslate("SkinLabels", "Please choose a color")
 
                     onAccepted: {
                         modelData.currentValue = selectedColor;
@@ -265,7 +265,7 @@ ColumnLayout {
                 Skin.FormButton {
                     Layout.minimumWidth: 100
                     activeColor: modelData.currentValue
-                    text: "Select file"
+                    text: qsTranslate("SkinLabels", "Select file")
 
                     onPressed: {
                         fileDialog.open();

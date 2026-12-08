@@ -1,0 +1,25 @@
+<Template>
+  <WidgetGroup>
+    <ObjectName>ConsoleKnob</ObjectName>
+    <Layout>vertical</Layout>
+    <Size>47f,43f</Size>
+    <Children>
+      <KnobComposed>
+        <TooltipId><Variable name="tooltip"/></TooltipId>
+        <Size>25f,25f</Size>
+        <MinAngle>-130</MinAngle>
+        <MaxAngle>130</MaxAngle>
+        <Knob scalemode="STRETCH">skin:art/knob.svg</Knob>
+        <Connection>
+          <ConfigKey><Variable name="control"/></ConfigKey>
+        </Connection>
+      </KnobComposed>
+      <Label>
+        <ObjectName>ConsoleCaption</ObjectName>
+        <Size>47f,17f</Size>
+        <Text><Variable name="label"/></Text>
+        <Alignment>center</Alignment>
+      </Label>
+    </Children>
+  </WidgetGroup>
+</Template>

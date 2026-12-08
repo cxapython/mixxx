@@ -2,6 +2,7 @@
 
 #include <QApplication>
 #include <QtDebug>
+#include <algorithm>
 
 #include "control/controlproxy.h"
 #include "library/coverartcache.h"
@@ -139,6 +140,8 @@ void WSpinnyBase::setup(const QDomNode& node,
         // just in case a track is already loaded
         slotLoadTrack(m_pPlayer->getLoadedTrack());
     }
+
+    m_progressRingColor = QColor(context.selectString(node, "ProgressRingColor"));
 
     // Set images
     QDomElement backPathElement = context.selectElement(node, "PathBackground");
@@ -292,6 +295,13 @@ void WSpinnyBase::slotReloadCoverArt() {
     }
     [[maybe_unused]] const auto future = guessTrackCoverInfoConcurrently(m_pLoadedTrack);
     // Don't wait for the result and keep running in the background
+}
+
+double WSpinnyBase::playbackProgress() const {
+    if (!m_pLoadedTrack || !util_isfinite(m_dAngleCurrentPlaypos)) {
+        return 0.0;
+    }
+    return std::clamp(m_dAngleCurrentPlaypos, 0.0, 1.0);
 }
 
 void WSpinnyBase::paintEvent(QPaintEvent*) {

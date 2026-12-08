@@ -1,0 +1,109 @@
+#Mixxx, #ConsoleRoot {
+    background: #080d16;
+    color: #dce8f7;
+}
+#ConsoleRoot {
+    qproperty-layoutSpacing: 6;
+    qproperty-layoutContentsMargins: rect(8 6 8 8);
+}
+#ConsoleHeader, #ConsoleLibraryHeader {
+    background: #111a28;
+    border: 1px solid #202d41;
+    border-radius: 5px;
+    qproperty-layoutSpacing: 6;
+    qproperty-layoutContentsMargins: rect(10 2 10 2);
+}
+#ConsoleBrand, #ConsoleLibraryTitle, #ConsoleMixerTitle {
+    color: #eef6ff;
+    font-size: 13px;
+    font-weight: bold;
+}
+#ConsoleProduct, #ConsoleCaption, #ConsoleArtist,
+#ConsoleTime1, #ConsoleTime2, #ConsoleRate1, #ConsoleRate2 {
+    color: #a4b6cc;
+    font-size: 11px;
+}
+#ConsolePerformance, #ConsoleLibrary, #ConsoleSidebar {
+    qproperty-layoutSpacing: 3;
+}
+#ConsoleWaveRow {
+    background: #0c121d;
+    border: 1px solid #233146;
+    border-radius: 4px;
+}
+#ConsoleDecks, #ConsoleDeckBody1, #ConsoleDeckBody2, #ConsoleTrack, #ConsoleMixerHeader,
+#ConsoleMixerChannels, #ConsoleEq, #ConsoleFaderRow, #ConsoleCrossfaderRow {
+    qproperty-layoutSpacing: 4;
+}
+#ConsoleDeck1, #ConsoleDeck2, #ConsoleMixer {
+    background: #131d2d;
+    border: 1px solid #293950;
+    border-radius: 6px;
+    qproperty-layoutSpacing: 4;
+    qproperty-layoutContentsMargins: rect(8 5 8 6);
+}
+#ConsoleDeck1 { background: #262a30; border-top: 2px solid #219dce; }
+#ConsoleDeck2 { background: #262a30; border-top: 2px solid #df4558; }
+#ConsoleDeckBody1 { qproperty-layoutDirection: RightToLeft; }
+#ConsoleDeckSide, #ConsolePitch { qproperty-layoutDirection: LeftToRight; }
+#ConsoleMixer { background: #151e2b; }
+#ConsoleMixerChannel {
+    background: #0e1725;
+    border: 1px solid #233147;
+    border-radius: 4px;
+    qproperty-layoutSpacing: 4;
+    qproperty-layoutContentsMargins: rect(3 4 3 4);
+}
+#ConsoleDeckSide, #ConsoleReadout, #ConsoleTransport, #ConsolePads,
+#ConsoleSmallRow, #ConsoleKnob { qproperty-layoutSpacing: 2; }
+#ConsoleDeckSide, #ConsoleKnob, #ConsolePitch {
+    qproperty-layoutAlignment: 'AlignHCenter | AlignVCenter';
+}
+#ConsoleWaveBadge1, #ConsoleDeckBadge1 {
+    background: #123250;
+    color: #7ed6ff;
+    font-size: 14px;
+    font-weight: bold;
+}
+#ConsoleWaveBadge2, #ConsoleDeckBadge2 {
+    background: #44232d;
+    color: #ff8b9a;
+    font-size: 14px;
+    font-weight: bold;
+}
+#ConsoleTitle {
+    color: #e7f1ff;
+    font-size: 15px;
+    font-weight: bold;
+}
+#ConsoleBpm1, #ConsoleBpm2 {
+    font-size: 21px;
+    font-weight: bold;
+}
+WPushButton, WHotcueButton {
+    color: #edf6ff;
+    font-size: 11px;
+    font-weight: bold;
+}
+#ConsolePlay1, #ConsolePlay2, #ConsoleCue1, #ConsoleCue2 {
+    font-size: 14px;
+}
+#ConsoleLibrarySplit::handle { background: #27364c; width: 3px; }
+WLibrarySidebar, WTrackTableView, WSearchLineEdit, QLineEdit, QAbstractItemView {
+    background: #101927;
+    alternate-background-color: #141f30;
+    color: #dce8f7;
+    selection-background-color: #244869;
+    selection-color: #ffffff;
+    border: 0;
+    gridline-color: #1d2c40;
+}
+QHeaderView::section {
+    background: #1a2638;
+    color: #b9cbe2;
+    border: 0;
+    border-right: 1px solid #27374e;
+    padding: 4px;
+}
+#ConsoleBpm1 { color: #63caef; }
+#ConsoleBpm2 { color: #ff7887; }

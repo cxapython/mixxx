@@ -1,5 +1,7 @@
 #pragma once
 
+#include <QColor>
+
 #include "control/pollingcontrolproxy.h"
 #include "preferences/usersettings.h"
 #include "track/track_decl.h"
@@ -89,6 +91,10 @@ class WSpinnyBase : public WGLWidget,
     void setLoadedCover(const QPixmap& pixmap);
 
     bool shouldDrawVinylQuality() const;
+    double playbackProgress() const;
+
+    static constexpr float kProgressRingRadius = 0.925f;
+    static constexpr float kProgressRingThickness = 0.054f;
 
   private:
     virtual void draw() = 0;
@@ -102,6 +108,7 @@ class WSpinnyBase : public WGLWidget,
     UserSettingsPointer m_pConfig;
 
   protected:
+    QColor m_progressRingColor;
     std::shared_ptr<QImage> m_pBgImage;
     std::shared_ptr<QImage> m_pMaskImage;
     std::shared_ptr<QImage> m_pFgImage;

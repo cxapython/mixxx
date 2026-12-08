@@ -163,3 +163,24 @@ TEST_F(SkinContextTest, TranslateDecoratedSkinSettingsLabels) {
         }
     }
 }
+
+TEST_F(SkinContextTest, MidnightConsoleProgressRingAndLocalizedControls) {
+    const QString resourcePath = config()->getResourcePath();
+    QFile file(resourcePath + QStringLiteral("skins/MidnightConsole/deck.xml"));
+    ASSERT_TRUE(file.open(QIODevice::ReadOnly));
+    QDomDocument document;
+    ASSERT_TRUE(document.setContent(&file));
+
+    const auto jogWheels = document.elementsByTagName(QStringLiteral("Spinny"));
+    ASSERT_EQ(1, jogWheels.size());
+    const auto jog = jogWheels.item(0);
+    m_context.setVariable(QStringLiteral("signal"), QStringLiteral("#219dce"));
+    EXPECT_QSTRING_EQ(QStringLiteral("#219dce"), m_context.selectString(jog, "ProgressRingColor"));
+
+    QTranslator translator;
+    ASSERT_TRUE(translator.load(QStringLiteral("mixxx_zh_CN"),
+            resourcePath + QStringLiteral("translations")));
+    ASSERT_TRUE(application()->installTranslator(&translator));
+    EXPECT_QSTRING_EQ(QStringLiteral("四拍循环"), SkinContext::translateLabel("4 Beat Loop"));
+    EXPECT_QSTRING_EQ(QStringLiteral("锁定调性"), SkinContext::translateLabel("Keylock"));
+}

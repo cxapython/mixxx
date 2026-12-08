@@ -1,0 +1,303 @@
+<Template>
+  <SetVariable name="group">[Channel<Variable name="channel"/>]</SetVariable>
+  <WidgetGroup>
+    <ObjectName>ConsoleDeck<Variable name="channel"/></ObjectName>
+    <Layout>vertical</Layout>
+    <Size>1me,0min</Size>
+    <Children>
+      <WidgetGroup>
+        <ObjectName>ConsoleTrack</ObjectName>
+        <Layout>horizontal</Layout>
+        <Size>1me,51f</Size>
+        <Children>
+          <Label>
+            <ObjectName>ConsoleDeckBadge<Variable name="channel"/></ObjectName>
+            <Size>32f,43f</Size>
+            <Text><Variable name="channel"/></Text>
+            <Alignment>center</Alignment>
+          </Label>
+          <WidgetGroup>
+            <ObjectName>ConsoleMetadata</ObjectName>
+            <Layout>vertical</Layout>
+            <Size>1me,0min</Size>
+            <Children>
+              <TrackProperty>
+                <ObjectName>ConsoleTitle</ObjectName>
+                <TooltipId>track_title</TooltipId>
+                <Size>1me,24f</Size>
+                <Channel><Variable name="channel"/></Channel>
+                <Property>titleInfo</Property>
+                <Alignment>left</Alignment>
+                <Elide>right</Elide>
+              </TrackProperty>
+              <TrackProperty>
+                <ObjectName>ConsoleArtist</ObjectName>
+                <TooltipId>track_artist</TooltipId>
+                <Size>1me,18f</Size>
+                <Channel><Variable name="channel"/></Channel>
+                <Property>artist</Property>
+                <Alignment>left</Alignment>
+                <Elide>right</Elide>
+              </TrackProperty>
+            </Children>
+          </WidgetGroup>
+          <WidgetGroup>
+            <ObjectName>ConsoleReadout</ObjectName>
+            <Layout>vertical</Layout>
+            <Size>110f,0min</Size>
+            <Children>
+              <Number>
+                <ObjectName>ConsoleBpm<Variable name="channel"/></ObjectName>
+                <Size>70f,25f</Size>
+                <TooltipId>visual_bpm</TooltipId>
+                <Channel><Variable name="channel"/></Channel>
+                <NumberOfDigits>1</NumberOfDigits>
+                <Alignment>center</Alignment>
+                <Connection>
+                  <ConfigKey><Variable name="group"/>,visual_bpm</ConfigKey>
+                </Connection>
+              </Number>
+              <NumberPos>
+                <ObjectName>ConsoleTime<Variable name="channel"/></ObjectName>
+                <Size>110f,19f</Size>
+                <Channel><Variable name="channel"/></Channel>
+                <TooltipId>track_time</TooltipId>
+                <Alignment>center</Alignment>
+                <Connection>
+                  <ConfigKey><Variable name="group"/>,playposition</ConfigKey>
+                </Connection>
+              </NumberPos>
+            </Children>
+          </WidgetGroup>
+        </Children>
+      </WidgetGroup>
+      <Overview>
+        <ObjectName>ConsoleOverview<Variable name="channel"/></ObjectName>
+        <TooltipId>waveform_overview</TooltipId>
+        <Size>1me,27f</Size>
+        <Channel><Variable name="channel"/></Channel>
+        <BgColor>#0c121d</BgColor>
+        <SignalColor><Variable name="signal"/></SignalColor>
+        <PlayPosColor>#ffffff</PlayPosColor>
+        <PlayedOverlayColor>#80000000</PlayedOverlayColor>
+        <EndOfTrackColor>#df5868</EndOfTrackColor>
+        <LabelTextColor>#ffffff</LabelTextColor>
+        <LabelBackgroundColor>#18243a</LabelBackgroundColor>
+        <DefaultMark>
+          <Align>bottom|right</Align>
+          <Color>#496076</Color>
+          <TextColor>#ffffff</TextColor>
+          <Text> %1 </Text>
+        </DefaultMark>
+        <Mark>
+          <Control>cue_point</Control>
+          <Text>CUE</Text>
+          <Align>top|right</Align>
+          <Color>#ff6c8c</Color>
+          <TextColor>#ffffff</TextColor>
+        </Mark>
+        <MarkRange>
+          <StartControl>loop_start_position</StartControl>
+          <EndControl>loop_end_position</EndControl>
+          <EnabledControl>loop_enabled</EnabledControl>
+          <Color>#42d6a8</Color>
+          <DisabledColor>#869cab</DisabledColor>
+        </MarkRange>
+      </Overview>
+      <WidgetGroup>
+        <ObjectName>ConsoleDeckBody<Variable name="channel"/></ObjectName>
+        <Layout>horizontal</Layout>
+        <Size>1me,154f</Size>
+        <Children>
+          <WidgetGroup>
+            <ObjectName>ConsolePitch</ObjectName>
+            <Layout>vertical</Layout>
+            <Size>54f,154f</Size>
+            <Children>
+              <Label>
+                <ObjectName>ConsoleCaption</ObjectName>
+                <Size>1me,20f</Size>
+                <Text>Pitch</Text>
+                <Alignment>center</Alignment>
+              </Label>
+              <SliderComposed>
+                <ObjectName>ConsolePitchSlider<Variable name="channel"/></ObjectName>
+                <Size>32f,108f</Size>
+                <TooltipId>rate</TooltipId>
+                <Horizontal>false</Horizontal>
+                <Slider scalemode="STRETCH">skins:Tango/knobs_sliders/pitch_scale.svg</Slider>
+                <Handle scalemode="STRETCH_ASPECT">skins:Tango/knobs_sliders/pitch_handle.svg</Handle>
+                <Connection>
+                  <ConfigKey><Variable name="group"/>,rate</ConfigKey>
+                </Connection>
+              </SliderComposed>
+              <NumberRate>
+                <ObjectName>ConsoleRate<Variable name="channel"/></ObjectName>
+                <Size>54f,20f</Size>
+                <TooltipId>rate_display</TooltipId>
+                <Channel><Variable name="channel"/></Channel>
+                <NumberOfDigits>1</NumberOfDigits>
+                <Alignment>center</Alignment>
+              </NumberRate>
+            </Children>
+          </WidgetGroup>
+          <Spinny>
+            <ObjectName>ConsoleJog<Variable name="channel"/></ObjectName>
+            <TooltipId>spinny</TooltipId>
+            <Size>154f,154f</Size>
+            <Group><Variable name="group"/></Group>
+            <ShowCover>false</ShowCover>
+            <ProgressRingColor><Variable name="signal"/></ProgressRingColor>
+            <PathBackground scalemode="STRETCH">skin:art/jog-face.svg</PathBackground>
+            <PathForeground scalemode="STRETCH">skin:art/jog-marker-<Variable name="channel"/>.svg</PathForeground>
+            <PathGhost scalemode="STRETCH">skins:Deere/image/vinyl_spinny_foreground_ghost.svg</PathGhost>
+          </Spinny>
+          <WidgetGroup>
+            <ObjectName>ConsoleDeckSide</ObjectName>
+            <Layout>vertical</Layout>
+            <Size>1me,154f</Size>
+            <Children>
+              <Label>
+                <ObjectName>ConsoleCaption</ObjectName>
+                <Size>1me,18f</Size>
+                <Text>Loop</Text>
+                <Alignment>center</Alignment>
+              </Label>
+              <Template src="skin:button.xml">
+                <SetVariable name="name">ConsoleLoop<Variable name="channel"/></SetVariable>
+                <SetVariable name="control"><Variable name="group"/>,beatloop_4_toggle</SetVariable>
+                <SetVariable name="label">4 Beat Loop</SetVariable>
+                <SetVariable name="tooltip">beatloop_activate</SetVariable>
+                <SetVariable name="style">ConsoleButton</SetVariable>
+                <SetVariable name="size">1me,27f</SetVariable>
+                <SetVariable name="display"><Variable name="group"/>,beatloop_4_enabled</SetVariable>
+              </Template>
+              <WidgetGroup>
+                <ObjectName>ConsoleSmallRow</ObjectName>
+                <Layout>horizontal</Layout>
+                <Size>1me,25f</Size>
+                <Children>
+                  <Template src="skin:button.xml">
+                    <SetVariable name="name">ConsoleLoopHalve<Variable name="channel"/></SetVariable>
+                    <SetVariable name="control"><Variable name="group"/>,loop_halve</SetVariable>
+                    <SetVariable name="label">½</SetVariable>
+                    <SetVariable name="tooltip">loop_halve</SetVariable>
+                    <SetVariable name="style">ConsoleButton</SetVariable>
+                    <SetVariable name="size">1me,24f</SetVariable>
+                    <SetVariable name="display"><Variable name="group"/>,loop_halve</SetVariable>
+                  </Template>
+                  <Template src="skin:button.xml">
+                    <SetVariable name="name">ConsoleLoopDouble<Variable name="channel"/></SetVariable>
+                    <SetVariable name="control"><Variable name="group"/>,loop_double</SetVariable>
+                    <SetVariable name="label">2×</SetVariable>
+                    <SetVariable name="tooltip">loop_double</SetVariable>
+                    <SetVariable name="style">ConsoleButton</SetVariable>
+                    <SetVariable name="size">1me,24f</SetVariable>
+                    <SetVariable name="display"><Variable name="group"/>,loop_double</SetVariable>
+                  </Template>
+                </Children>
+              </WidgetGroup>
+              <Label>
+                <ObjectName>ConsoleCaption</ObjectName>
+                <Size>1me,18f</Size>
+                <Text>Beatjump</Text>
+                <Alignment>center</Alignment>
+              </Label>
+              <WidgetGroup>
+                <ObjectName>ConsoleSmallRow</ObjectName>
+                <Layout>horizontal</Layout>
+                <Size>1me,25f</Size>
+                <Children>
+                  <Template src="skin:button.xml">
+                    <SetVariable name="name">ConsoleJumpBack<Variable name="channel"/></SetVariable>
+                    <SetVariable name="control"><Variable name="group"/>,beatjump_4_backward</SetVariable>
+                    <SetVariable name="label">−4</SetVariable>
+                    <SetVariable name="tooltip">beatjump_backward</SetVariable>
+                    <SetVariable name="style">ConsoleButton</SetVariable>
+                    <SetVariable name="size">1me,24f</SetVariable>
+                    <SetVariable name="display"><Variable name="group"/>,beatjump_4_backward</SetVariable>
+                  </Template>
+                  <Template src="skin:button.xml">
+                    <SetVariable name="name">ConsoleJumpForward<Variable name="channel"/></SetVariable>
+                    <SetVariable name="control"><Variable name="group"/>,beatjump_4_forward</SetVariable>
+                    <SetVariable name="label">+4</SetVariable>
+                    <SetVariable name="tooltip">beatjump_forward</SetVariable>
+                    <SetVariable name="style">ConsoleButton</SetVariable>
+                    <SetVariable name="size">1me,24f</SetVariable>
+                    <SetVariable name="display"><Variable name="group"/>,beatjump_4_forward</SetVariable>
+                  </Template>
+                </Children>
+              </WidgetGroup>
+              <Template src="skin:button.xml">
+                <SetVariable name="name">ConsoleKeyLock<Variable name="channel"/></SetVariable>
+                <SetVariable name="control"><Variable name="group"/>,keylock</SetVariable>
+                <SetVariable name="label">Keylock</SetVariable>
+                <SetVariable name="tooltip">keylock</SetVariable>
+                <SetVariable name="style">ConsoleButton</SetVariable>
+                <SetVariable name="size">1me,24f</SetVariable>
+                <SetVariable name="display"><Variable name="group"/>,keylock</SetVariable>
+              </Template>
+            </Children>
+          </WidgetGroup>
+        </Children>
+      </WidgetGroup>
+      <WidgetGroup>
+        <ObjectName>ConsoleTransport</ObjectName>
+        <Layout>horizontal</Layout>
+        <Size>1me,38f</Size>
+        <Children>
+          <Template src="skin:play.xml"/>
+          <Template src="skin:button.xml">
+            <SetVariable name="name">ConsoleCue<Variable name="channel"/></SetVariable>
+            <SetVariable name="control"><Variable name="group"/>,cue_default</SetVariable>
+            <SetVariable name="label">CUE</SetVariable>
+            <SetVariable name="tooltip">cue_default_cue_gotoandstop</SetVariable>
+            <SetVariable name="style">ConsoleCue</SetVariable>
+            <SetVariable name="size">1me,36f</SetVariable>
+            <SetVariable name="display"><Variable name="group"/>,cue_indicator</SetVariable>
+          </Template>
+          <Template src="skin:button.xml">
+            <SetVariable name="name">ConsoleSync<Variable name="channel"/></SetVariable>
+            <SetVariable name="control"><Variable name="group"/>,sync_enabled</SetVariable>
+            <SetVariable name="label">SYNC</SetVariable>
+            <SetVariable name="tooltip">sync_enabled</SetVariable>
+            <SetVariable name="style">ConsoleButton</SetVariable>
+            <SetVariable name="size">1me,36f</SetVariable>
+            <SetVariable name="display"><Variable name="group"/>,sync_enabled</SetVariable>
+          </Template>
+        </Children>
+      </WidgetGroup>
+      <WidgetGroup>
+        <ObjectName>ConsolePads</ObjectName>
+        <Layout>horizontal</Layout>
+        <Size>1me,27f</Size>
+        <Children>
+          <Template src="skin:hotcue.xml">
+            <SetVariable name="pad">1</SetVariable>
+          </Template>
+          <Template src="skin:hotcue.xml">
+            <SetVariable name="pad">2</SetVariable>
+          </Template>
+          <Template src="skin:hotcue.xml">
+            <SetVariable name="pad">3</SetVariable>
+          </Template>
+          <Template src="skin:hotcue.xml">
+            <SetVariable name="pad">4</SetVariable>
+          </Template>
+          <Template src="skin:hotcue.xml">
+            <SetVariable name="pad">5</SetVariable>
+          </Template>
+          <Template src="skin:hotcue.xml">
+            <SetVariable name="pad">6</SetVariable>
+          </Template>
+          <Template src="skin:hotcue.xml">
+            <SetVariable name="pad">7</SetVariable>
+          </Template>
+          <Template src="skin:hotcue.xml">
+            <SetVariable name="pad">8</SetVariable>
+          </Template>
+        </Children>
+      </WidgetGroup>
+    </Children>
+  </WidgetGroup>
+</Template>

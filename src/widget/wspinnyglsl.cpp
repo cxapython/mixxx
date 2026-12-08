@@ -1,7 +1,10 @@
 #include "widget/wspinnyglsl.h"
 
 #include <QOpenGLTexture>
+#include <algorithm>
 #include <array>
+#include <cmath>
+#include <numbers>
 
 #include "moc_wspinnyglsl.cpp"
 
@@ -161,6 +164,44 @@ void WSpinnyGLSL::paintGL() {
     }
 
     m_textureShader.release();
+
+    if (m_progressRingColor.isValid() && width() > 0 && height() > 0) {
+        const double progress = playbackProgress();
+        if (progress > 0.0) {
+            drawProgressRing(progress);
+        }
+    }
+}
+
+void WSpinnyGLSL::drawProgressRing(double progress) {
+    constexpr int kFullCircleSegments = 120;
+    constexpr float kInner = kProgressRingRadius - kProgressRingThickness / 2.0f;
+    constexpr float kOuter = kProgressRingRadius + kProgressRingThickness / 2.0f;
+    const int segments = static_cast<int>(std::ceil(progress * kFullCircleSegments));
+    const double step = 2.0 * std::numbers::pi * progress / segments;
+    std::array<float, (kFullCircleSegments + 1) * 4> vertices;
+    for (int i = 0; i <= segments; ++i) {
+        const float x = static_cast<float>(std::sin(i * step));
+        const float y = static_cast<float>(std::cos(i * step));
+        vertices[4 * i] = kInner * x;
+        vertices[4 * i + 1] = kInner * y;
+        vertices[4 * i + 2] = kOuter * x;
+        vertices[4 * i + 3] = kOuter * y;
+    }
+
+    const float diameter = static_cast<float>(std::min(width(), height()));
+    QMatrix4x4 matrix;
+    matrix.scale(diameter / width(), diameter / height(), 1.0f);
+
+    const int position = m_progressRingShader.positionLocation();
+    m_progressRingShader.bind();
+    m_progressRingShader.setUniformValue(m_progressRingShader.matrixLocation(), matrix);
+    m_progressRingShader.setUniformValue(m_progressRingShader.colorLocation(), m_progressRingColor);
+    m_progressRingShader.enableAttributeArray(position);
+    m_progressRingShader.setAttributeArray(position, GL_FLOAT, vertices.data(), 2);
+    glDrawArrays(GL_TRIANGLE_STRIP, 0, (segments + 1) * 2);
+    m_progressRingShader.disableAttributeArray(position);
+    m_progressRingShader.release();
 }
 
 void WSpinnyGLSL::initializeGL() {
@@ -174,6 +215,9 @@ void WSpinnyGLSL::initializeGL() {
     m_qTexture.allocateStorage(QOpenGLTexture::Red, QOpenGLTexture::UInt8);
 
     m_textureShader.init();
+    if (m_progressRingColor.isValid()) {
+        m_progressRingShader.init();
+    }
     m_vinylQualityShader.init();
 }
 

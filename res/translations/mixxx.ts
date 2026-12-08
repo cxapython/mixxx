@@ -16499,6 +16499,61 @@ Button</source>
         <source>[%1] Rows</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="69"/>
+        <source>4 Beat Loop</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="70"/>
+        <source>Dual Deck</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="71"/>
+        <source>Pitch</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="72"/>
+        <source>Keylock</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="73"/>
+        <source>LOW</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="74"/>
+        <source>MID</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="75"/>
+        <source>HIGH</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="76"/>
+        <source>GAIN</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="77"/>
+        <source>FILTER</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="78"/>
+        <source>MASTER</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="79"/>
+        <source>PHONES</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>SoftwareWaveformWidget</name>

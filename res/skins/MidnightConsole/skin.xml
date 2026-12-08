@@ -1,0 +1,104 @@
+<skin>
+  <manifest>
+    <title>Midnight Console</title>
+    <version>1.0</version>
+    <description>Two-deck console with stacked waveforms, progress rings, and a central mixer.</description>
+    <language>en</language>
+    <license>GNU General Public License, version 2 or later</license>
+    <attributes>
+      <attribute config_key="[App],num_decks">2</attribute>
+      <attribute config_key="[App],num_samplers">16</attribute>
+      <attribute config_key="[Skin],show_maximized_library">0</attribute>
+    </attributes>
+  </manifest>
+  <ObjectName>Mixxx</ObjectName>
+  <Layout>vertical</Layout>
+  <MinimumSize>1000,640</MinimumSize>
+  <Size>1240me,790me</Size>
+  <Style src="skin:style.qss" src-linux="skins:default-menu-styles-linux.qss" src-windows="skins:default-menu-styles-windows.qss"/>
+  <Children>
+    <WidgetGroup>
+      <ObjectName>ConsoleRoot</ObjectName>
+      <Layout>vertical</Layout>
+      <Size>1me,1me</Size>
+      <Children>
+        <WidgetGroup>
+          <ObjectName>ConsoleHeader</ObjectName>
+          <Layout>horizontal</Layout>
+          <Size>1me,34f</Size>
+          <Children>
+            <Label>
+              <ObjectName>ConsoleBrand</ObjectName>
+              <Size>176f,24f</Size>
+              <Text>MIDNIGHT / CONSOLE</Text>
+              <Alignment>left</Alignment>
+            </Label>
+            <Label>
+              <ObjectName>ConsoleProduct</ObjectName>
+              <Size>48f,22f</Size>
+              <Text>Mixxx</Text>
+              <Alignment>left</Alignment>
+            </Label>
+            <WidgetGroup>
+              <Size>1me,1f</Size>
+            </WidgetGroup>
+            <Label>
+              <ObjectName>ConsoleCaption</ObjectName>
+              <Size>90f,22f</Size>
+              <Text>Dual Deck</Text>
+              <Alignment>center</Alignment>
+            </Label>
+            <Template src="skin:button.xml">
+              <SetVariable name="name">ConsoleBrowserButton</SetVariable>
+              <SetVariable name="control">[Skin],show_maximized_library</SetVariable>
+              <SetVariable name="label">Library</SetVariable>
+              <SetVariable name="tooltip">maximize_library</SetVariable>
+              <SetVariable name="style">ConsoleLibraryButton</SetVariable>
+              <SetVariable name="size">96f,25f</SetVariable>
+              <SetVariable name="display">[Skin],show_maximized_library</SetVariable>
+            </Template>
+          </Children>
+        </WidgetGroup>
+        <WidgetGroup>
+          <ObjectName>ConsolePerformance</ObjectName>
+          <Layout>vertical</Layout>
+          <Size>1me,0min</Size>
+          <Children>
+            <Template src="skin:waveforms.xml">
+              <SetVariable name="channel">1</SetVariable>
+              <SetVariable name="signal">#219dce</SetVariable>
+            </Template>
+            <Template src="skin:waveforms.xml">
+              <SetVariable name="channel">2</SetVariable>
+              <SetVariable name="signal">#df4558</SetVariable>
+            </Template>
+            <WidgetGroup>
+              <ObjectName>ConsoleDecks</ObjectName>
+              <Layout>horizontal</Layout>
+              <Size>1me,0min</Size>
+              <Children>
+                <Template src="skin:deck.xml">
+                  <SetVariable name="channel">1</SetVariable>
+                  <SetVariable name="signal">#219dce</SetVariable>
+                </Template>
+                <Template src="skin:mixer.xml"/>
+                <Template src="skin:deck.xml">
+                  <SetVariable name="channel">2</SetVariable>
+                  <SetVariable name="signal">#df4558</SetVariable>
+                </Template>
+              </Children>
+            </WidgetGroup>
+          </Children>
+          <Connection>
+            <ConfigKey>[Skin],show_maximized_library</ConfigKey>
+            <Transform>
+              <Not/>
+            </Transform>
+            <BindProperty>visible</BindProperty>
+          </Connection>
+        </WidgetGroup>
+        <Template src="skin:library.xml"/>
+      </Children>
+    </WidgetGroup>
+  </Children>
+</skin>

@@ -1,0 +1,30 @@
+<Template>
+  <PushButton>
+    <ObjectName><Variable name="name"/></ObjectName>
+    <Size><Variable name="size"/></Size>
+    <TooltipId><Variable name="tooltip"/></TooltipId>
+    <NumberStates>2</NumberStates>
+    <State>
+      <Number>0</Number>
+      <Text><Variable name="label"/></Text>
+      <Unpressed scalemode="STRETCH">skin:art/<Variable name="style"/>.svg</Unpressed>
+      <Pressed scalemode="STRETCH">skin:art/button-on.svg</Pressed>
+    </State>
+    <State>
+      <Number>1</Number>
+      <Text><Variable name="label"/></Text>
+      <Unpressed scalemode="STRETCH">skin:art/button-on.svg</Unpressed>
+      <Pressed scalemode="STRETCH">skin:art/button-on.svg</Pressed>
+    </State>
+    <Connection>
+      <ConfigKey><Variable name="control"/></ConfigKey>
+      <ButtonState>LeftButton</ButtonState>
+      <ConnectValueToWidget>false</ConnectValueToWidget>
+      <EmitOnPressAndRelease>true</EmitOnPressAndRelease>
+    </Connection>
+    <Connection>
+      <ConfigKey><Variable name="display"/></ConfigKey>
+      <ConnectValueFromWidget>false</ConnectValueFromWidget>
+    </Connection>
+  </PushButton>
+</Template>

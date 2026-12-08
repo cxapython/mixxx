@@ -1,6 +1,7 @@
 #include "widget/wspinny.h"
 
 #include <QPainter>
+#include <algorithm>
 
 #include "moc_wspinny.cpp"
 
@@ -39,6 +40,24 @@ void WSpinny::draw() {
     if (shouldDrawVinylQuality()) {
         // draw the last good image
         p.drawImage(this->rect(), m_qImage);
+    }
+
+    if (m_progressRingColor.isValid()) {
+        const double progress = playbackProgress();
+        if (progress > 0.0) {
+            const double halfSize = std::min(width(), height()) / 2.0;
+            const double radius = halfSize * kProgressRingRadius;
+            const QPointF center(width() / 2.0, height() / 2.0);
+            const QPen oldPen = p.pen();
+            p.setPen(QPen(m_progressRingColor,
+                    halfSize * kProgressRingThickness,
+                    Qt::SolidLine,
+                    Qt::FlatCap));
+            p.drawArc(QRectF(center.x() - radius, center.y() - radius,
+                              2.0 * radius, 2.0 * radius),
+                    90 * 16, -qRound(360 * 16 * progress));
+            p.setPen(oldPen);
+        }
     }
 
     // To rotate the foreground image around the center of the image,

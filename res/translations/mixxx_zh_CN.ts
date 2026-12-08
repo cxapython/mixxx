@@ -16632,6 +16632,61 @@ Button</source>
         <source>[%1] Rows</source>
         <translation>[%1] 行</translation>
     </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="69"/>
+        <source>4 Beat Loop</source>
+        <translation>四拍循环</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="70"/>
+        <source>Dual Deck</source>
+        <translation>双碟盘</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="71"/>
+        <source>Pitch</source>
+        <translation>速度</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="72"/>
+        <source>Keylock</source>
+        <translation>锁定调性</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="73"/>
+        <source>LOW</source>
+        <translation>低频</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="74"/>
+        <source>MID</source>
+        <translation>中频</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="75"/>
+        <source>HIGH</source>
+        <translation>高频</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="76"/>
+        <source>GAIN</source>
+        <translation>增益</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="77"/>
+        <source>FILTER</source>
+        <translation>滤波</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="78"/>
+        <source>MASTER</source>
+        <translation>主输出</translation>
+    </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="79"/>
+        <source>PHONES</source>
+        <translation>耳机</translation>
+    </message>
 </context>
 <context>
     <name>SoftwareWaveformWidget</name>

@@ -3,6 +3,7 @@
 #include <QOpenGLFunctions>
 
 #include "shaders/textureshader.h"
+#include "shaders/unicolorshader.h"
 #include "shaders/vinylqualityshader.h"
 #include "util/opengltexture2d.h"
 #include "widget/wspinnybase.h"
@@ -34,8 +35,10 @@ class WSpinnyGLSL : public WSpinnyBase, private QOpenGLFunctions {
     void updateVinylSignalQualityImage(
             const QColor& qual_color, const unsigned char* data) override;
     void drawVinylQuality();
+    void drawProgressRing(double progress);
 
     mixxx::TextureShader m_textureShader;
+    mixxx::UnicolorShader m_progressRingShader;
     mixxx::VinylQualityShader m_vinylQualityShader;
     OpenGLTexture2D m_bgTexture;
     OpenGLTexture2D m_maskTexture;

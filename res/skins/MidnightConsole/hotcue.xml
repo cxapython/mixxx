@@ -1,0 +1,29 @@
+<Template>
+  <HotcueButton>
+    <ObjectName>ConsolePad<Variable name="pad"/></ObjectName>
+    <TooltipId>hotcue</TooltipId>
+    <Size>1me,26f</Size>
+    <Group><Variable name="group"/></Group>
+    <Hotcue><Variable name="pad"/></Hotcue>
+    <NumberStates>3</NumberStates>
+    <Hover>true</Hover>
+    <State>
+      <Number>0</Number>
+      <Text><Variable name="pad"/></Text>
+      <Unpressed scalemode="STRETCH">skin:art/pad.svg</Unpressed>
+      <Pressed scalemode="STRETCH">skin:art/button-on.svg</Pressed>
+    </State>
+    <State>
+      <Number>1</Number>
+      <Text><Variable name="pad"/></Text>
+      <Unpressed scalemode="STRETCH">skin:art/button-on.svg</Unpressed>
+      <Pressed scalemode="STRETCH">skin:art/button-on.svg</Pressed>
+    </State>
+    <State>
+      <Number>2</Number>
+      <Text><Variable name="pad"/></Text>
+      <Unpressed scalemode="STRETCH">skin:art/button-on.svg</Unpressed>
+      <Pressed scalemode="STRETCH">skin:art/button-on.svg</Pressed>
+    </State>
+  </HotcueButton>
+</Template>

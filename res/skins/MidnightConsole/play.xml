@@ -1,0 +1,30 @@
+<Template>
+  <PushButton>
+    <ObjectName>ConsolePlay<Variable name="channel"/></ObjectName>
+    <Size>1me,36f</Size>
+    <TooltipId>play_cue_set</TooltipId>
+    <NumberStates>2</NumberStates>
+    <State>
+      <Number>0</Number>
+      <Text>▶</Text>
+      <Unpressed scalemode="STRETCH">skin:art/play-<Variable name="channel"/>.svg</Unpressed>
+      <Pressed scalemode="STRETCH">skin:art/play-<Variable name="channel"/>.svg</Pressed>
+    </State>
+    <State>
+      <Number>1</Number>
+      <Text>Ⅱ</Text>
+      <Unpressed scalemode="STRETCH">skin:art/play-<Variable name="channel"/>.svg</Unpressed>
+      <Pressed scalemode="STRETCH">skin:art/play-<Variable name="channel"/>.svg</Pressed>
+    </State>
+    <Connection>
+      <ConfigKey><Variable name="group"/>,play</ConfigKey>
+      <ButtonState>LeftButton</ButtonState>
+      <ConnectValueToWidget>false</ConnectValueToWidget>
+      <EmitOnPressAndRelease>true</EmitOnPressAndRelease>
+    </Connection>
+    <Connection>
+      <ConfigKey><Variable name="group"/>,play_indicator</ConfigKey>
+      <ConnectValueFromWidget>false</ConnectValueFromWidget>
+    </Connection>
+  </PushButton>
+</Template>

@@ -1,8 +1,73 @@
+> 本简体中文版由 AI 生成。[英文原文](README.md)；项目说明如有出入，以英文原文为准。本地汉化包说明为中文版补充内容。
+
 # Mixxx 简体中文说明
 
-> 本文由 AI 助手自主生成。
+[![GitHub 最新标签](https://img.shields.io/github/tag/mixxxdj/mixxx.svg)](https://mixxx.org/download)
+[![打包状态](https://repology.org/badge/tiny-repos/mixxx.svg)](https://repology.org/metapackage/mixxx/versions)
+[![构建状态](https://github.com/mixxxdj/mixxx/actions/workflows/build.yml/badge.svg)](https://github.com/mixxxdj/mixxx/actions/workflows/build.yml)
+[![测试覆盖率](https://coveralls.io/repos/github/mixxxdj/mixxx/badge.svg)](https://coveralls.io/github/mixxxdj/mixxx)
+[![Zulip 聊天室](https://img.shields.io/badge/zulip-join_chat-brightgreen.svg)](https://mixxx.zulipchat.com)
+[![捐助](https://img.shields.io/opencollective/all/mixxx?label=Donate)](https://mixxx.org/donate)
 
-Mixxx 是一款开源 DJ 软件，可在 macOS、Windows 和 Linux 上使用。它支持多碟盘混音、耳机预听、节拍同步、热切点、循环、效果器、自动混音、录音和直播，也支持 MIDI/HID 控制器。原始项目说明见 [README.md](README.md)，完整开发流程见 [CONTRIBUTING.md](CONTRIBUTING.md)。
+[Mixxx] 是一款自由、开源的 DJ 软件，提供现场混音所需的工具，可在 GNU/Linux、Windows 和 macOS 上运行。它支持多碟盘混音、耳机预听、节拍同步、热切点、循环、效果器、自动混音、录音和直播，也支持 MIDI/HID 控制器。
+
+## 快速开始
+
+1. 现场演出请[下载最新稳定版][download-stable]。
+2. 想试用新功能或参与测试，请[下载开发版][download-testing]。
+3. 想体验开发中的最新改动，可以克隆仓库：`git clone https://github.com/mixxxdj/mixxx.git`
+
+## 问题跟踪
+
+Mixxx 团队使用 [GitHub Issues][issues] 管理开发工作。发现缺陷或想提功能建议，可以[在 GitHub 上报告][fileabug]。想参与开发，可以从[入门缺陷列表][easybugs]认领一个问题。
+
+## 构建 Mixxx
+
+构建说明、代码风格和拉取请求流程见[贡献指南（简体中文）](CONTRIBUTING.zh-CN.md)和 [CONTRIBUTING.md](CONTRIBUTING.md)。关于本地汉化包，另见下文的[安装和切换语言](#安装和切换语言)与[重新构建 Apple Silicon DMG](#重新构建-apple-silicon-dmg)。
+
+## 文档
+
+使用 Mixxx 时，可以参考：
+
+- [Mixxx 使用手册][manual]
+- [Mixxx Wiki][wiki]
+- [硬件兼容性][Hardware Compatibility]
+- [制作皮肤][Creating Skins]
+
+### 仓库简体中文文档索引
+
+| 文档 | 简体中文版 | 英文原文 |
+| --- | --- | --- |
+| 贡献指南 | [简体中文](CONTRIBUTING.zh-CN.md) | [英文](CONTRIBUTING.md) |
+| 行为准则 | [简体中文](CODE_OF_CONDUCT.zh-CN.md) | [英文](CODE_OF_CONDUCT.md) |
+| 更新日志 | [简体中文](CHANGELOG.zh-CN.md) | [英文](CHANGELOG.md) |
+| 打包证书与密钥轮换 | [简体中文](packaging/certificates/README.zh-CN.md) | [英文](packaging/certificates/README.md) |
+| Flatpak 构建、打包与安装 | [简体中文](packaging/flatpak/README.zh-CN.md) | [英文](packaging/flatpak/README.md) |
+| 渲染图架构 | [简体中文](src/rendergraph/README.zh-CN.md) | [英文](src/rendergraph/README) |
+| 渲染图着色器 | [简体中文](src/rendergraph/shaders/README.zh-CN.md) | [英文](src/rendergraph/shaders/README.md) |
+| 开发辅助工具 | [简体中文](tools/README.zh-CN.md) | [英文](tools/README) |
+
+## 翻译
+
+欢迎把 Mixxx 翻译成更多语言，并协助更新和校对现有译文。
+
+- [协助翻译内容][Help translate content]
+- [Mixxx 国际化 Wiki][Mixxx i18n wiki]
+- [Mixxx 本地化论坛][Mixxx localization forum]
+- [本地汉化术语](#本次汉化覆盖范围)
+
+## 社区
+
+Mixxx 汇集了开发者、DJ 和艺术家。可以通过以下途径关注开发与社区动态：
+
+- 到 [Zulip][zulip] 与大家交流。
+- 在 [Mastodon]、[Bluesky] 和 [Facebook] 关注我们。
+- 订阅 [Mixxx 博客][blog]。
+- 在 [Mixxx 论坛][discourse] 发帖。
+
+## 许可证
+
+Mixxx 基于 GPLv2 发布。许可证全文见 [LICENSE](LICENSE)。
 
 ## 安装和切换语言
 
@@ -58,4 +123,24 @@ cpack --config build-arm64/CPackConfig.cmake -G DragNDrop -B build-arm64/dist
 
 产物位于 `build-arm64/dist/`。可用 `hdiutil verify` 校验镜像完整性；挂载后用 `lipo -archs` 确认 `Mixxx.app/Contents/MacOS/Mixxx` 是 `arm64`。实际提交前，应按仓库要求用真实 DJ 设备测试后再由开发者本人提交。
 
-> 本文由 AI 助手自主生成。
+[mixxx]: https://mixxx.org
+[download-stable]: https://mixxx.org/download/#stable
+[download-testing]: https://mixxx.org/download/#testing
+[issues]: https://github.com/mixxxdj/mixxx/issues
+[fileabug]: https://github.com/mixxxdj/mixxx/issues/new/choose
+[mastodon]: https://floss.social/@mixxx
+[Bluesky]: https://bsky.app/profile/mixxx.bsky.social
+[facebook]: https://www.facebook.com/pages/Mixxx-DJ-Software/21723485212
+[blog]: https://mixxx.org/news/
+[manual]: https://manual.mixxx.org/
+[wiki]: https://github.com/mixxxdj/mixxx/wiki
+[easybugs]: https://github.com/mixxxdj/mixxx/issues?q=is%3Aopen+is%3Aissue+label%3Aeasy
+[creating skins]: https://mixxx.org/wiki/doku.php/Creating-Skins
+[help translate content]: https://explore.transifex.com/mixxx-dj-software/
+[Mixxx i18n wiki]: https://github.com/mixxxdj/mixxx/wiki/Internationalization
+[Mixxx localization forum]: https://mixxx.discourse.group/c/translation/13
+[hardware compatibility]: https://manual.mixxx.org/2.3/en/hardware/manuals.html
+[zulip]: https://mixxx.zulipchat.com/
+[discourse]: https://mixxx.discourse.group/
+
+> 本简体中文版由 AI 生成。[英文原文](README.md)；项目说明如有出入，以英文原文为准。本地汉化包说明为中文版补充内容。

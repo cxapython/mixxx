@@ -147,7 +147,7 @@ Category {
     }
 
     label: qsTranslate("SkinLabels", "Sound hardware")
-    tabs: ["engine", "delays", "stats"]
+    tabs: [qsTranslate("SkinLabels", "Engine"), qsTranslate("SkinLabels", "Delays"), qsTranslate("SkinLabels", "Stats")]
 
     Component.onCompleted: {
         load();
@@ -248,6 +248,7 @@ Category {
                                 RatioChoice {
                                     id: mainMixEnabled
 
+                                    optionLabels: [qsTranslate("SkinLabels", "On"), qsTranslate("SkinLabels", "Off")]
                                     options: ["on", "off"]
                                     selected: options[mainEnabled.value ? 0 : 1]
 
@@ -271,6 +272,7 @@ Category {
                                     id: mainOutputMode
 
                                     maxWidth: tabSection.width * 0.18
+                                    optionLabels: [qsTr("Mono"), qsTr("Stereo")]
                                     options: ["mono", "stereo"]
                                     selected: options[monoMix.value ? 0 : 1]
 
@@ -294,6 +296,7 @@ Category {
                                     id: soundClock
 
                                     maxWidth: tabSection.width * 0.28
+                                    optionLabels: [qsTr("Sound card"), qsTr("Network")]
                                     options: ["soundcard", "network"]
 
                                     onSelectedChanged: {

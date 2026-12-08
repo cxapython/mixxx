@@ -16,12 +16,12 @@
     <NumberStates>2</NumberStates>
     <State>
       <Number>0</Number>
-      <Text>&#9675; <Variable name="text"/></Text>
+      <Text>&#9675; <Variable name="text" translate="true"/></Text>
       <Alignment>left</Alignment>
     </State>
     <State>
       <Number>1</Number>
-      <Text>&#9679; <Variable name="text"/></Text>
+      <Text>&#9679; <Variable name="text" translate="true"/></Text>
       <Alignment>left</Alignment>
     </State>
     <Connection>

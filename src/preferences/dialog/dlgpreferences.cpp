@@ -41,6 +41,7 @@
 
 #include "preferences/dialog/dlgprefbeats.h"
 #include "preferences/dialog/dlgprefkey.h"
+#include "preferences/dialog/dlgprefkeyboard.h"
 #include "preferences/dialog/dlgprefrecord.h"
 #include "preferences/dialog/dlgprefreplaygain.h"
 
@@ -62,6 +63,7 @@ DlgPreferences::DlgPreferences(
         std::shared_ptr<EffectsManager> pEffectsManager,
         std::shared_ptr<SettingsManager> pSettingsManager,
         std::shared_ptr<Library> pLibrary,
+        std::shared_ptr<KeyboardEventFilter> pKeyboard,
         bool includeWaveformPreferences)
         : m_allPages(),
           m_pConfig(pSettingsManager->settings()),
@@ -122,6 +124,11 @@ DlgPreferences::DlgPreferences(
                           new QTreeWidgetItem(contentsTreeWidget, QTreeWidgetItem::Type)),
             tr("Library"),
             "ic_preferences_library.svg");
+
+    addPageWidget(PreferencesPage(new DlgPrefKeyboard(this, std::move(pKeyboard)),
+                          new QTreeWidgetItem(contentsTreeWidget, QTreeWidgetItem::Type)),
+            tr("Keyboard Shortcuts"),
+            "ic_preferences_controllers.svg");
 
     QTreeWidgetItem* pControllerRootItem =
             new QTreeWidgetItem(contentsTreeWidget, QTreeWidgetItem::Type);

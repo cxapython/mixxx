@@ -217,14 +217,19 @@ Rectangle {
         let deviceNameDuplicate = {};
         for (let device of devices) {
             let [cardName, deviceName] = root.friendlyName(api, device.displayName);
-            cardName = !cardName ? "Unnamed card" : cardName;
-            deviceName = !deviceName ? "Default" : deviceName;
+            const cardLabel = cardName || qsTr("Unnamed card");
+            const deviceLabel = deviceName || qsTr("Default");
+            cardName = cardName || "Unnamed card";
+            deviceName = deviceName || "Default";
+            let label = deviceLabel;
             console.log(`cardName=${cardName},deviceName=${deviceName}`);
             if (cards[cardName] === undefined) {
                 cards[cardName] = {
+                    label: cardLabel,
                     gateways: {
                         [deviceName]: {
                             name: deviceName,
+                            label: label,
                             node: existing[cardName]?.gateways?.[deviceName]?.node ?? null,
                             device: device,
                             channels: device.channelCount
@@ -245,11 +250,14 @@ Rectangle {
                 } else {
                     deviceNameDuplicate[cardName][deviceName] = (deviceNameDuplicate[cardName][deviceName] ?? 0) + 1;
                 }
-                deviceName = `${deviceName} #${deviceNameDuplicate[cardName][deviceName] + 1}`;
+                const number = deviceNameDuplicate[cardName][deviceName] + 1;
+                label = qsTr("%1 #%2").arg(deviceLabel).arg(number);
+                deviceName = `${deviceName} #${number}`;
             }
 
             cards[cardName].gateways[deviceName] = {
                 name: deviceName,
+                label: label,
                 node: existing[cardName]?.gateways?.[deviceName]?.node ?? null,
                 device: device,
                 channels: device.channelCount
@@ -409,6 +417,7 @@ Rectangle {
                             for (; channel < item.channels && channel <= maxChannelPerInput; channel += 2) {
                                 channels.push({
                                     name: item.name,
+                                    label: item.label,
                                     address: item.address,
                                     channels: [channel, channel + 1],
                                     type: "source",
@@ -424,7 +433,7 @@ Rectangle {
                         return channels;
                     }
                     group: "external"
-                    name: modelData
+                    name: root.inputs[modelData]?.label ?? modelData
                     width: ListView.view.width
 
                     onConnect: point => root.entityOnConnect(point)
@@ -474,8 +483,9 @@ Rectangle {
                 RatioChoice {
                     id: modeChoice
 
+                    optionLabels: [qsTranslate("SkinLabels", "Simple"), !root.hiddenConnections ? qsTr("Advanced") : qsTr("Advanced (!)"), qsTr("Legacy")]
                     options: ["simple", !root.hiddenConnections ? "advanced" : "advanced (!)", "legacy"]
-                    tooltips: !root.hiddenConnections ? [] : [null, `${root.hiddenConnections} connection${root.hiddenConnections > 1 ? 's' : ''} hidden\nUse the advanced mode to view them`, null]
+                    tooltips: !root.hiddenConnections ? [] : [null, qsTr("Hidden connections: %1\nUse advanced mode to view them").arg(root.hiddenConnections), null]
 
                     onOptionsChanged: {
                         if (modeChoice.selected?.startsWith("advanced")) {
@@ -495,8 +505,9 @@ Rectangle {
 
                     maxWidth: mainCanvas.width < 560 ? 200 : 400
                     normalizedWidth: false
+                    optionLabels: [qsTr("Experimental"), qsTr("Default"), qsTr("Disabled")]
                     options: ["experimental", "default", "disabled"]
-                    tooltips: ["No delay", "Long delay", "Short delay"]
+                    tooltips: [qsTr("No delay"), qsTr("Long delay"), qsTr("Short delay")]
 
                     onSelectedChanged: {
                         root.hasChanges = true;
@@ -564,6 +575,7 @@ Rectangle {
                             for (; channel < item.channels && channel <= maxChannelPerOutput; channel += 2) {
                                 channels.push({
                                     name: item.name,
+                                    label: item.label,
                                     address: item.address,
                                     channels: [channel, channel + 1],
                                     type: "sink"
@@ -578,7 +590,7 @@ Rectangle {
                         return channels;
                     }
                     group: "external"
-                    name: modelData
+                    name: root.outputs[modelData]?.label ?? modelData
                     width: ListView.view.width
 
                     onConnect: point => root.entityOnConnect(point)
@@ -633,18 +645,20 @@ Rectangle {
             advanced: root.mode == AudioRouter.Mode.Advanced
             gateways: [
                 {
+                    label: qsTranslate("SkinLabels", "Output"),
                     name: "Output",
                     type: "source",
                     advanced: true
                 },
                 {
+                    label: qsTranslate("SkinLabels", "Vinyl Control"),
                     name: "Vinyl Control",
                     type: "sink",
                     advanced: true
                 }
             ]
             group: "internal"
-            name: `Deck ${index + 1}`
+            name: qsTr("Deck %1").arg(index + 1)
             visible: root.mode != AudioRouter.Mode.Legacy
             x: root.width / (root.mode == AudioRouter.Mode.Advanced ? 4 : 5)
             y: (root.height / 5) * (1 + index) - implicitHeight / 2
@@ -674,36 +688,43 @@ Rectangle {
                 type: "source"
             },
             {
+                label: qsTranslate("SkinLabels", "Main"),
                 name: "Main",
                 type: "source",
                 required: true
             },
             {
+                label: qsTranslate("SkinLabels", "Booth"),
                 name: "Booth",
                 type: "source"
             },
             {
+                label: qsTr("Left Bus"),
                 name: "Left Bus",
                 type: "source",
                 advanced: true
             },
             {
+                label: qsTr("Center Bus"),
                 name: "Center Bus",
                 type: "source",
                 advanced: true
             },
             {
+                label: qsTr("Right Bus"),
                 name: "Right Bus",
                 type: "source",
                 advanced: true
             },
             {
+                label: qsTr("Auxiliary"),
                 name: "Auxiliary",
                 type: "sink",
                 instances: 4,
                 advanced: true
             },
             {
+                label: qsTr("Microphone"),
                 name: "Microphone",
                 type: "sink",
                 instances: 4,
@@ -712,7 +733,7 @@ Rectangle {
         ]
         group: "internal"
         handleSource.vertical: mixer.height < root.height * 0.75
-        name: "Mixer"
+        name: qsTranslate("SkinLabels", "Mixer")
         visible: root.mode != AudioRouter.Mode.Legacy
         x: root.width / 2
         y: Math.max(root.height / 16, root.height / (root.mode == AudioRouter.Mode.Advanced ? 3 : 2) - implicitHeight / 2)
@@ -789,6 +810,7 @@ Rectangle {
 
         gateways: [
             {
+                label: qsTr("Alternative input"),
                 name: "Alternative input",
                 type: "sink"
             }
@@ -796,7 +818,7 @@ Rectangle {
         group: "internal"
         handleSink.vertical: true
         metaType: "sink"
-        name: "Record/Broadcast"
+        name: qsTr("Record/Broadcast")
         visible: root.mode == AudioRouter.Mode.Advanced
         x: root.width / 5 * 3
         y: root.height / 5 * 4 - implicitHeight / 2

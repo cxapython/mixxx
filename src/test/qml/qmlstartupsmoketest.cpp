@@ -5,9 +5,14 @@
 #include <QEvent>
 #include <QFile>
 #include <QFileDialog>
+#include <QQmlComponent>
+#include <QQuickItem>
+#include <QQuickView>
 #include <QString>
 #include <QTemporaryDir>
+#include <QTest>
 #include <QTimer>
+#include <QTranslator>
 #include <memory>
 #include <ostream>
 #include <string>
@@ -134,5 +139,79 @@ INSTANTIATE_TEST_SUITE_P(
         [](const testing::TestParamInfo<QmlSkin>& info) {
             return std::string(info.param.name);
         });
+
+QQuickItem* findVisibleText(QQuickItem* item, const QString& text) {
+    for (auto* child : item->childItems()) {
+        if (child->isVisible()) {
+            if (child->property("text").toString() == text) {
+                return child;
+            }
+            if (auto* match = findVisibleText(child, text)) {
+                return match;
+            }
+        }
+    }
+    return nullptr;
+}
+
+using QmlSettingsTest = MixxxTest;
+
+TEST_F(QmlSettingsTest, LocalizedChoicesUseOriginalValues) {
+    QTranslator translator;
+    ASSERT_TRUE(translator.load(QStringLiteral("mixxx_zh_CN"),
+            config()->getResourcePath() + QStringLiteral("translations")));
+    ASSERT_TRUE(application()->installTranslator(&translator));
+
+    QQuickView view;
+    QQmlComponent component(view.engine());
+    const auto baseUrl = QUrl::fromLocalFile(
+            QStringLiteral(RESOURCE_FOLDER "/qml/RatioChoiceTest.qml"));
+    component.setData(R"(
+        import QtQuick
+        import "Settings" as Settings
+        Item {
+            width: 500
+            height: 140
+            Settings.RatioChoice {
+                objectName: "choice"
+                anchors.centerIn: parent
+                options: ["mono", "stereo"]
+                optionLabels: [qsTranslate("SoundHardware", "Mono"),
+                    qsTranslate("SoundHardware", "Stereo")]
+            }
+        }
+    )", baseUrl);
+    ASSERT_TRUE(component.isReady()) << qPrintable(component.errorString());
+    view.setContent(baseUrl, &component, component.create());
+    ASSERT_TRUE(view.rootObject());
+    auto* choice = view.rootObject()->findChild<QQuickItem*>(QStringLiteral("choice"));
+    ASSERT_TRUE(choice);
+    view.show();
+    QCoreApplication::processEvents();
+
+    const auto click = [&view](QQuickItem* item) {
+        const QPointF center(item->width() / 2, item->height() / 2);
+        QTest::mouseClick(&view, Qt::LeftButton, Qt::NoModifier,
+                item->mapToScene(center).toPoint());
+    };
+    const QString mono = QStringLiteral("单声道");
+    const QString stereo = QStringLiteral("立体声");
+    EXPECT_QSTRING_EQ(QStringLiteral("mono"), choice->property("selected").toString());
+    ASSERT_TRUE(findVisibleText(choice, mono));
+    auto* stereoOption = findVisibleText(choice, stereo);
+    ASSERT_TRUE(stereoOption);
+    click(stereoOption);
+    EXPECT_QSTRING_EQ(QStringLiteral("stereo"), choice->property("selected").toString());
+
+    ASSERT_TRUE(choice->setProperty("maxWidth", 1));
+    QCoreApplication::processEvents();
+    ASSERT_TRUE(findVisibleText(choice, stereo));
+    ASSERT_FALSE(findVisibleText(choice, mono));
+    auto* previousOption = findVisibleText(choice, QStringLiteral("<"));
+    ASSERT_TRUE(previousOption);
+    click(previousOption);
+    EXPECT_QSTRING_EQ(QStringLiteral("mono"), choice->property("selected").toString());
+    EXPECT_TRUE(findVisibleText(choice, mono));
+}
 
 } // namespace

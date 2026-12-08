@@ -376,6 +376,7 @@ Category {
                                                     anchors.centerIn: parent
                                                     inactiveColor: Theme.darkGray4
                                                     normalizedWidth: false
+                                                    optionLabels: [qsTr("Keep tracks"), qsTr("Hide tracks"), qsTr("Purge tracks")]
                                                     options: ["keep tracks", "hide tracks", "purge tracks"]
                                                     selected: null
                                                     visible: removeButton.confirming
@@ -408,16 +409,20 @@ Category {
                                                 font.weight: Font.Medium
                                                 text: {
                                                     if (modelData.relink) {
-                                                        return qsTr(`Save to relink to ${modelData.relink}`);
+                                                        return qsTr("Save to relink to %1").arg(modelData.relink);
                                                     } else if (modelData.deleting !== undefined) {
-                                                        let action = {
-                                                            0: qsTr("keep already imported tracks"),
-                                                            1: qsTr("hide imported tracks"),
-                                                            2: qsTr("purge imported tracks")
-                                                        }[modelData.deleting] || 'perform an unknown action';
-                                                        return qsTr(`Save to delete and ${action}`);
+                                                        switch (modelData.deleting) {
+                                                        case Mixxx.Library.KeepTracks:
+                                                            return qsTr("Save to remove the folder and keep imported tracks");
+                                                        case Mixxx.Library.HideTracks:
+                                                            return qsTr("Save to remove the folder and hide imported tracks");
+                                                        case Mixxx.Library.PurgeTracks:
+                                                            return qsTr("Save to remove the folder and purge imported tracks");
+                                                        default:
+                                                            return qsTr("Save to remove the folder");
+                                                        }
                                                     } else if (modelData.trackCount !== undefined && modelData.totalMinute !== undefined) {
-                                                        return qsTr(`${modelData.trackCount} tracks, ${modelData.totalMinute} minutes`);
+                                                        return qsTr("%1 tracks, %2 minutes").arg(modelData.trackCount).arg(modelData.totalMinute);
                                                     } else {
                                                         return qsTr('Save to import new folder');
                                                     }
@@ -451,7 +456,7 @@ Category {
                                 }
                                 Connections {
                                     function onProgress(currentPath) {
-                                        scanProgress.text = qsTr(`File scanning: ${currentPath}`);
+                                        scanProgress.text = qsTr("File scanning: %1").arg(currentPath);
                                     }
 
                                     target: Mixxx.Library.scanner
@@ -523,6 +528,7 @@ Category {
 
                                             inactiveColor: Theme.darkGray4
                                             maxWidth: parent.width * 0.5
+                                            optionLabels: [qsTranslate("SkinLabels", "On"), qsTranslate("SkinLabels", "Off")]
                                             options: ["on", "off"]
                                             selected: modelData.enabled ? "on" : "off"
 
@@ -602,6 +608,7 @@ Category {
 
                                     inactiveColor: Theme.darkGray4
                                     maxWidth: parent.width * 0.5
+                                    optionLabels: [qsTranslate("SkinLabels", "On"), qsTranslate("SkinLabels", "Off")]
                                     options: ["on", "off"]
 
                                     onSelectedChanged: root.dirty = true
@@ -631,6 +638,7 @@ Category {
 
                                     inactiveColor: Theme.darkGray4
                                     maxWidth: parent.width * 0.5
+                                    optionLabels: [qsTranslate("SkinLabels", "On"), qsTranslate("SkinLabels", "Off")]
                                     options: ["on", "off"]
 
                                     onSelectedChanged: root.dirty = true
@@ -660,6 +668,7 @@ Category {
 
                                     inactiveColor: Theme.darkGray4
                                     maxWidth: parent.width * 0.5
+                                    optionLabels: [qsTranslate("SkinLabels", "On"), qsTranslate("SkinLabels", "Off")]
                                     options: ["on", "off"]
 
                                     onSelectedChanged: root.dirty = true
@@ -847,6 +856,7 @@ Category {
 
                                     inactiveColor: Theme.darkGray4
                                     maxWidth: parent.width * 0.5
+                                    optionLabels: [qsTranslate("SkinLabels", "On"), qsTranslate("SkinLabels", "Off")]
                                     options: ["on", "off"]
 
                                     onSelectedChanged: root.dirty = true
@@ -876,6 +886,7 @@ Category {
 
                                     inactiveColor: Theme.darkGray4
                                     maxWidth: parent.width * 0.5
+                                    optionLabels: [qsTranslate("SkinLabels", "On"), qsTranslate("SkinLabels", "Off")]
                                     options: ["on", "off"]
 
                                     onSelectedChanged: root.dirty = true

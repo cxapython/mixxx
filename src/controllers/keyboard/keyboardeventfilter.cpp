@@ -414,10 +414,9 @@ void KeyboardEventFilter::registerMenuBarActionSetShortcut(QAction* pAction,
                           << cfgKey << "- Ignoring";
         return;
     }
-    // TODO Allow clearing the shortcut so it can be used for something else ??
     CfgkeyAndShortcut cfgKeyShortcut(cfgKey, defaultShortcut);
     m_menuBarActions.emplace(pAction, cfgKeyShortcut);
-    const QKeySequence ks = safeKeySequence(m_pKbdConfig->getValue(cfgKey, defaultShortcut));
+    const QKeySequence ks = safeKeySequence(configuredShortcut(cfgKey, defaultShortcut));
     pAction->setShortcut(ks);
     pAction->setShortcutContext(Qt::ApplicationShortcut);
 }
@@ -438,7 +437,7 @@ void KeyboardEventFilter::updateMenuBarActionShortcuts() {
                               << cfgKeyShortcut.cfgKey << "- Ignoring";
             continue;
         }
-        const QString keyStr = m_pKbdConfig->getValue(
+        const QString keyStr = configuredShortcut(
                 cfgKeyShortcut.cfgKey, cfgKeyShortcut.defaultShortcut);
         const QKeySequence ks = safeKeySequence(keyStr);
         pAction->setShortcut(ks);
@@ -454,6 +453,25 @@ void KeyboardEventFilter::reloadKeyboardConfig() {
     emit keyboardConfigReloaded();
 }
 
+QString KeyboardEventFilter::customMappingFilePath() const {
+    return mappingFilePath(m_pConfig->getSettingsPath(), QStringLiteral("Custom"));
+}
+
+QString KeyboardEventFilter::defaultMappingFilePath() const {
+    const QString keyboardDir = QDir(m_pConfig->getResourcePath()).filePath(QStringLiteral("keyboard"));
+    const QString localized = mappingFilePath(keyboardDir, m_locale.name());
+    if (QFile::exists(localized)) {
+        return localized;
+    }
+    const QString fallback = mappingFilePath(keyboardDir, QStringLiteral("en_US"));
+    return QFile::exists(fallback) ? fallback : QString();
+}
+
+QString KeyboardEventFilter::configuredShortcut(const ConfigKey& key, const QString& fallback) {
+    m_menuShortcutDefaults.insert(key, fallback);
+    return m_pKbdConfig->exists(key) ? m_pKbdConfig->getValueString(key) : fallback;
+}
+
 void KeyboardEventFilter::createKeyboardConfig() {
     kLogger.debug() << "createKeyboardConfig";
     // Remove the previously watched file.
@@ -461,26 +479,12 @@ void KeyboardEventFilter::createKeyboardConfig() {
     // to the built-in default mapping.
     m_autoReloader.clear();
 
-    // Check first in user's Mixxx directory
-    QString keyboardFile = mappingFilePath(m_pConfig->getSettingsPath(), QStringLiteral("Custom"));
-    if (QFile::exists(keyboardFile)) {
-        kLogger.debug() << "Found and will use custom keyboard mapping" << keyboardFile;
+    const QString customFile = customMappingFilePath();
+    const QString keyboardFile = QFile::exists(customFile) ? customFile : defaultMappingFilePath();
+    if (keyboardFile.isEmpty()) {
+        kLogger.warning() << "No mapping file found, starting without shortcuts";
     } else {
-        // check if a default keyboard exists
-        const QString resourcePath = m_pConfig->getResourcePath();
-        keyboardFile = QString(resourcePath).append("keyboard/");
-        keyboardFile += m_locale.name();
-        keyboardFile += ".kbd.cfg";
-        if (QFile::exists(keyboardFile)) {
-            kLogger.debug() << "Found and will use default keyboard mapping" << keyboardFile;
-        } else {
-            kLogger.debug() << keyboardFile << " not found, trying en_US.kbd.cfg";
-            keyboardFile = mappingFilePath(resourcePath, QStringLiteral("en_US"));
-            if (!QFile::exists(keyboardFile)) {
-                kLogger.warning() << keyboardFile << " not found, starting without shortcuts";
-                keyboardFile = "";
-            }
-        }
+        kLogger.debug() << "Loading keyboard mapping" << keyboardFile;
     }
     if (!keyboardFile.isEmpty()) {
         // Watch the loaded file for changes.

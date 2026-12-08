@@ -25,11 +25,11 @@ Category {
         case GraphicsInfo.Vulkan:
             return "Vulkan";
         case GraphicsInfo.Software:
-            return "Software";
+            return qsTr("Software");
         case GraphicsInfo.Null:
-            return "Null";
+            return qsTr("Null");
         default:
-            return "Unknown";
+            return qsTr("Unknown");
         }
     }
     readonly property list<int> waveformTypes: [Mixxx.WaveformDisplay.Type.Simple, Mixxx.WaveformDisplay.Type.Filtered, Mixxx.WaveformDisplay.Type.HSV, Mixxx.WaveformDisplay.Type.RGB, Mixxx.WaveformDisplay.Type.Stacked]
@@ -192,6 +192,7 @@ Category {
                 RatioChoice {
                     id: overviewStereoInput
 
+                    optionLabels: [qsTranslate("SkinLabels", "On"), qsTranslate("SkinLabels", "Off")]
                     options: ["on", "off"]
 
                     onSelectedChanged: root.markDirty()
@@ -206,6 +207,7 @@ Category {
                 RatioChoice {
                     id: overviewMinuteMarkersInput
 
+                    optionLabels: [qsTranslate("SkinLabels", "On"), qsTranslate("SkinLabels", "Off")]
                     options: ["on", "off"]
 
                     onSelectedChanged: root.markDirty()
@@ -220,6 +222,7 @@ Category {
                 RatioChoice {
                     id: overviewScalingInput
 
+                    optionLabels: [qsTr("Normalize"), qsTr("Global gain")]
                     options: ["normalize", "global gain"]
 
                     onSelectedChanged: root.markDirty()
@@ -267,6 +270,7 @@ Category {
                 RatioChoice {
                     id: waveformEnabledInput
 
+                    optionLabels: [qsTranslate("SkinLabels", "On"), qsTranslate("SkinLabels", "Off")]
                     options: ["on", "off"]
 
                     onSelectedChanged: root.markDirty()
@@ -293,6 +297,7 @@ Category {
                 RatioChoice {
                     id: zoomSynchronizationInput
 
+                    optionLabels: [qsTranslate("SkinLabels", "On"), qsTranslate("SkinLabels", "Off")]
                     options: ["on", "off"]
 
                     onSelectedChanged: root.markDirty()
@@ -396,6 +401,7 @@ Category {
                     id: splitStereoSignalInput
 
                     enabled: waveformTypeInput.currentIndex === 3
+                    optionLabels: [qsTranslate("SkinLabels", "On"), qsTranslate("SkinLabels", "Off")]
                     options: ["on", "off"]
 
                     onSelectedChanged: root.markDirty()
@@ -417,6 +423,7 @@ Category {
                     id: highDetailInput
 
                     enabled: false
+                    optionLabels: [qsTranslate("SkinLabels", "On"), qsTranslate("SkinLabels", "Off")]
                     options: ["on", "off"]
 
                     onSelectedChanged: root.markDirty()
@@ -437,6 +444,7 @@ Category {
                 RatioChoice {
                     id: untilMarkShowBeatsInput
 
+                    optionLabels: [qsTranslate("SkinLabels", "On"), qsTranslate("SkinLabels", "Off")]
                     options: ["on", "off"]
 
                     onSelectedChanged: root.markDirty()
@@ -451,6 +459,7 @@ Category {
                 RatioChoice {
                     id: untilMarkShowTimeInput
 
+                    optionLabels: [qsTranslate("SkinLabels", "On"), qsTranslate("SkinLabels", "Off")]
                     options: ["on", "off"]
 
                     onSelectedChanged: root.markDirty()
@@ -511,6 +520,7 @@ Category {
                 RatioChoice {
                     id: stemReorderInput
 
+                    optionLabels: [qsTranslate("SkinLabels", "On"), qsTranslate("SkinLabels", "Off")]
                     options: ["on", "off"]
 
                     onSelectedChanged: root.markDirty()
@@ -525,6 +535,7 @@ Category {
                 RatioChoice {
                     id: stemDisplayModeInput
 
+                    optionLabels: [qsTr("Overlap"), qsTranslate("SkinLabels", "Stacked")]
                     options: ["overlap", "stacked"]
 
                     onSelectedChanged: root.markDirty()
@@ -551,6 +562,7 @@ Category {
                 RatioChoice {
                     id: cachingInput
 
+                    optionLabels: [qsTranslate("SkinLabels", "On"), qsTranslate("SkinLabels", "Off")]
                     options: ["on", "off"]
 
                     onSelectedChanged: root.markDirty()
@@ -565,6 +577,7 @@ Category {
                 RatioChoice {
                     id: generateWithAnalysisInput
 
+                    optionLabels: [qsTranslate("SkinLabels", "On"), qsTranslate("SkinLabels", "Off")]
                     options: ["on", "off"]
 
                     onSelectedChanged: root.markDirty()
@@ -605,8 +618,8 @@ Category {
                 Layout.fillWidth: true
                 color: Theme.white
                 text: Mixxx.Config.waveformAverageFrameRate > 0
-                        ? "Average frame rate: " + Number(Mixxx.Config.waveformAverageFrameRate).toFixed(2) + " fps"
-                        : "Average frame rate: Measuring…"
+                        ? qsTr("Average frame rate: %1 fps").arg(Number(Mixxx.Config.waveformAverageFrameRate).toFixed(2))
+                        : qsTr("Average frame rate: Measuring…")
             }
             Text {
                 Layout.fillWidth: true

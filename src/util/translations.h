@@ -13,22 +13,29 @@ namespace mixxx {
 
 class Translations {
   public:
+    static ConfigKey localeConfigKey() {
+        return ConfigKey("[Config]", "Locale");
+    }
+
+    static QString defaultLocaleName() {
+        return QStringLiteral("zh_CN");
+    }
+
+    static QString localeName(const UserSettings& config, const QString& cmdlineLocale = {}) {
+        if (!cmdlineLocale.isEmpty()) {
+            return cmdlineLocale;
+        }
+        const auto key = localeConfigKey();
+        return config.exists(key) ? config.getValueString(key) : defaultLocaleName();
+    }
+
     static void initializeTranslations(UserSettingsPointer pConfig,
             QCoreApplication* pApp,
             const QString& cmdlineLocaleString) {
         const QString translationsPath =
                 pConfig->getResourcePath() + QStringLiteral("translations/");
 
-        // Set the default locale, if specified via command line or config
-        // file. If neither is the case, the default locale will be the
-        // system's locale.
-        QString customLocaleString;
-        if (!cmdlineLocaleString.isEmpty()) {
-            customLocaleString = cmdlineLocaleString;
-        } else {
-            customLocaleString = pConfig->getValue(
-                    ConfigKey("[Config]", "Locale"), QString());
-        }
+        const QString customLocaleString = localeName(*pConfig, cmdlineLocaleString);
 
         if (!customLocaleString.isEmpty()) {
             const QLocale customLocale = QLocale(customLocaleString);

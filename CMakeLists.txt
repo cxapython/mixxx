@@ -1642,6 +1642,7 @@ add_library(
   src/preferences/dialog/dlgprefinterfacedlg.ui
   src/preferences/dialog/dlgprefkey.cpp
   src/preferences/dialog/dlgprefkeydlg.ui
+  src/preferences/dialog/dlgprefkeyboard.cpp
   src/preferences/dialog/dlgpreflibrary.cpp
   src/preferences/dialog/dlgpreflibrarydlg.ui
   src/preferences/dialog/dlgprefmixer.cpp
@@ -3067,6 +3068,7 @@ if(BUILD_TESTING)
     src/test/imageutils_test.cpp
     src/test/indexrange_test.cpp
     src/test/itunesxmlimportertest.cpp
+    src/test/keyboardpreferences_test.cpp
     src/test/keyfactorytest.cpp
     src/test/keyutilstest.cpp
     src/test/lcstest.cpp
@@ -3120,6 +3122,7 @@ if(BUILD_TESTING)
     src/test/tracknumberstest.cpp
     src/test/trackreftest.cpp
     src/test/trackupdate_test.cpp
+    src/test/translations_test.cpp
     src/test/uuid_test.cpp
     src/test/wbatterytest.cpp
     src/test/wpushbutton_test.cpp

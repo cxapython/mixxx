@@ -65,6 +65,119 @@ Are you sure you want to load a new track?</source>
     </message>
 </context>
 <context>
+    <name>AudioEntity</name>
+    <message>
+        <location filename="../../res/qml/Settings/AudioEntity.qml" line="160"/>
+        <source>Ch %1 - %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>AudioRouter</name>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="221"/>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="508"/>
+        <source>Default</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="220"/>
+        <source>Unnamed card</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="254"/>
+        <source>%1 #%2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="486"/>
+        <source>Advanced</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="486"/>
+        <source>Advanced (!)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="486"/>
+        <source>Legacy</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="488"/>
+        <source>Hidden connections: %1
+Use advanced mode to view them</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="508"/>
+        <source>Experimental</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="508"/>
+        <source>Disabled</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="510"/>
+        <source>No delay</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="510"/>
+        <source>Long delay</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="510"/>
+        <source>Short delay</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="661"/>
+        <source>Deck %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="702"/>
+        <source>Left Bus</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="708"/>
+        <source>Center Bus</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="714"/>
+        <source>Right Bus</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="720"/>
+        <source>Auxiliary</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="727"/>
+        <source>Microphone</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="813"/>
+        <source>Alternative input</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="821"/>
+        <source>Record/Broadcast</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>AutoDJFeature</name>
     <message>
         <location filename="../../src/library/autodj/autodjfeature.cpp" line="73"/>
@@ -3714,6 +3827,41 @@ trace    - Above + Profiling messages</source>
         <source>Show all mappings...</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <location filename="../../res/qml/Settings/ControllerCard.qml" line="250"/>
+        <source>N/A</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/ControllerCard.qml" line="276"/>
+        <source>User device</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/ControllerCard.qml" line="276"/>
+        <source>Supported since %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/ControllerCard.qml" line="398"/>
+        <source>Click to set an image</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/ControllerCard.qml" line="398"/>
+        <source>Click to change the image</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/ControllerCard.qml" line="398"/>
+        <source>No visual</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/ControllerCard.qml" line="404"/>
+        <source>Images (*.png *.gif *.jpg)</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>ControllerHidReportTabsManager</name>
@@ -4046,6 +4194,16 @@ trace    - Above + Profiling messages</source>
     <message>
         <location filename="../../res/qml/Settings/ControllerSettings.qml" line="278"/>
         <source>Select a file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/ControllerSettings.qml" line="264"/>
+        <source>No file selected</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/ControllerSettings.qml" line="293"/>
+        <source>Unsupported setting of type %1</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -6921,6 +7079,614 @@ and allows you to pitch adjust them for harmonic mixing.</source>
     </message>
 </context>
 <context>
+    <name>DlgPrefKeyboard</name>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="137"/>
+        <source>Change Shortcut…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="138"/>
+        <source>Clear Shortcut</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="139"/>
+        <source>Restore Selected Default</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="142"/>
+        <source>Double-click an action to change its shortcut. Click Apply to save changes to Custom.kbd.cfg.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="147"/>
+        <source>Search actions or shortcuts…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="148"/>
+        <source>Search actions or shortcuts</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="152"/>
+        <source>Group</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="152"/>
+        <source>Action</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="152"/>
+        <source>Current</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="152"/>
+        <source>Default</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="215"/>
+        <source>Could not read %1.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="230"/>
+        <source>The shortcut file changed on disk. Reopen Preferences before applying your changes.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="237"/>
+        <source>Could not remove %1: %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="243"/>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="254"/>
+        <source>Could not save %1: %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="260"/>
+        <source>Keyboard shortcuts saved.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="277"/>
+        <source>Keyboard Shortcuts</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="292"/>
+        <source>Unassigned</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="363"/>
+        <source>Change Shortcut</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="365"/>
+        <source>Press the new key combination for %1.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="371"/>
+        <source>New shortcut</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="372"/>
+        <source>Press a key combination…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="376"/>
+        <source>Use Shortcut</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="378"/>
+        <source>Cancel</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="404"/>
+        <source>%1: %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="408"/>
+        <source>Shortcut Already Assigned</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="409"/>
+        <source>This shortcut is already assigned to:
+%1
+
+Reassign it to the selected action?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="445"/>
+        <source>Auto DJ</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="448"/>
+        <source>Menu</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="451"/>
+        <source>Library</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="454"/>
+        <source>Mixer</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="457"/>
+        <source>Microphone</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="460"/>
+        <source>Preview Deck</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="467"/>
+        <source>Deck %1 Quick Effect</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="470"/>
+        <source>Deck %1 Equalizer</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="473"/>
+        <source>Deck %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="484"/>
+        <source>Clear hotcue %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="485"/>
+        <source>Activate hotcue %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="488"/>
+        <source>Enable debugger</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="489"/>
+        <source>Edit selected item</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="490"/>
+        <source>Load track into deck 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="491"/>
+        <source>Load track into deck 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="492"/>
+        <source>Load track into deck 3</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="493"/>
+        <source>Load track into deck 4</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="494"/>
+        <source>Quit Mixxx</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="495"/>
+        <source>Create crate</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="496"/>
+        <source>Create playlist</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="497"/>
+        <source>Rescan library</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="498"/>
+        <source>Search all tracks</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="499"/>
+        <source>Search current view</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="500"/>
+        <source>Load selected track</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="501"/>
+        <source>Load and play selected track</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="502"/>
+        <source>Show basic statistics</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="503"/>
+        <source>Show experimental statistics</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="504"/>
+        <source>Show developer tools</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="505"/>
+        <source>Toggle live broadcasting</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="506"/>
+        <source>Toggle keyboard shortcuts</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="507"/>
+        <source>Toggle vinyl control for deck 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="508"/>
+        <source>Toggle vinyl control for deck 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="509"/>
+        <source>Toggle vinyl control for deck 3</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="510"/>
+        <source>Toggle vinyl control for deck 4</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="511"/>
+        <source>Open Preferences</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="512"/>
+        <source>Toggle recording</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="513"/>
+        <source>Reload skin</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="514"/>
+        <source>Maximize library</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="515"/>
+        <source>Show Auto DJ</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="516"/>
+        <source>Show cover art</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="517"/>
+        <source>Show effects</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="518"/>
+        <source>Show key wheel</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="519"/>
+        <source>Show microphone controls</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="520"/>
+        <source>Show preview deck</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="521"/>
+        <source>Show skin settings</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="522"/>
+        <source>Show vinyl controls</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="523"/>
+        <source>Seek backward</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="524"/>
+        <source>Jump backward one beat</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="525"/>
+        <source>Jump forward one beat</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="526"/>
+        <source>Beatjump backward</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="527"/>
+        <source>Beatjump forward</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="528"/>
+        <source>Activate beat loop</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="529"/>
+        <source>Hold beat loop roll</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="530"/>
+        <source>Tap tempo</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="531"/>
+        <source>Toggle EQ kill</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="532"/>
+        <source>Move crossfader left</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="533"/>
+        <source>Move crossfader left (fine)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="534"/>
+        <source>Move crossfader right</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="535"/>
+        <source>Move crossfader right (fine)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="536"/>
+        <source>CUE button</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="537"/>
+        <source>Go to cue and stop</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="538"/>
+        <source>Set cue point</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="539"/>
+        <source>Eject track</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="540"/>
+        <source>Toggle on or off</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="541"/>
+        <source>Fade to the next track</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="542"/>
+        <source>Seek forward</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="543"/>
+        <source>Double loop length</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="544"/>
+        <source>Halve loop length</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="545"/>
+        <source>Set loop start</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="546"/>
+        <source>Go to loop start</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="547"/>
+        <source>Set loop end</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="548"/>
+        <source>Go to loop end</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="549"/>
+        <source>Toggle passthrough</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="550"/>
+        <source>Toggle headphone cue</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="551"/>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="564"/>
+        <source>Play / Pause</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="552"/>
+        <source>Decrease speed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="553"/>
+        <source>Decrease speed (fine)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="554"/>
+        <source>Increase speed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="555"/>
+        <source>Increase speed (fine)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="556"/>
+        <source>Temporarily decrease speed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="557"/>
+        <source>Temporarily decrease speed (fine)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="558"/>
+        <source>Temporarily increase speed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="559"/>
+        <source>Temporarily increase speed (fine)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="560"/>
+        <source>Return to loop and stop</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="561"/>
+        <source>Toggle loop</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="562"/>
+        <source>Shuffle the queue</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="563"/>
+        <source>Skip next track</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="565"/>
+        <source>Toggle sync</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="566"/>
+        <source>Microphone talkover</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="567"/>
+        <source>Change vinyl cueing mode</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="568"/>
+        <source>Change vinyl control mode</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="569"/>
+        <source>Zoom out waveform</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="570"/>
+        <source>Reset waveform zoom</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="571"/>
+        <source>Zoom in waveform</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>DlgPrefLibrary</name>
     <message>
         <location filename="../../src/preferences/dialog/dlgpreflibrary.cpp" line="114"/>
@@ -9074,6 +9840,11 @@ Select from different types of displays for the waveform, which differ primarily
         <source>Modplug Decoder</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgpreferences.cpp" line="130"/>
+        <source>Keyboard Shortcuts</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>DlgPreferencesDlg</name>
@@ -10384,6 +11155,145 @@ Often results in higher quality beatgrids, but will not do well on tracks that h
     </message>
 </context>
 <context>
+    <name>Interface</name>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="280"/>
+        <source>All</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="300"/>
+        <source>No</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="300"/>
+        <source>While running</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="300"/>
+        <source>While playing</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1046"/>
+        <source>Elapsed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1046"/>
+        <source>Remaining</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1046"/>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1210"/>
+        <source>Both</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1130"/>
+        <source>Reject</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1130"/>
+        <source>Allow</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1130"/>
+        <source>When stopped</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1210"/>
+        <source>None</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1264"/>
+        <source>Follow soft leader</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1264"/>
+        <source>Use steady</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1300"/>
+        <source>Down</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1300"/>
+        <source>Up</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1327"/>
+        <source>Original key</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1327"/>
+        <source>Current key</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1355"/>
+        <source>Reset key</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1355"/>
+        <source>Keep key</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1381"/>
+        <source>Abrupt jump</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1381"/>
+        <source>Smooth ramping</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1629"/>
+        <source>Traditional (Coarse)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1631"/>
+        <source>Seconds</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1633"/>
+        <source>Seconds (Long)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1635"/>
+        <source>Kiloseconds</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1637"/>
+        <source>Hectoseconds</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1641"/>
+        <source>Traditional</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>KeyboardEventFilter</name>
     <message>
         <location filename="../../src/controllers/keyboard/keyboardeventfilter.cpp" line="377"/>
@@ -10770,6 +11680,56 @@ Aborting the operation to avoid library inconsistencies</source>
     <message>
         <location filename="../../res/qml/Settings/Library.qml" line="909"/>
         <source>sec</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="379"/>
+        <source>Keep tracks</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="379"/>
+        <source>Hide tracks</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="379"/>
+        <source>Purge tracks</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="412"/>
+        <source>Save to relink to %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="416"/>
+        <source>Save to remove the folder and keep imported tracks</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="418"/>
+        <source>Save to remove the folder and hide imported tracks</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="420"/>
+        <source>Save to remove the folder and purge imported tracks</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="422"/>
+        <source>Save to remove the folder</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="425"/>
+        <source>%1 tracks, %2 minutes</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="459"/>
+        <source>File scanning: %1</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -15534,6 +16494,11 @@ Button</source>
         <source>unknown</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="70"/>
+        <source>[%1] Rows</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>SoftwareWaveformWidget</name>
@@ -15584,6 +16549,26 @@ Button</source>
     <message>
         <location filename="../../res/qml/Settings/SoundHardware.qml" line="320"/>
         <source>Soundtouch</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="275"/>
+        <source>Mono</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="275"/>
+        <source>Stereo</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="299"/>
+        <source>Sound card</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="299"/>
+        <source>Network</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -20339,6 +21324,49 @@ If this is already a jump cue, swap the jump position and the cue/target positio
     <message>
         <location filename="../../src/widget/wtracktableviewheader.cpp" line="265"/>
         <source>Shuffle Tracks</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>Waveform</name>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="28"/>
+        <source>Software</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="30"/>
+        <source>Null</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="32"/>
+        <source>Unknown</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="225"/>
+        <source>Normalize</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="225"/>
+        <source>Global gain</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="538"/>
+        <source>Overlap</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="621"/>
+        <source>Average frame rate: %1 fps</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="622"/>
+        <source>Average frame rate: Measuring…</source>
         <translation type="unfinished"></translation>
     </message>
 </context>

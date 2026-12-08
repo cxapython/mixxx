@@ -67,6 +67,7 @@ namespace {
         QT_TRANSLATE_NOOP("SkinLabels", "Vinyl"),
         QT_TRANSLATE_NOOP("SkinLabels", "Vinyl Control Options"),
         QT_TRANSLATE_NOOP("SkinLabels", "mini"),
+        QT_TRANSLATE_NOOP("SkinLabels", "[%1] Rows"),
 };
 
 }  // namespace
@@ -133,21 +134,21 @@ void SkinContext::updateVariable(const QDomElement& element) {
 }
 
 QString SkinContext::variableNodeToText(const QDomElement& variableNode) const {
-    QString variableName = variableNode.attribute("name");
-    if (!variableName.isNull()) {
-        QString formatString = variableNode.attribute("format");
-        if (!formatString.isNull()) {
-            return formatString.arg(variable(variableName));
-        } else if (variableNode.nodeName() == "SetVariable") {
-            // If we are setting the variable name and we didn't get a format
-            // string then return the node text. Use nodeToString to translate
-            // embedded variable references.
-            return nodeToString(variableNode);
-        } else {
-            return variable(variableName);
-        }
+    const QString variableName = variableNode.attribute("name");
+    if (variableName.isNull()) {
+        return nodeToString(variableNode);
     }
-    return nodeToString(variableNode);
+
+    const bool translate = variableNode.attribute("translate") == QStringLiteral("true");
+    const QString formatString = variableNode.attribute("format");
+    if (!formatString.isNull()) {
+        return (translate ? translateLabel(formatString) : formatString).arg(variable(variableName));
+    }
+
+    const QString value = variableNode.nodeName() == QStringLiteral("SetVariable")
+            ? nodeToString(variableNode)
+            : variable(variableName);
+    return translate ? translateLabel(value) : value;
 }
 
 QString SkinContext::nodeToString(const QDomNode& node) const {

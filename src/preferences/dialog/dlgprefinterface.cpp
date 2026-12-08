@@ -20,6 +20,7 @@
 #include "util/cmdlineargs.h"
 #include "util/screensaver.h"
 #include "util/screensavermanager.h"
+#include "util/translations.h"
 #include "util/widgethelper.h"
 #include "waveform/waveformwidgetfactory.h"
 
@@ -35,7 +36,6 @@ const QString kScaleFactorKey = QStringLiteral("ScaleFactor");
 const QString kStartInFullscreenKey = QStringLiteral("StartInFullscreen");
 const QString kSchemeKey = QStringLiteral("Scheme");
 const QString kResizableSkinKey = QStringLiteral("ResizableSkin");
-const QString kLocaleKey = QStringLiteral("Locale");
 const QString kTooltipsKey = QStringLiteral("Tooltips");
 const QString kMultiSamplingKey = QStringLiteral("multi_sampling");
 const QString kForceHardwareAccelerationKey = QStringLiteral("force_hardware_acceleration");
@@ -113,7 +113,7 @@ DlgPrefInterface::DlgPrefInterface(
             displayName += QStringLiteral(" (") + territoryName + ')';
         }
         if (locale.language() == QLocale::Chinese) {
-            displayName += QStringLiteral(" — ") + locale.nativeLanguageName();
+            displayName = locale.nativeLanguageName();
         }
         // The locale name is stored in the config
         ComboBoxLocale->addItem(displayName, localeName);
@@ -366,7 +366,7 @@ void DlgPrefInterface::slotUpdate() {
         slotUpdateSchemes();
     }
 
-    m_localeOnUpdate = m_pConfig->getValue(ConfigKey(kConfigGroup, kLocaleKey));
+    m_localeOnUpdate = mixxx::Translations::localeName(*m_pConfig);
     ComboBoxLocale->setCurrentIndex(ComboBoxLocale->findData(m_localeOnUpdate));
 
     // The spinbox shows a percentage but Mixxx stores a multiplication factor
@@ -395,8 +395,8 @@ void DlgPrefInterface::slotResetToDefaults() {
         slotSetSkin(index);
     }
 
-    // Use System locale
-    ComboBoxLocale->setCurrentIndex(0);
+    ComboBoxLocale->setCurrentIndex(
+            ComboBoxLocale->findData(mixxx::Translations::defaultLocaleName()));
 
     // Default to normal size widgets
     // The spinbox shows a percentage with 100% as no scaling.
@@ -530,7 +530,7 @@ void DlgPrefInterface::slotApply() {
     }
 
     QString locale = ComboBoxLocale->currentData().toString();
-    m_pConfig->set(ConfigKey(kConfigGroup, kLocaleKey), locale);
+    m_pConfig->set(mixxx::Translations::localeConfigKey(), locale);
 
     double scaleFactor = spinBoxScaleFactor->value() / 100;
     m_pConfig->setValue(ConfigKey(kConfigGroup, kScaleFactorKey), scaleFactor);

@@ -31,6 +31,13 @@ class KeyboardEventFilter : public QObject {
         return m_pKbdConfig;
     };
 
+    QString customMappingFilePath() const;
+    QString defaultMappingFilePath() const;
+    QString configuredShortcut(const ConfigKey& key, const QString& fallback);
+    const QMap<ConfigKey, QString>& menuShortcutDefaults() const {
+        return m_menuShortcutDefaults;
+    }
+
     struct CfgkeyAndShortcut {
         ConfigKey cfgKey;
         QString defaultShortcut;
@@ -120,6 +127,7 @@ class KeyboardEventFilter : public QObject {
     // Actions in the menu bar with the associated ConfigKey and
     // the default QKeySequence (as QString).
     QHash<QAction*, CfgkeyAndShortcut> m_menuBarActions;
+    QMap<ConfigKey, QString> m_menuShortcutDefaults;
 
     // Widgets that have mappable connections, registered by LegacySkinParser
     // during skin construction.

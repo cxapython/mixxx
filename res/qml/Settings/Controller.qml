@@ -151,7 +151,7 @@ Category {
                                     case Mixxx.ControllerDevice.Type.BULK:
                                         return "BULK";
                                     }
-                                    return "UNKN";
+                                    return qsTr("Unknown");
                                 }
                             }
                         }

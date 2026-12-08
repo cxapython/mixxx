@@ -9,14 +9,14 @@ import ".." as Skin
 Item {
     id: root
 
-    readonly property real cellSize: {
-        Math.max.apply(null, options.map(option => fontMetrics.advanceWidth(option))) + root.spacing * 2;
-    }
+    readonly property real cellSize: Math.max(0, ...optionWidths) + spacing * 2
     property alias content: contentList
     property color inactiveColor: Theme.darkGray2
     property real maxWidth: 0
     property alias metric: fontMetrics
     property bool normalizedWidth: true
+    property list<string> optionLabels: []
+    readonly property var optionWidths: options.map((_, index) => fontMetrics.advanceWidth(labelForIndex(index)))
     required property list<string> options
     property var selected: options.length ? options[0] : null
     property real spacing: 9
@@ -24,6 +24,10 @@ Item {
 
     implicitHeight: (contentList.visible ? contentList.height : contentSpin.height) + dropRatio.radius * 2
     implicitWidth: (contentList.visible ? contentList.width : contentSpin.width) + dropRatio.radius * 2
+
+    function labelForIndex(index: int): string {
+        return optionLabels[index] ?? options[index] ?? "";
+    }
 
     onTooltipsChanged: {
         popup.close();
@@ -42,12 +46,12 @@ Item {
         color: root.inactiveColor
         height: 24
         radius: height / 2
-        visible: root.maxWidth == 0 || root.maxWidth > root.cellSize * root.options.length
+        visible: root.maxWidth == 0 || root.maxWidth > width
         width: {
             if (root.normalizedWidth) {
                 root.cellSize * root.options.length + root.spacing;
             } else {
-                options.reduce((acc, option) => acc + fontMetrics.advanceWidth(option) + root.spacing * 2, 0) + root.spacing;
+                root.optionWidths.reduce((acc, width) => acc + width + root.spacing * 2, 0) + root.spacing;
             }
         }
 
@@ -62,7 +66,7 @@ Item {
                     required property var modelData
 
                     height: contentList.height
-                    implicitWidth: root.normalizedWidth ? root.cellSize : fontMetrics.advanceWidth(modelData) + root.spacing * 2
+                    implicitWidth: root.normalizedWidth ? root.cellSize : root.optionWidths[index] + root.spacing * 2
 
                     Rectangle {
                         id: contentOption
@@ -76,7 +80,7 @@ Item {
                             color: Theme.white
                             font: fontMetrics.font
                             horizontalAlignment: Text.AlignHCenter
-                            text: modelData
+                            text: root.labelForIndex(index)
                             verticalAlignment: Text.AlignVCenter
                         }
                         MouseArea {
@@ -133,7 +137,7 @@ Item {
     SpinBox {
         id: contentSpin
 
-        property real textWidth: fontMetrics.advanceWidth(root.options.reduce((accumulator, currentValue) => accumulator.length > currentValue.length ? accumulator : currentValue, ""))
+        property real textWidth: Math.max(0, ...root.optionWidths)
 
         anchors.centerIn: parent
         font: fontMetrics.font
@@ -141,13 +145,13 @@ Item {
         padding: 0
         spacing: root.spacing
         textFromValue: function (value) {
-            return root.options[value];
+            return root.labelForIndex(value);
         }
         to: root.options.length - 1
         value: root.options.indexOf(root.selected)
         valueFromText: function (text) {
             for (var i = 0; i < root.options.length; ++i) {
-                if (root.options[i].toLowerCase().indexOf(text.toLowerCase()) === 0)
+                if (root.labelForIndex(i).toLowerCase().startsWith(text.toLowerCase()))
                     return i;
             }
             return contentSpin.value;
@@ -217,9 +221,12 @@ Item {
         onValueChanged: {
             if (!contentSpin.visible)
                 return;
-            root.selected = contentSpin.textFromValue(value) ?? "";
             popup.tooltip = root.tooltips[contentSpin.value] ?? "";
             popup.x = contentSpin.width / 2 - popup.width / 2;
+        }
+
+        onValueModified: {
+            root.selected = root.options[value];
         }
 
         MouseArea {

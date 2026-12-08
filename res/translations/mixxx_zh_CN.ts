@@ -65,6 +65,120 @@ Are you sure you want to load a new track?</source>
     </message>
 </context>
 <context>
+    <name>AudioEntity</name>
+    <message>
+        <location filename="../../res/qml/Settings/AudioEntity.qml" line="160"/>
+        <source>Ch %1 - %2</source>
+        <translation>通道 %1–%2</translation>
+    </message>
+</context>
+<context>
+    <name>AudioRouter</name>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="221"/>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="508"/>
+        <source>Default</source>
+        <translation>默认</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="220"/>
+        <source>Unnamed card</source>
+        <translation>未命名声卡</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="254"/>
+        <source>%1 #%2</source>
+        <translation>%1（%2）</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="486"/>
+        <source>Advanced</source>
+        <translation>高级</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="486"/>
+        <source>Advanced (!)</source>
+        <translation>高级（!）</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="486"/>
+        <source>Legacy</source>
+        <translation>传统</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="488"/>
+        <source>Hidden connections: %1
+Use advanced mode to view them</source>
+        <translation>已隐藏 %1 条连接
+切换到高级模式查看</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="508"/>
+        <source>Experimental</source>
+        <translation>实验性</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="508"/>
+        <source>Disabled</source>
+        <translation>禁用</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="510"/>
+        <source>No delay</source>
+        <translation>无额外延迟</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="510"/>
+        <source>Long delay</source>
+        <translation>延迟较长</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="510"/>
+        <source>Short delay</source>
+        <translation>延迟较短</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="661"/>
+        <source>Deck %1</source>
+        <translation>碟盘 %1</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="702"/>
+        <source>Left Bus</source>
+        <translation>左总线</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="708"/>
+        <source>Center Bus</source>
+        <translation>中间总线</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="714"/>
+        <source>Right Bus</source>
+        <translation>右总线</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="720"/>
+        <source>Auxiliary</source>
+        <translation>辅助输入</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="727"/>
+        <source>Microphone</source>
+        <translation>麦克风</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="813"/>
+        <source>Alternative input</source>
+        <translation>备用输入</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/AudioRouter.qml" line="821"/>
+        <source>Record/Broadcast</source>
+        <translation>录音／广播</translation>
+    </message>
+</context>
+<context>
     <name>AutoDJFeature</name>
     <message>
         <location filename="../../src/library/autodj/autodjfeature.cpp" line="73"/>
@@ -3721,6 +3835,41 @@ trace    - Above + Profiling messages</source>
         <source>Show all mappings...</source>
         <translation>显示所有映射…</translation>
     </message>
+    <message>
+        <location filename="../../res/qml/Settings/ControllerCard.qml" line="250"/>
+        <source>N/A</source>
+        <translation>不适用</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/ControllerCard.qml" line="276"/>
+        <source>User device</source>
+        <translation>用户自定义设备</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/ControllerCard.qml" line="276"/>
+        <source>Supported since %1</source>
+        <translation>自 %1 版起支持</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/ControllerCard.qml" line="398"/>
+        <source>Click to set an image</source>
+        <translation>点击设置图片</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/ControllerCard.qml" line="398"/>
+        <source>Click to change the image</source>
+        <translation>点击更换图片</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/ControllerCard.qml" line="398"/>
+        <source>No visual</source>
+        <translation>无图片</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/ControllerCard.qml" line="404"/>
+        <source>Images (*.png *.gif *.jpg)</source>
+        <translation>图片 (*.png *.gif *.jpg)</translation>
+    </message>
 </context>
 <context>
     <name>ControllerHidReportTabsManager</name>
@@ -4054,6 +4203,16 @@ trace    - Above + Profiling messages</source>
         <location filename="../../res/qml/Settings/ControllerSettings.qml" line="278"/>
         <source>Select a file</source>
         <translation>选择文件</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/ControllerSettings.qml" line="264"/>
+        <source>No file selected</source>
+        <translation>未选择文件</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/ControllerSettings.qml" line="293"/>
+        <source>Unsupported setting of type %1</source>
+        <translation>不支持类型为 %1 的设置</translation>
     </message>
 </context>
 <context>
@@ -6988,6 +7147,617 @@ and allows you to pitch adjust them for harmonic mixing.</source>
     </message>
 </context>
 <context>
+    <name>DlgPrefKeyboard</name>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="137"/>
+        <source>Change Shortcut…</source>
+        <translation>修改快捷键…</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="138"/>
+        <source>Clear Shortcut</source>
+        <translation>清除快捷键</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="139"/>
+        <source>Restore Selected Default</source>
+        <translation>恢复该项默认值</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="142"/>
+        <source>Double-click an action to change its shortcut. Click Apply to save changes to Custom.kbd.cfg.</source>
+        <translation>双击动作即可修改快捷键。点击「应用」后，改动将写入 Custom.kbd.cfg。</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="147"/>
+        <source>Search actions or shortcuts…</source>
+        <translation>搜索动作或快捷键…</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="148"/>
+        <source>Search actions or shortcuts</source>
+        <translation>搜索动作或快捷键</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="152"/>
+        <source>Group</source>
+        <translation>分组</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="152"/>
+        <source>Action</source>
+        <translation>动作</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="152"/>
+        <source>Current</source>
+        <translation>当前键位</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="152"/>
+        <source>Default</source>
+        <translation>默认键位</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="215"/>
+        <source>Could not read %1.</source>
+        <translation>无法读取 %1。</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="230"/>
+        <source>The shortcut file changed on disk. Reopen Preferences before applying your changes.</source>
+        <translation>快捷键文件已在外部修改。请重新打开首选项，再修改并应用。</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="237"/>
+        <source>Could not remove %1: %2</source>
+        <translation>无法删除 %1：%2</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="243"/>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="254"/>
+        <source>Could not save %1: %2</source>
+        <translation>无法保存 %1：%2</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="260"/>
+        <source>Keyboard shortcuts saved.</source>
+        <translation>键盘快捷键已保存。</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="277"/>
+        <source>Keyboard Shortcuts</source>
+        <translation>键盘快捷键</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="292"/>
+        <source>Unassigned</source>
+        <translation>未分配</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="363"/>
+        <source>Change Shortcut</source>
+        <translation>修改快捷键</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="365"/>
+        <source>Press the new key combination for %1.</source>
+        <translation>请按下「%1」的新快捷键。</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="371"/>
+        <source>New shortcut</source>
+        <translation>新快捷键</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="372"/>
+        <source>Press a key combination…</source>
+        <translation>请按下一个键或组合键…</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="376"/>
+        <source>Use Shortcut</source>
+        <translation>使用此快捷键</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="378"/>
+        <source>Cancel</source>
+        <translation>取消</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="404"/>
+        <source>%1: %2</source>
+        <translation>%1：%2</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="408"/>
+        <source>Shortcut Already Assigned</source>
+        <translation>快捷键已被占用</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="409"/>
+        <source>This shortcut is already assigned to:
+%1
+
+Reassign it to the selected action?</source>
+        <translation>这个快捷键已分配给：
+%1
+
+要把它重新分配给选中的动作吗？</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="445"/>
+        <source>Auto DJ</source>
+        <translation>自动混音</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="448"/>
+        <source>Menu</source>
+        <translation>菜单</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="451"/>
+        <source>Library</source>
+        <translation>曲库</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="454"/>
+        <source>Mixer</source>
+        <translation>混音器</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="457"/>
+        <source>Microphone</source>
+        <translation>麦克风</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="460"/>
+        <source>Preview Deck</source>
+        <translation>预听碟盘</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="467"/>
+        <source>Deck %1 Quick Effect</source>
+        <translation>碟盘 %1 快速效果</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="470"/>
+        <source>Deck %1 Equalizer</source>
+        <translation>碟盘 %1 均衡器</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="473"/>
+        <source>Deck %1</source>
+        <translation>碟盘 %1</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="484"/>
+        <source>Clear hotcue %1</source>
+        <translation>清除热切点 %1</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="485"/>
+        <source>Activate hotcue %1</source>
+        <translation>触发热切点 %1</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="488"/>
+        <source>Enable debugger</source>
+        <translation>启用调试器</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="489"/>
+        <source>Edit selected item</source>
+        <translation>编辑选中项目</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="490"/>
+        <source>Load track into deck 1</source>
+        <translation>加载音轨到碟盘 1</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="491"/>
+        <source>Load track into deck 2</source>
+        <translation>加载音轨到碟盘 2</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="492"/>
+        <source>Load track into deck 3</source>
+        <translation>加载音轨到碟盘 3</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="493"/>
+        <source>Load track into deck 4</source>
+        <translation>加载音轨到碟盘 4</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="494"/>
+        <source>Quit Mixxx</source>
+        <translation>退出 Mixxx</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="495"/>
+        <source>Create crate</source>
+        <translation>新建曲箱</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="496"/>
+        <source>Create playlist</source>
+        <translation>新建播放列表</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="497"/>
+        <source>Rescan library</source>
+        <translation>重新扫描曲库</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="498"/>
+        <source>Search all tracks</source>
+        <translation>搜索全部音轨</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="499"/>
+        <source>Search current view</source>
+        <translation>搜索当前视图</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="500"/>
+        <source>Load selected track</source>
+        <translation>加载选中的音轨</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="501"/>
+        <source>Load and play selected track</source>
+        <translation>加载并播放选中的音轨</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="502"/>
+        <source>Show basic statistics</source>
+        <translation>显示基本统计</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="503"/>
+        <source>Show experimental statistics</source>
+        <translation>显示实验性统计</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="504"/>
+        <source>Show developer tools</source>
+        <translation>显示开发者工具</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="505"/>
+        <source>Toggle live broadcasting</source>
+        <translation>切换直播</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="506"/>
+        <source>Toggle keyboard shortcuts</source>
+        <translation>切换键盘快捷键</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="507"/>
+        <source>Toggle vinyl control for deck 1</source>
+        <translation>切换碟盘 1 的黑胶控制</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="508"/>
+        <source>Toggle vinyl control for deck 2</source>
+        <translation>切换碟盘 2 的黑胶控制</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="509"/>
+        <source>Toggle vinyl control for deck 3</source>
+        <translation>切换碟盘 3 的黑胶控制</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="510"/>
+        <source>Toggle vinyl control for deck 4</source>
+        <translation>切换碟盘 4 的黑胶控制</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="511"/>
+        <source>Open Preferences</source>
+        <translation>打开首选项</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="512"/>
+        <source>Toggle recording</source>
+        <translation>切换录音</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="513"/>
+        <source>Reload skin</source>
+        <translation>重新加载皮肤</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="514"/>
+        <source>Maximize library</source>
+        <translation>最大化曲库</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="515"/>
+        <source>Show Auto DJ</source>
+        <translation>显示自动混音</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="516"/>
+        <source>Show cover art</source>
+        <translation>显示封面</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="517"/>
+        <source>Show effects</source>
+        <translation>显示效果器</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="518"/>
+        <source>Show key wheel</source>
+        <translation>显示调性轮</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="519"/>
+        <source>Show microphone controls</source>
+        <translation>显示麦克风控件</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="520"/>
+        <source>Show preview deck</source>
+        <translation>显示预听碟盘</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="521"/>
+        <source>Show skin settings</source>
+        <translation>显示皮肤设置</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="522"/>
+        <source>Show vinyl controls</source>
+        <translation>显示黑胶控制</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="523"/>
+        <source>Seek backward</source>
+        <translation>向后跳转</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="524"/>
+        <source>Jump backward one beat</source>
+        <translation>向后跳一拍</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="525"/>
+        <source>Jump forward one beat</source>
+        <translation>向前跳一拍</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="526"/>
+        <source>Beatjump backward</source>
+        <translation>向后节拍跳转</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="527"/>
+        <source>Beatjump forward</source>
+        <translation>向前节拍跳转</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="528"/>
+        <source>Activate beat loop</source>
+        <translation>启动节拍循环</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="529"/>
+        <source>Hold beat loop roll</source>
+        <translation>按住进行滚动循环</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="530"/>
+        <source>Tap tempo</source>
+        <translation>点按测定 BPM</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="531"/>
+        <source>Toggle EQ kill</source>
+        <translation>切换频段静音</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="532"/>
+        <source>Move crossfader left</source>
+        <translation>交叉推子向左</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="533"/>
+        <source>Move crossfader left (fine)</source>
+        <translation>微调交叉推子向左</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="534"/>
+        <source>Move crossfader right</source>
+        <translation>交叉推子向右</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="535"/>
+        <source>Move crossfader right (fine)</source>
+        <translation>微调交叉推子向右</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="536"/>
+        <source>CUE button</source>
+        <translation>CUE 按钮</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="537"/>
+        <source>Go to cue and stop</source>
+        <translation>返回切入点并停止</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="538"/>
+        <source>Set cue point</source>
+        <translation>设置切入点</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="539"/>
+        <source>Eject track</source>
+        <translation>弹出音轨</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="540"/>
+        <source>Toggle on or off</source>
+        <translation>开启或关闭</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="541"/>
+        <source>Fade to the next track</source>
+        <translation>淡入下一首音轨</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="542"/>
+        <source>Seek forward</source>
+        <translation>向前跳转</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="543"/>
+        <source>Double loop length</source>
+        <translation>循环长度加倍</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="544"/>
+        <source>Halve loop length</source>
+        <translation>循环长度减半</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="545"/>
+        <source>Set loop start</source>
+        <translation>设置循环起点</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="546"/>
+        <source>Go to loop start</source>
+        <translation>跳到循环起点</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="547"/>
+        <source>Set loop end</source>
+        <translation>设置循环终点</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="548"/>
+        <source>Go to loop end</source>
+        <translation>跳到循环终点</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="549"/>
+        <source>Toggle passthrough</source>
+        <translation>切换直通</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="550"/>
+        <source>Toggle headphone cue</source>
+        <translation>切换耳机预听</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="551"/>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="564"/>
+        <source>Play / Pause</source>
+        <translation>播放／暂停</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="552"/>
+        <source>Decrease speed</source>
+        <translation>降低速度</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="553"/>
+        <source>Decrease speed (fine)</source>
+        <translation>微调降低速度</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="554"/>
+        <source>Increase speed</source>
+        <translation>提高速度</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="555"/>
+        <source>Increase speed (fine)</source>
+        <translation>微调提高速度</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="556"/>
+        <source>Temporarily decrease speed</source>
+        <translation>临时降低速度</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="557"/>
+        <source>Temporarily decrease speed (fine)</source>
+        <translation>临时微调降低速度</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="558"/>
+        <source>Temporarily increase speed</source>
+        <translation>临时提高速度</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="559"/>
+        <source>Temporarily increase speed (fine)</source>
+        <translation>临时微调提高速度</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="560"/>
+        <source>Return to loop and stop</source>
+        <translation>返回循环并停止</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="561"/>
+        <source>Toggle loop</source>
+        <translation>切换循环</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="562"/>
+        <source>Shuffle the queue</source>
+        <translation>打乱队列</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="563"/>
+        <source>Skip next track</source>
+        <translation>跳过下一首音轨</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="565"/>
+        <source>Toggle sync</source>
+        <translation>切换同步</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="566"/>
+        <source>Microphone talkover</source>
+        <translation>麦克风压低伴奏</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="567"/>
+        <source>Change vinyl cueing mode</source>
+        <translation>切换黑胶切入模式</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="568"/>
+        <source>Change vinyl control mode</source>
+        <translation>切换黑胶控制模式</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="569"/>
+        <source>Zoom out waveform</source>
+        <translation>缩小波形</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="570"/>
+        <source>Reset waveform zoom</source>
+        <translation>重置波形缩放</translation>
+    </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgprefkeyboard.cpp" line="571"/>
+        <source>Zoom in waveform</source>
+        <translation>放大波形</translation>
+    </message>
+</context>
+<context>
     <name>DlgPrefLibrary</name>
     <message>
         <location filename="../../src/preferences/dialog/dlgpreflibrary.cpp" line="114"/>
@@ -9152,6 +9922,11 @@ Select from different types of displays for the waveform, which differ primarily
         <source>Modplug Decoder</source>
         <translation>Modplug 解码器</translation>
     </message>
+    <message>
+        <location filename="../../src/preferences/dialog/dlgpreferences.cpp" line="130"/>
+        <source>Keyboard Shortcuts</source>
+        <translation>键盘快捷键</translation>
+    </message>
 </context>
 <context>
     <name>DlgPreferencesDlg</name>
@@ -10467,6 +11242,145 @@ Often results in higher quality beatgrids, but will not do well on tracks that h
     </message>
 </context>
 <context>
+    <name>Interface</name>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="280"/>
+        <source>All</source>
+        <translation>全部</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="300"/>
+        <source>No</source>
+        <translation>不禁用</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="300"/>
+        <source>While running</source>
+        <translation>运行时</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="300"/>
+        <source>While playing</source>
+        <translation>播放时</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1046"/>
+        <source>Elapsed</source>
+        <translation>已播放</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1046"/>
+        <source>Remaining</source>
+        <translation>剩余</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1046"/>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1210"/>
+        <source>Both</source>
+        <translation>两者</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1130"/>
+        <source>Reject</source>
+        <translation>拒绝</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1130"/>
+        <source>Allow</source>
+        <translation>允许</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1130"/>
+        <source>When stopped</source>
+        <translation>停止时允许</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1210"/>
+        <source>None</source>
+        <translation>不重置</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1264"/>
+        <source>Follow soft leader</source>
+        <translation>跟随自动主碟盘</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1264"/>
+        <source>Use steady</source>
+        <translation>保持稳定速度</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1300"/>
+        <source>Down</source>
+        <translation>向下</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1300"/>
+        <source>Up</source>
+        <translation>向上</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1327"/>
+        <source>Original key</source>
+        <translation>原始调性</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1327"/>
+        <source>Current key</source>
+        <translation>当前调性</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1355"/>
+        <source>Reset key</source>
+        <translation>重置调性</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1355"/>
+        <source>Keep key</source>
+        <translation>保留调性</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1381"/>
+        <source>Abrupt jump</source>
+        <translation>立即跳变</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1381"/>
+        <source>Smooth ramping</source>
+        <translation>平滑变化</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1629"/>
+        <source>Traditional (Coarse)</source>
+        <translation>传统（低精度）</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1631"/>
+        <source>Seconds</source>
+        <translation>秒</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1633"/>
+        <source>Seconds (Long)</source>
+        <translation>秒（长格式）</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1635"/>
+        <source>Kiloseconds</source>
+        <translation>千秒</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1637"/>
+        <source>Hectoseconds</source>
+        <translation>百秒</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Interface.qml" line="1641"/>
+        <source>Traditional</source>
+        <translation>传统</translation>
+    </message>
+</context>
+<context>
     <name>KeyboardEventFilter</name>
     <message>
         <location filename="../../src/controllers/keyboard/keyboardeventfilter.cpp" line="377"/>
@@ -10861,6 +11775,56 @@ Aborting the operation to avoid library inconsistencies</source>
         <location filename="../../res/qml/Settings/Library.qml" line="909"/>
         <source>sec</source>
         <translation>秒</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="379"/>
+        <source>Keep tracks</source>
+        <translation>保留音轨</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="379"/>
+        <source>Hide tracks</source>
+        <translation>隐藏音轨</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="379"/>
+        <source>Purge tracks</source>
+        <translation>从曲库删除</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="412"/>
+        <source>Save to relink to %1</source>
+        <translation>保存后重新关联到 %1</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="416"/>
+        <source>Save to remove the folder and keep imported tracks</source>
+        <translation>保存后移除文件夹并保留已导入的音轨</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="418"/>
+        <source>Save to remove the folder and hide imported tracks</source>
+        <translation>保存后移除文件夹并隐藏已导入的音轨</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="420"/>
+        <source>Save to remove the folder and purge imported tracks</source>
+        <translation>保存后移除文件夹并从曲库删除已导入的音轨记录</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="422"/>
+        <source>Save to remove the folder</source>
+        <translation>保存后移除文件夹</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="425"/>
+        <source>%1 tracks, %2 minutes</source>
+        <translation>%1 首音轨，%2 分钟</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Library.qml" line="459"/>
+        <source>File scanning: %1</source>
+        <translation>正在扫描文件：%1</translation>
     </message>
 </context>
 <context>
@@ -15663,6 +16627,11 @@ Button</source>
         <source>unknown</source>
         <translation>未知</translation>
     </message>
+    <message>
+        <location filename="../../src/skin/legacy/skincontext.cpp" line="70"/>
+        <source>[%1] Rows</source>
+        <translation>[%1] 行</translation>
+    </message>
 </context>
 <context>
     <name>SoftwareWaveformWidget</name>
@@ -15714,6 +16683,26 @@ Button</source>
         <location filename="../../res/qml/Settings/SoundHardware.qml" line="320"/>
         <source>Soundtouch</source>
         <translation>SoundTouch</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="275"/>
+        <source>Mono</source>
+        <translation>单声道</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="275"/>
+        <source>Stereo</source>
+        <translation>立体声</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="299"/>
+        <source>Sound card</source>
+        <translation>声卡</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/SoundHardware.qml" line="299"/>
+        <source>Network</source>
+        <translation>网络</translation>
     </message>
 </context>
 <context>
@@ -20400,6 +21389,49 @@ If this is already a jump cue, swap the jump position and the cue/target positio
         <location filename="../../src/widget/wtracktableviewheader.cpp" line="265"/>
         <source>Shuffle Tracks</source>
         <translation>随机播放曲目</translation>
+    </message>
+</context>
+<context>
+    <name>Waveform</name>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="28"/>
+        <source>Software</source>
+        <translation>软件渲染</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="30"/>
+        <source>Null</source>
+        <translation>无渲染</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="32"/>
+        <source>Unknown</source>
+        <translation>未知</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="225"/>
+        <source>Normalize</source>
+        <translation>归一化</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="225"/>
+        <source>Global gain</source>
+        <translation>全局增益</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="538"/>
+        <source>Overlap</source>
+        <translation>重叠</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="621"/>
+        <source>Average frame rate: %1 fps</source>
+        <translation>平均帧率：%1 帧/秒</translation>
+    </message>
+    <message>
+        <location filename="../../res/qml/Settings/Waveform.qml" line="622"/>
+        <source>Average frame rate: Measuring…</source>
+        <translation>平均帧率：测量中…</translation>
     </message>
 </context>
 <context>

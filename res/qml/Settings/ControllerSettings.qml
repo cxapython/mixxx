@@ -138,6 +138,7 @@ ColumnLayout {
             RatioChoice {
                 required property var modelData
 
+                optionLabels: [qsTranslate("SkinLabels", "Off"), qsTranslate("SkinLabels", "On")]
                 options: ["off", "on"]
                 selected: modelData.currentValue ? "on" : "off"
 
@@ -260,7 +261,7 @@ ColumnLayout {
                     color: Theme.white
                     elide: Text.ElideLeft
                     font.italic: !modelData.currentValue
-                    text: modelData.currentValue ? modelData.currentValue : "No file selected"
+                    text: modelData.currentValue ? modelData.currentValue : qsTr("No file selected")
                 }
                 Skin.FormButton {
                     Layout.minimumWidth: 100
@@ -289,7 +290,7 @@ ColumnLayout {
                 required property var modelData
 
                 Layout.fillWidth: true
-                text: `Unsupported setting of type ${modelData.type}`
+                text: qsTr("Unsupported setting of type %1").arg(modelData.type)
             }
         }
     }

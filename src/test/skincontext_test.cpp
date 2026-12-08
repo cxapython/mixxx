@@ -1,4 +1,5 @@
 #include <QDomDocument>
+#include <QFile>
 #include <QTranslator>
 
 #include "test/mixxxtest.h"
@@ -115,4 +116,50 @@ TEST_F(SkinContextTest, TranslateLabelFromCatalog) {
     EXPECT_QSTRING_EQ(QStringLiteral("  unknown skin label  "),
             SkinContext::translateLabel("  unknown skin label  "));
     EXPECT_QSTRING_EQ(QStringLiteral(" %1 "), SkinContext::translateLabel(" %1 "));
+}
+
+TEST_F(SkinContextTest, TranslateDecoratedSkinSettingsLabels) {
+    QTranslator translator;
+    const QString resourcePath = config()->getResourcePath();
+    ASSERT_TRUE(translator.load(QStringLiteral("mixxx_zh_CN"),
+            resourcePath + QStringLiteral("translations")));
+    ASSERT_TRUE(application()->installTranslator(&translator));
+
+    const struct {
+        const char* file;
+        const char* variableName;
+        QString value;
+        QString state0;
+        QString state1;
+    } cases[] = {
+            {"Deere/skinsettings_button.xml",
+                    "text",
+                    QStringLiteral("Parallel Waveforms & Stems"),
+                    QStringLiteral("○ 并排波形与分轨"),
+                    QStringLiteral("● 并排波形与分轨")},
+            {"Deere/skinsettings_category_button.xml",
+                    "text",
+                    QStringLiteral("Mixer"),
+                    QStringLiteral("\u2006\u2006○ 混音器"),
+                    QStringLiteral("\u2006\u2006● 混音器")},
+            {"Deere/sampler_rows_selection_button.xml",
+                    "current",
+                    QStringLiteral("2"),
+                    QStringLiteral("[2] 行"),
+                    QString()},
+    };
+    for (const auto& test : cases) {
+        SCOPED_TRACE(test.file);
+        QFile file(resourcePath + QStringLiteral("skins/") + QString::fromLatin1(test.file));
+        ASSERT_TRUE(file.open(QIODevice::ReadOnly));
+        QDomDocument document;
+        ASSERT_TRUE(document.setContent(&file));
+        m_context.setVariable(QString::fromLatin1(test.variableName), test.value);
+        const auto states = document.elementsByTagName(QStringLiteral("State"));
+        ASSERT_EQ(test.state1.isNull() ? 1 : 2, states.size());
+        EXPECT_QSTRING_EQ(test.state0, m_context.selectString(states.item(0), "Text"));
+        if (!test.state1.isNull()) {
+            EXPECT_QSTRING_EQ(test.state1, m_context.selectString(states.item(1), "Text"));
+        }
+    }
 }

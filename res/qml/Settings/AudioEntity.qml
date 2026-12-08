@@ -78,7 +78,7 @@ Item {
                     property int connectionCount: 0
                     required property int index
                     readonly property var instances: root.gateways[index].instances || 1
-                    readonly property string label: root.gateways[index].name
+                    readonly property string label: root.gateways[index].label ?? root.gateways[index].name
                     readonly property bool required: !!root.gateways[index].required
                     readonly property string type: root.gateways[index].type
 
@@ -157,7 +157,7 @@ Item {
                                 currentIndex: node.channelAssignation[channel.index] ?? 0
                                 font.pixelSize: 12
                                 model: {
-                                    return [...Array(node.channels.length / 2)].map((e, i) => `Ch ${i * 2 + node.channels[0] + 1} - ${i * 2 + node.channels[0] + 2}`);
+                                    return [...Array(node.channels.length / 2)].map((e, i) => qsTr("Ch %1 - %2").arg(i * 2 + node.channels[0] + 1).arg(i * 2 + node.channels[0] + 2));
                                 }
                                 spacing: 2
                                 visible: node.count > 1 && node.channels.length > 2

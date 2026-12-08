@@ -247,7 +247,7 @@ Item {
                                 case Mixxx.ControllerDevice.Type.BULK:
                                     return "BULK";
                                 }
-                                return "N/A";
+                                return qsTr("N/A");
                             }
                         }
                     }
@@ -273,7 +273,7 @@ Item {
             color: '#FFFFFF'
             font.pixelSize: 10
             font.weight: Font.Light
-            text: root.editable ? 'User device' : `Supported since ${modelData.sinceVersion}`
+            text: root.editable ? qsTr("User device") : qsTr("Supported since %1").arg(modelData.sinceVersion)
 
             states: [
                 State {
@@ -395,13 +395,13 @@ Item {
                     anchors.centerIn: parent
                     color: Theme.white
                     horizontalAlignment: Text.AlignHCenter
-                    text: root.editable ? `Press to\nset ${!controllerVisual.source.toString() ? 'a' : 'another'} visual` : "No visual"
+                    text: root.editable ? (!controllerVisual.source.toString() ? qsTr("Click to set an image") : qsTr("Click to change the image")) : qsTr("No visual")
                     visible: controllerVisual.status != Image.Ready || visualMouseArea.containsMouse
                 }
                 FileDialog {
                     id: fileDialog
 
-                    nameFilters: ["Images (*.png *.gif *.jpg)"]
+                    nameFilters: [qsTr("Images (*.png *.gif *.jpg)")]
                     title: qsTr("Select an image")
 
                     onAccepted: {

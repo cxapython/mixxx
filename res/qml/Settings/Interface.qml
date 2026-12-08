@@ -133,7 +133,7 @@ Category {
 
     label: qsTranslate("SkinLabels", "Interface")
     selectedIndex: 0
-    tabs: ["theme & color", "decks"]
+    tabs: [qsTranslate("SkinLabels", "Theme & Color"), qsTranslate("SkinLabels", "Decks")]
 
     Component.onCompleted: {
         root.load();
@@ -277,6 +277,7 @@ Category {
                             RatioChoice {
                                 id: tooltipsInput
 
+                                optionLabels: [qsTranslate("SkinLabels", "Off"), qsTranslate("SkinLabels", "Library"), qsTr("All")]
                                 options: ["off", "library", "all"]
 
                                 onSelectedChanged: themeColorTab.dirty = true
@@ -296,6 +297,7 @@ Category {
                             RatioChoice {
                                 id: disableScreensaverInput
 
+                                optionLabels: [qsTr("No"), qsTr("While running"), qsTr("While playing")]
                                 options: ["no", "while running", "while playing"]
 
                                 onSelectedChanged: themeColorTab.dirty = true
@@ -317,6 +319,7 @@ Category {
 
                                 readonly property bool enabled: selected == "on"
 
+                                optionLabels: [qsTranslate("SkinLabels", "On"), qsTranslate("SkinLabels", "Off")]
                                 options: ["on", "off"]
 
                                 onSelectedChanged: themeColorTab.dirty = true
@@ -352,6 +355,7 @@ Category {
 
                                 readonly property bool enabled: selected == "on"
 
+                                optionLabels: [qsTranslate("SkinLabels", "On"), qsTranslate("SkinLabels", "Off")]
                                 options: ["on", "off"]
 
                                 onSelectedChanged: themeColorTab.dirty = true
@@ -447,6 +451,7 @@ Category {
                                         readonly property bool enabled: selected == "on"
 
                                         Layout.fillWidth: true
+                                        optionLabels: [qsTranslate("SkinLabels", "On"), qsTranslate("SkinLabels", "Off")]
                                         options: ["on", "off"]
 
                                         onSelectedChanged: themeColorTab.dirty = true
@@ -478,6 +483,7 @@ Category {
                                         readonly property bool enabled: selected == "on"
 
                                         Layout.fillWidth: true
+                                        optionLabels: [qsTranslate("SkinLabels", "On"), qsTranslate("SkinLabels", "Off")]
                                         options: ["on", "off"]
 
                                         onSelectedChanged: themeColorTab.dirty = true
@@ -740,6 +746,7 @@ Category {
 
                                         readonly property bool enabled: selected == "on"
 
+                                        optionLabels: [qsTranslate("SkinLabels", "On"), qsTranslate("SkinLabels", "Off")]
                                         options: ["on", "off"]
 
                                         onSelectedChanged: themeColorTab.dirty = true
@@ -1008,6 +1015,7 @@ Category {
 
                             readonly property bool enabled: selected == "on"
 
+                            optionLabels: [qsTranslate("SkinLabels", "On"), qsTranslate("SkinLabels", "Off")]
                             options: ["on", "off"]
 
                             onSelectedChanged: decksTab.dirty = true
@@ -1035,6 +1043,7 @@ Category {
                             id: trackTimeDisplayInput
 
                             maxWidth: deckPane.width * 0.28
+                            optionLabels: [qsTr("Elapsed"), qsTr("Remaining"), qsTr("Both")]
                             options: ["elapsed", "remaining", "both"]
                             normalizedWidth: false
 
@@ -1063,6 +1072,7 @@ Category {
                         RatioChoice {
                             id: doublePressLoadToCloneInput
 
+                            optionLabels: [qsTranslate("SkinLabels", "On"), qsTranslate("SkinLabels", "Off")]
                             options: ["on", "off"]
 
                             onSelectedChanged: decksTab.dirty = true
@@ -1117,6 +1127,7 @@ Category {
                             id: loadingTrackWhenPlayingInput
                             maxWidth: deckPane.width * 0.28
 
+                            optionLabels: [qsTr("Reject"), qsTr("Allow"), qsTr("When stopped")]
                             options: ["reject", "allow", "when stopped",]
                             normalizedWidth: false
 
@@ -1196,6 +1207,7 @@ Category {
                                     RatioChoice {
                                         id: resetOnTrackLoadInput
 
+                                        optionLabels: [qsTr("None"), qsTranslate("SkinLabels", "Key"), qsTr("Both"), qsTranslate("SkinLabels", "Tempo")]
                                         options: ["none", "key", "both", "tempo",]
 
                                         onSelectedChanged: decksTab.dirty = true
@@ -1249,6 +1261,7 @@ Category {
                                         id: syncModeInput
 
                                         maxWidth: deckPane.width * 0.38
+                                        optionLabels: [qsTr("Follow soft leader"), qsTr("Use steady")]
                                         options: ["follow soft leader", "use steady"]
                                         normalizedWidth: false
 
@@ -1284,6 +1297,7 @@ Category {
                                     RatioChoice {
                                         id: sliderOrientationInput
 
+                                        optionLabels: [qsTr("Down"), qsTr("Up")]
                                         options: ["down", "up"]
 
                                         onSelectedChanged: decksTab.dirty = true
@@ -1310,6 +1324,7 @@ Category {
                                         id: keylockModeInput
 
                                         maxWidth: deckPane.width * 0.34
+                                        optionLabels: [qsTr("Original key"), qsTr("Current key")]
                                         options: ["original key", "current key"]
                                         normalizedWidth: false
 
@@ -1337,6 +1352,7 @@ Category {
                                         id: keyunlockModeInput
 
                                         maxWidth: deckPane.width * 0.3
+                                        optionLabels: [qsTr("Reset key"), qsTr("Keep key")]
                                         options: ["reset key", "keep key"]
 
                                         onSelectedChanged: decksTab.dirty = true
@@ -1362,6 +1378,7 @@ Category {
                                     RatioChoice {
                                         id: pitchBendBehaviourInput
 
+                                        optionLabels: [qsTr("Abrupt jump"), qsTr("Smooth ramping")]
                                         options: ["abrupt jump", "smooth ramping",]
 
                                         onSelectedChanged: decksTab.dirty = true
@@ -1609,19 +1626,19 @@ Category {
             text: {
                 switch (parent.mode) {
                 case DeckComponents.TrackTime.Mode.TraditionalCoarse:
-                    return "Traditional (Coarse)";
+                    return qsTr("Traditional (Coarse)");
                 case DeckComponents.TrackTime.Mode.Seconds:
-                    return "Seconds";
+                    return qsTr("Seconds");
                 case DeckComponents.TrackTime.Mode.SecondsLong:
-                    return "Seconds (Long)";
+                    return qsTr("Seconds (Long)");
                 case DeckComponents.TrackTime.Mode.KiloSeconds:
-                    return "Kiloseconds";
+                    return qsTr("Kiloseconds");
                 case DeckComponents.TrackTime.Mode.HectoSeconds:
-                    return "Hectoseconds";
+                    return qsTr("Hectoseconds");
                 default:
                     console.warn(`Unsupported track time mode: ${root.mode}. Defaulting to traditional`);
                 case DeckComponents.TrackTime.Mode.Traditional:
-                    return "Traditional";
+                    return qsTr("Traditional");
                 }
             }
             verticalAlignment: Text.AlignVCenter

@@ -173,11 +173,7 @@ QString QmlApplicationProxy::menuShortcut(
     VERIFY_OR_DEBUG_ASSERT(s_pKeyboardEventFilter) {
         return defaultShortcut;
     }
-    const auto pKeyboardConfig = s_pKeyboardEventFilter->getKeyboardConfig();
-    VERIFY_OR_DEBUG_ASSERT(pKeyboardConfig) {
-        return defaultShortcut;
-    }
-    return pKeyboardConfig->getValue(
+    return s_pKeyboardEventFilter->configuredShortcut(
             ConfigKey(QStringLiteral("[KeyboardShortcuts]"), command),
             defaultShortcut);
 }
